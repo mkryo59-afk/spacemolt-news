@@ -185,12 +185,12 @@ function wrap(s) {
   const toks = tokens(s); const total = textWidth(s); const nLines = Math.ceil(total / MAX_LINE); const target = total / nLines;
   const lines = []; let cur = '';
   for (const t of toks) {
-    if (cur && textWidth(cur + t) > MAX_LINE) { lines.push(cur); cur = t; continue; }
-    if (cur && textWidth(cur) >= target * 0.9 && lines.length < nLines - 1 && textWidth(cur + t) > target) { lines.push(cur); cur = t; continue; }
+    if (cur && textWidth(cur + t) > MAX_LINE) { lines.push(cur); cur = t.replace(/^ +/, ''); continue; } // 行頭の空白は落とす
+    if (cur && textWidth(cur) >= target * 0.9 && lines.length < nLines - 1 && textWidth(cur + t) > target) { lines.push(cur); cur = t.replace(/^ +/, ''); continue; }
     cur += t;
   }
   if (cur) lines.push(cur);
-  return lines.join('\n');
+  return lines.map(l => l.trim()).join('\n');
 }
 const ts = s => { const ms = Math.round(s * 1000); const h = Math.floor(ms / 3600000), m = Math.floor(ms / 60000) % 60, sec = Math.floor(ms / 1000) % 60, mss = ms % 1000; return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')},${String(mss).padStart(3, '0')}`; };
 const srt = cues.map(c => `${c.index}\r\n${ts(c.start)} --> ${ts(c.end)}\r\n${wrap(c.text).replace(/\n/g, '\r\n')}\r\n`).join('\r\n') + '\r\n';
