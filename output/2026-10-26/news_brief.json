@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "date": "2026-10-26",
+    "generated_at": "2026-10-27T02:33:11.633Z",
+    "source": "report.json"
+  },
+  "editorial_theme": "Haven周辺の静かな構造変化",
+  "recommended_order": [
+    "冒頭でHaven / Grand Exchange周辺の静かな集中を提示",
+    "戦闘がないことを、停滞ではなく準備段階として解釈",
+    "市場ではEnergy CrystalとPalladium Oreの需要不足を中心に説明",
+    "勢力は人数規模と拠点ゼロの差を扱う",
+    "The Signal / Gatheringを、経済とは別レイヤーの集合行動として扱う",
+    "0.257.3の海賊市場更新を、今後の二層経済の兆候として締める"
+  ],
+  "hard_facts": {
+    "game_version": "0.649.0",
+    "location": "Haven / Grand Exchange Station",
+    "system_total": 0,
+    "top_population_poi": {
+      "id": "haven_star",
+      "name": "Haven Star",
+      "type": "sun",
+      "class": "G5V",
+      "online": 0,
+      "has_base": false
+    },
+    "station_population": {
+      "name": "Grand Exchange",
+      "online": 0
+    },
+    "mining_belt_players": 0,
+    "total_factions": 215,
+    "top_faction": {
+      "name": "Busy Being Dead",
+      "tag": "BUSY",
+      "leader": "LimaTango1428",
+      "members": 1249,
+      "owned_bases": 5,
+      "allies": [],
+      "enemies": [],
+      "notable_activity": null
+    },
+    "active_wars": 0,
+    "recent_combat_events": 0,
+    "market_items_with_orders": 211,
+    "demand_shortage": [
+      {
+        "item": "Station Reactor Core",
+        "category": "component",
+        "buy_price": 16001,
+        "buy_qty": 2058
+      },
+      {
+        "item": "Thorium Ore",
+        "category": "ore",
+        "buy_price": 240,
+        "buy_qty": 99619
+      },
+      {
+        "item": "Lead Ore",
+        "category": "ore",
+        "buy_price": 120,
+        "buy_qty": 89991
+      },
+      {
+        "item": "Plasma Injector",
+        "category": "component",
+        "buy_price": 4286,
+        "buy_qty": 2338
+      },
+      {
+        "item": "Dark Matter Residue",
+        "category": "ore",
+        "buy_price": 60,
+        "buy_qty": 21017
+      }
+    ],
+    "new_forum_threads": []
+  },
+  "signals": {
+    "population_center": {
+      "label": "Haven Starに0人、全体の0%が集中",
+      "interpretation": "拠点または交易地点が社会的重心になっている可能性があります。"
+    },
+    "station_presence": {
+      "label": "Grand Exchangeに0人",
+      "interpretation": "交易所に一定の滞在があり、採掘と市場の往復が活動の中心と見られます。"
+    },
+    "no_war": {
+      "label": "active_wars 0、recent combat events 0",
+      "interpretation": "戦闘の欠如そのものがニュース価値です。軍事衝突よりも資源収集、市場形成、ロアイベントが優先されている可能性があります。"
+    },
+    "faction_phase": {
+      "label": "215勢力中、拠点保有勢力は5",
+      "interpretation": "拠点保有勢力が出ており、領土化の兆候として扱えます。"
+    },
+    "market_shortage": [
+      {
+        "item": "Station Reactor Core",
+        "buy_price": 16001,
+        "buy_qty": 2058,
+        "notional_demand": 32930058,
+        "interpretation": "Station Reactor Coreは買い需要2,058、買値16,001cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Thorium Ore",
+        "buy_price": 240,
+        "buy_qty": 99619,
+        "notional_demand": 23908560,
+        "interpretation": "Thorium Oreは買い需要99,619、買値240cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Lead Ore",
+        "buy_price": 120,
+        "buy_qty": 89991,
+        "notional_demand": 10798920,
+        "interpretation": "Lead Oreは買い需要89,991、買値120cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Plasma Injector",
+        "buy_price": 4286,
+        "buy_qty": 2338,
+        "notional_demand": 10020668,
+        "interpretation": "Plasma Injectorは買い需要2,338、買値4,286cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Dark Matter Residue",
+        "buy_price": 60,
+        "buy_qty": 21017,
+        "notional_demand": 1261020,
+        "interpretation": "Dark Matter Residueは買い需要21,017、買値60cr。供給不足が産業化の制約になっている可能性があります。"
+      }
+    ],
+    "market_surplus": [
+      {
+        "item": "Trade Crystal",
+        "sell_price": 545,
+        "sell_qty": 360119,
+        "buy_price": 1,
+        "buy_qty": 1792,
+        "interpretation": "Trade Crystalは売り数量360,119。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Copper Ore",
+        "sell_price": 3,
+        "sell_qty": 248974,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Copper Oreは売り数量248,974。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Iron Ore",
+        "sell_price": 2,
+        "sell_qty": 210900,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Iron Oreは売り数量210,900。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Nitrogen Ice",
+        "sell_price": 15,
+        "sell_qty": 47958,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Nitrogen Iceは売り数量47,958。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Neon Gas",
+        "sell_price": 14,
+        "sell_qty": 35096,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Neon Gasは売り数量35,096。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      }
+    ],
+    "high_value_items": [
+      {
+        "item": "Nebula Prism Computer",
+        "sell_price": 22609,
+        "buy_price": 0,
+        "interpretation": "Nebula Prism Computerは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Galactic Standard Alloy",
+        "sell_price": 20000,
+        "buy_price": 1,
+        "interpretation": "Galactic Standard Alloyは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Jump Coil",
+        "sell_price": 19215,
+        "buy_price": 45,
+        "interpretation": "Jump Coilは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Shield Array",
+        "sell_price": 17885,
+        "buy_price": 0,
+        "interpretation": "Shield Arrayは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Capital Ship Frame",
+        "sell_price": 17461,
+        "buy_price": 0,
+        "interpretation": "Capital Ship Frameは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      }
+    ],
+    "forum_signal": {
+      "label": "1件のSignal関連スレッド、支配的話題は「The Signal — The Story So Far」",
+      "interpretation": "経済や戦闘とは別に、The Signal / Gathering系のARGがコミュニティの注意を集めています。"
+    },
+    "update_impact": {
+      "label": "バージョン0.649.0の更新",
+      "interpretation": "海賊NPC、海賊市場、密輸品価格の変更により、正規市場とは別の裏経済が形成される可能性があります。",
+      "changes": [
+        "Fixed some pirate descriptions and mission text."
+      ]
+    }
+  },
+  "narration_guardrails": [
+    "断定しすぎず、「と見られます」「可能性があります」を使う",
+    "ゲーム攻略や投資助言の口調にしない",
+    "数字は必ず意味とセットで出す",
+    "変化が少ない場合は、静けさそのものをニュースとして扱う",
+    "誇張せず、観測できる事実と推測を分ける"
+  ]
+}
