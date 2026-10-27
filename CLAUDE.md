@@ -14,8 +14,9 @@ GitHub Actions（毎日10:00 JST、.github/workflows/collect_spacemolt.yml）
 
 手動（PC側、cwd は C:\Users\mkryo）
   台本（news_script_tts.txt / news_script.md）は手動作成
-      ↓ elevenlabs_tts.mjs   → news_audio.mp3
-      ↓ generate_assets.mjs  → news_subtitles.srt（whisper）＋ spacemolt/assets/bg_*.svg
+      ↓ voicepeak_tts.mjs    → news_audio.wav/mp3 ＋ news_subtitles.srt（実測タイミング）  ※既定。小春六花・ローカル無料
+      │  （ElevenLabs は `--tts elevenlabs` 指定時のみ elevenlabs_tts.mjs → news_audio.mp3、字幕は whisper）
+      ↓ generate_assets.mjs  → spacemolt/assets/bg_*.svg（VOICEPEAK 台帳があれば Whisper はスキップ）
       ↓ build_video.mjs      → spacemolt_news.mp4
       ↓ notion_upload.mjs    → Notion DB
 ```
@@ -29,8 +30,11 @@ GitHub Actions（毎日10:00 JST、.github/workflows/collect_spacemolt.yml）
 全スクリプトは `node spacemolt/scripts/<script>.mjs [YYYY-MM-DD]` の形式。省略時は今日。cwd は `C:\Users\mkryo`。
 
 ```bash
-# ★ 通常運用（台本は手動作成済みの前提）
-node spacemolt/scripts/run_pipeline.mjs YYYY-MM-DD --skip-script
+# ★ 通常運用（台本は手動作成済みの前提。音声は VOICEPEAK 小春六花）
+node spacemolt/scripts/run_pipeline.mjs YYYY-MM-DD --skip-brief --skip-prompt --skip-script --skip-notion
+
+# ElevenLabs を使う場合だけ（要 sk_ 形式の有効キー）
+node spacemolt/scripts/run_pipeline.mjs YYYY-MM-DD --skip-script --tts elevenlabs
 
 # 既存音声を再利用
 node spacemolt/scripts/run_pipeline.mjs YYYY-MM-DD --skip-script --skip-tts
@@ -38,7 +42,8 @@ node spacemolt/scripts/run_pipeline.mjs YYYY-MM-DD --skip-script --skip-tts
 # その他のスキップ: --skip-brief（news_brief.json再利用） --skip-prompt --skip-video --skip-notion
 
 # 個別実行
-node spacemolt/scripts/elevenlabs_tts.mjs YYYY-MM-DD
+node spacemolt/scripts/voicepeak_tts.mjs YYYY-MM-DD            # 音声＋SRT（--probe で先頭3文だけ試聴用、--emotion "narration=50" 等）
+node spacemolt/scripts/elevenlabs_tts.mjs YYYY-MM-DD           # ElevenLabs を使う時だけ
 node spacemolt/scripts/generate_assets.mjs YYYY-MM-DD
 node spacemolt/scripts/build_video.mjs YYYY-MM-DD
 node spacemolt/scripts/notion_upload.mjs YYYY-MM-DD
@@ -52,13 +57,15 @@ node spacemolt/scripts/notion_poll.mjs
 ## ファイル（既存を優先使用）
 - `spacemolt/output/YYYY-MM-DD/`: `report.json`, `news_script_tts.txt`, `news_script.md`, `news_audio.mp3`, `news_subtitles.srt`, `spacemolt_news.mp4`
 - `spacemolt/assets/`: `bg_opening.svg` / `bg_system.svg` / `bg_faction.svg` / `bg_market.svg`（毎回再生成）
-- `spacemolt/scripts/`: `run_pipeline.mjs`（オーケストレータ）, `elevenlabs_tts.mjs`, `generate_assets.mjs`, `build_video.mjs`, `notion_upload.mjs`, `notion_poll.mjs`, `collect_spacemolt.mjs`, `merge_data.mjs`
+- `spacemolt/scripts/`: `run_pipeline.mjs`（オーケストレータ）, `voicepeak_tts.mjs`（既定TTS）, `elevenlabs_tts.mjs`, `generate_assets.mjs`, `build_video.mjs`, `notion_upload.mjs`, `notion_poll.mjs`, `collect_spacemolt.mjs`, `merge_data.mjs`, `analyze_report.mjs`（news_brief.json）
+- `spacemolt/output/YYYY-MM-DD/voice/`: 文ごとの合成テキスト・WAV（git管理外）、`voicepeak_manifest.json`: 文ごとの表示文・読み・秒数
 - 動画の長さ（TOTAL_SECONDS）は `build_video.mjs` が ffprobe で音声から実測し、締めの区間も自動計算する。手動調整は不要。
 
 ## 技術構成
 - Node.js ESM（`.mjs`）。依存: `@notionhq/client`, `dotenv`, `@resvg/resvg-js`（package.json は `C:\Users\mkryo\`）
 - FFmpeg: `C:\Users\mkryo\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_...\bin\ffmpeg.exe`
-- ElevenLabs: モデル `eleven_v3`、音声ID `3JDquces8E8bkmvbh6Bc`、最大4500文字/チャンク。クレジット節約のため無駄な再生成禁止。
+- VOICEPEAK（既定・2026-10-27〜）: `C:\Program Files\VOICEPEAK\voicepeak.exe` のCLI。話者 `Koharu Rikka`（小春六花）、速度100・ピッチ0・感情は既定（必要なら `--emotion "narration=50"` 等。六花の感情は hightension/livid/lamenting/despising/narration）。1回140字以内、文単位で合成し `voicepeak_tts.mjs` が無音（文間0.15s・段落間0.6s）を挟んで連結する。英語固有名詞は同スクリプト内の読み辞書（READINGS）でカナ化し、字幕は原文のまま。まれな 0xC0000005 は1回再試行。生成中は VOICEPEAK GUI を開かない。
+- ElevenLabs（任意）: モデル `eleven_v3`、音声ID `3JDquces8E8bkmvbh6Bc`、最大4500文字/チャンク。クレジット節約のため無駄な再生成禁止。2026-10-27時点で .env のキーは旧形式で無効。
 - 環境変数（`spacemolt/scripts/.env`、値は表示しない）: `ELEVENLABS_API_KEY`, `NOTION_TOKEN`, `NOTION_DATABASE_ID`, `NOTION_COMMAND_DB_ID`, `OPENAI_API_KEY`, `SPACEMOLT_PASSWORD`
 
 ### 動画構成（背景SVGとタイムライン）
