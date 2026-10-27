@@ -176,7 +176,7 @@ function tokens(s) { // 改行してよい位置で分割: 「、」「。」の
     if (ascii) { if (cur && !/[A-Za-z0-9,.'\- ]$/.test(cur)) flush(); cur += c; continue; }
     if (cur && /[A-Za-z0-9,.'\- ]$/.test(cur)) flush();
     cur += c;
-    if (c === '、' || c === '。' || c === '！' || c === '？') flush();
+    if (c === '、' || c === '。' || c === '！' || c === '？' || c === '」') flush();
   }
   flush(); return out;
 }
