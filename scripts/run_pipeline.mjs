@@ -96,6 +96,11 @@ if (!skipScript) {
   const label = openaiScript ? '台本生成（OpenAI）' : '台本生成（ローカル）';
   step(label, `node "${path.join(SCRIPTS_DIR, scriptGenerator)}" ${DATE}`);
 } else {
+  // 手動台本（## ■ 章見出し付き news_script.md）があれば、読み上げ用テキストを毎回そこから作り直す
+  const mdPath = path.join(OUTPUT_DIR, 'news_script.md');
+  if (fs.existsSync(mdPath) && /^##\s/m.test(fs.readFileSync(mdPath, 'utf8'))) {
+    step('台本テキスト整形（news_script.md → tts/subtitles）', `node "${path.join(SCRIPTS_DIR, 'make_tts_text.mjs')}" ${DATE}`);
+  }
   checkFile(path.join(OUTPUT_DIR, 'news_script_tts.txt'), 'news_script_tts.txt（--skip-script指定）');
   console.log('\n⏭ 台本生成スキップ（既存ファイル使用）');
 }
@@ -114,6 +119,11 @@ if (!skipTts) {
 } else {
   checkFile(path.join(OUTPUT_DIR, 'news_audio.mp3'), 'news_audio.mp3（--skip-tts指定）');
   console.log('\n⏭ 音声生成スキップ（既存ファイル使用）');
+}
+
+// ── Step 3.5: 背景切替タイムライン（章見出し × 実測タイミング） ──
+if (fs.existsSync(path.join(OUTPUT_DIR, 'voicepeak_manifest.json'))) {
+  step('背景タイムライン生成', `node "${path.join(SCRIPTS_DIR, 'make_timeline.mjs')}" ${DATE}`);
 }
 
 // ── Step 4: 字幕・背景素材生成 ────────────────────────────

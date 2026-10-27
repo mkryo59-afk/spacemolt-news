@@ -51,10 +51,26 @@ const FIXED_SEGMENTS = [
   { svg: 'bg_market.svg',  start: 360, duration: 165 },  // 市場・注目ポイント
 ];
 const CLOSING_START = 525;
-const segments = [
-  ...FIXED_SEGMENTS,
-  { svg: 'bg_opening.svg', start: CLOSING_START, duration: Math.max(10, TOTAL_SECONDS - CLOSING_START) },  // 締め
-];
+// video_timeline.json（make_timeline.mjs が章見出し＋実測タイミングから生成）があればそれを優先。
+// 無ければ従来の固定秒数（10分構成）にフォールバックする。
+const timelinePath = path.join(OUTPUT_DIR, 'video_timeline.json');
+let segments;
+if (fs.existsSync(timelinePath)) {
+  const tl = JSON.parse(fs.readFileSync(timelinePath, 'utf8'));
+  segments = (tl.segments ?? []).map(s => ({ svg: s.svg, start: s.start, duration: s.duration }));
+  if (segments.length) {
+    const last = segments.at(-1);
+    last.duration = Math.max(1, +(TOTAL_SECONDS - last.start).toFixed(3));  // 最終区間は音声長まで
+    console.log(`タイムライン: video_timeline.json（${segments.length}区間）`);
+  }
+}
+if (!segments || !segments.length) {
+  segments = [
+    ...FIXED_SEGMENTS,
+    { svg: 'bg_opening.svg', start: CLOSING_START, duration: Math.max(10, TOTAL_SECONDS - CLOSING_START) },  // 締め
+  ];
+  console.log('タイムライン: 固定秒数（フォールバック）');
+}
 
 fs.mkdirSync(BUILD_DIR, { recursive: true });
 
