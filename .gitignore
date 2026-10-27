@@ -16,3 +16,4 @@ video_build/
 output/**/*.wav
 output/**/voice/
 output/**/voice_probe/
+output/**/*_run.log
