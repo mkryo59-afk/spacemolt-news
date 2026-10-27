@@ -22,32 +22,41 @@ if (!fs.existsSync(subtitleTextPath)) {
 const audioSize = fs.statSync(audioPath).size;
 console.log(`音声サイズ: ${audioSize} bytes`);
 
-// ── Whisperで字幕SRT生成 ─────────────────────────────────
-console.log('\nWhisperで字幕生成中（large-v3-turbo）...');
+// ── 字幕SRT ─────────────────────────────────────────────
+// VOICEPEAK ルート（voicepeak_tts.mjs）は実測タイミングの SRT を音声と同時に出すので Whisper は不要。
+// `--whisper` を付けた時だけ、VOICEPEAK 台帳があっても Whisper で作り直す。
 const whisperSrt = path.join(OUTPUT_DIR, 'news_audio.srt'); // whisper出力ファイル名
 const srtOut     = path.join(OUTPUT_DIR, 'news_subtitles.srt');
+const vpManifest = path.join(OUTPUT_DIR, 'voicepeak_manifest.json');
+const forceWhisper = process.argv.includes('--whisper');
 
-// 前回分を削除
-if (fs.existsSync(whisperSrt)) fs.unlinkSync(whisperSrt);
-if (fs.existsSync(srtOut))     fs.unlinkSync(srtOut);
+if (!forceWhisper && fs.existsSync(vpManifest) && fs.existsSync(srtOut)) {
+  const srtLines = fs.readFileSync(srtOut, 'utf8').split('\n').filter(l => l.match(/-->/)).length;
+  console.log(`\n⏭ Whisperスキップ: VOICEPEAK生成のSRTを使用 news_subtitles.srt (${srtLines}エントリ)`);
+} else {
+  console.log('\nWhisperで字幕生成中（large-v3-turbo）...');
+  // 前回分を削除
+  if (fs.existsSync(whisperSrt)) fs.unlinkSync(whisperSrt);
+  if (fs.existsSync(srtOut))     fs.unlinkSync(srtOut);
 
-const audioPosix = audioPath.replace(/\\/g, '/');
-const outDirPosix = OUTPUT_DIR.replace(/\\/g, '/');
-const whisperCmd = `whisper "${audioPosix}" --language ja --model large-v3-turbo --device cuda --output_format srt --output_dir "${outDirPosix}"`;
-try {
-  execSync(whisperCmd, { stdio: 'inherit' });
-} catch (e) {
-  console.error('Whisperエラー:', e.message);
-  process.exit(1);
+  const audioPosix = audioPath.replace(/\\/g, '/');
+  const outDirPosix = OUTPUT_DIR.replace(/\\/g, '/');
+  const whisperCmd = `whisper "${audioPosix}" --language ja --model large-v3-turbo --device cuda --output_format srt --output_dir "${outDirPosix}"`;
+  try {
+    execSync(whisperCmd, { stdio: 'inherit' });
+  } catch (e) {
+    console.error('Whisperエラー:', e.message);
+    process.exit(1);
+  }
+
+  if (!fs.existsSync(whisperSrt)) {
+    console.error('エラー: WhisperがSRTを出力しませんでした');
+    process.exit(1);
+  }
+  fs.renameSync(whisperSrt, srtOut);
+  const srtLines = fs.readFileSync(srtOut, 'utf8').split('\n').filter(l => l.match(/-->/)).length;
+  console.log(`✓ news_subtitles.srt (${srtLines}エントリ、Whisper生成)`);
 }
-
-if (!fs.existsSync(whisperSrt)) {
-  console.error('エラー: WhisperがSRTを出力しませんでした');
-  process.exit(1);
-}
-fs.renameSync(whisperSrt, srtOut);
-const srtLines = fs.readFileSync(srtOut, 'utf8').split('\n').filter(l => l.match(/-->/)).length;
-console.log(`✓ news_subtitles.srt (${srtLines}エントリ、Whisper生成)`);
 
 // ── SVG背景生成 ──────────────────────────────────────────
 function randomStars(count, seed) {

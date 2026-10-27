@@ -10,6 +10,7 @@
  *   --skip-prompt  ChatGPT向け編集済みプロンプト生成をスキップ
  *   --skip-script  台本生成をスキップ（既存のnews_script_tts.txtを使用）
  *   --openai-script OpenAI APIで台本生成する（デフォルトはローカル生成）
+ *   --tts ENGINE   音声エンジン: voicepeak（既定・ローカル無料・小春六花）| elevenlabs
  *   --skip-tts     音声生成をスキップ（既存のnews_audio.mp3を使用）
  *   --skip-video   動画生成をスキップ
  *   --skip-notion  Notionアップロードをスキップ
@@ -30,6 +31,7 @@ const skipPrompt = args.includes('--skip-prompt');
 const skipScript = args.includes('--skip-script');
 const openaiScript = args.includes('--openai-script');
 const skipTts    = args.includes('--skip-tts');
+const ttsEngine  = (() => { const i = args.indexOf('--tts'); return i >= 0 && args[i + 1] ? args[i + 1] : 'voicepeak'; })();
 const skipVideo  = args.includes('--skip-video');
 const skipNotion = args.includes('--skip-notion');
 
@@ -65,7 +67,7 @@ console.log(`出力先: ${OUTPUT_DIR}`);
 console.log(`分析: ${skipBrief ? 'スキップ' : '実行'}`);
 console.log(`プロンプト: ${skipPrompt ? 'スキップ' : '実行'}`);
 console.log(`台本: ${skipScript ? 'スキップ' : (openaiScript ? 'OpenAI生成' : 'ローカル生成')}`);
-console.log(`TTS: ${skipTts ? 'スキップ' : '実行'}`);
+console.log(`TTS: ${skipTts ? 'スキップ' : `実行（${ttsEngine}）`}`);
 console.log(`動画: ${skipVideo ? 'スキップ' : '実行'}`);
 console.log(`Notion: ${skipNotion ? 'スキップ' : '実行'}`);
 console.log('━'.repeat(60));
@@ -100,7 +102,15 @@ if (!skipScript) {
 
 // ── Step 3: 音声生成 ──────────────────────────────────────
 if (!skipTts) {
-  step('音声生成（ElevenLabs TTS）', `node "${path.join(SCRIPTS_DIR, 'elevenlabs_tts.mjs')}" ${DATE}`);
+  if (ttsEngine === 'elevenlabs') {
+    step('音声生成（ElevenLabs TTS）', `node "${path.join(SCRIPTS_DIR, 'elevenlabs_tts.mjs')}" ${DATE}`);
+  } else if (ttsEngine === 'voicepeak') {
+    // VOICEPEAK CLI: 音声と一緒に実測タイミングの news_subtitles.srt も作る（generate_assets は Whisper をスキップする）
+    step('音声生成（VOICEPEAK 小春六花）', `node "${path.join(SCRIPTS_DIR, 'voicepeak_tts.mjs')}" ${DATE}`);
+  } else {
+    console.error(`エラー: 未知の --tts エンジン: ${ttsEngine}（voicepeak | elevenlabs）`);
+    process.exit(1);
+  }
 } else {
   checkFile(path.join(OUTPUT_DIR, 'news_audio.mp3'), 'news_audio.mp3（--skip-tts指定）');
   console.log('\n⏭ 音声生成スキップ（既存ファイル使用）');
