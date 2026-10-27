@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "make-prompt": "node scripts/make_prompt.mjs",
+    "make-script": "node scripts/generate_script_local.mjs"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
     "@notionhq/client": "^5.14.0",

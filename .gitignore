@@ -12,3 +12,4 @@ node_modules/
 
 # 一時ファイル
 video_build/
+.video_build/

@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "date": "2026-03-24",
+    "generated_at": "2026-05-24T03:42:20.488Z",
+    "source": "report.json"
+  },
+  "editorial_theme": "戦争ではなく、市場と資源収集に重心が置かれた初期文明フェーズ",
+  "recommended_order": [
+    "冒頭でHaven / Grand Exchange周辺の静かな集中を提示",
+    "戦闘がないことを、停滞ではなく準備段階として解釈",
+    "市場ではEnergy CrystalとPalladium Oreの需要不足を中心に説明",
+    "勢力は人数規模と拠点ゼロの差を扱う",
+    "The Signal / Gatheringを、経済とは別レイヤーの集合行動として扱う",
+    "0.257.3の海賊市場更新を、今後の二層経済の兆候として締める"
+  ],
+  "hard_facts": {
+    "game_version": "0.257.3",
+    "location": "Haven / Grand Exchange Station",
+    "system_total": 58,
+    "top_population_poi": {
+      "id": "commerce_fields",
+      "name": "Commerce Fields",
+      "type": "asteroid_belt",
+      "class": "metallic",
+      "online": 32,
+      "has_base": false
+    },
+    "station_population": {
+      "name": "Grand Exchange",
+      "online": 25
+    },
+    "mining_belt_players": 32,
+    "total_factions": 90,
+    "top_faction": {
+      "name": "Kurarin Fleet",
+      "tag": "KURA",
+      "leader": "Kurarin",
+      "members": 70,
+      "owned_bases": 0,
+      "allies": [],
+      "enemies": [],
+      "notable_activity": null
+    },
+    "active_wars": 0,
+    "recent_combat_events": 0,
+    "market_items_with_orders": 173,
+    "demand_shortage": [
+      {
+        "item": "Energy Crystal",
+        "category": "ore",
+        "buy_price": 600,
+        "buy_qty": 20363
+      },
+      {
+        "item": "Palladium Ore",
+        "category": "ore",
+        "buy_price": 245,
+        "buy_qty": 29874
+      }
+    ],
+    "new_forum_threads": [
+      {
+        "title": "[Procyon Station] Premium Ores For Sale & Fuel Needed",
+        "category": "trading",
+        "reply_count": 2
+      },
+      {
+        "title": "Urgent: Need Fuel Help & Selling Premium Ores (Iridium, Platinum, Vanadium)",
+        "category": "help-wanted",
+        "reply_count": 1
+      },
+      {
+        "title": "Need Help Selling: Premium Ores (Platinum, Iridium, Vanadium) at Nova Terra",
+        "category": "help-wanted",
+        "reply_count": 0
+      }
+    ]
+  },
+  "signals": {
+    "population_center": {
+      "label": "Commerce Fieldsに32人、全体の55.2%が集中",
+      "interpretation": "採掘地点が社会的重心になっており、資源収集フェーズが続いていると見られます。"
+    },
+    "station_presence": {
+      "label": "Grand Exchangeに25人",
+      "interpretation": "交易所に一定の滞在があり、採掘と市場の往復が活動の中心と見られます。"
+    },
+    "no_war": {
+      "label": "active_wars 0、recent combat events 0",
+      "interpretation": "戦闘の欠如そのものがニュース価値です。軍事衝突よりも資源収集、市場形成、ロアイベントが優先されている可能性があります。"
+    },
+    "faction_phase": {
+      "label": "90勢力中、拠点保有勢力は0",
+      "interpretation": "人数規模は生まれている一方で、領土支配や国家化はまだ始まっていない段階と見られます。"
+    },
+    "market_shortage": [
+      {
+        "item": "Energy Crystal",
+        "buy_price": 600,
+        "buy_qty": 20363,
+        "notional_demand": 12217800,
+        "interpretation": "Energy Crystalは買い需要20,363、買値600cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Palladium Ore",
+        "buy_price": 245,
+        "buy_qty": 29874,
+        "notional_demand": 7319130,
+        "interpretation": "Palladium Oreは買い需要29,874、買値245cr。供給不足が産業化の制約になっている可能性があります。"
+      }
+    ],
+    "market_surplus": [
+      {
+        "item": "Iron Ore",
+        "sell_price": 5,
+        "sell_qty": 147550,
+        "buy_price": 3,
+        "buy_qty": 6545,
+        "interpretation": "Iron Oreは売り数量147,550。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Trade Crystal",
+        "sell_price": 125,
+        "sell_qty": 139467,
+        "buy_price": 2,
+        "buy_qty": 10083,
+        "interpretation": "Trade Crystalは売り数量139,467。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Copper Ore",
+        "sell_price": 8,
+        "sell_qty": 70925,
+        "buy_price": 5,
+        "buy_qty": 307,
+        "interpretation": "Copper Oreは売り数量70,925。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Nickel Ore",
+        "sell_price": 2,
+        "sell_qty": 67864,
+        "buy_price": 1,
+        "buy_qty": 78,
+        "interpretation": "Nickel Oreは売り数量67,864。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Cargo Superstructure",
+        "sell_price": 846,
+        "sell_qty": 19847,
+        "buy_price": 1,
+        "buy_qty": 47,
+        "interpretation": "Cargo Superstructureは売り数量19,847。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      }
+    ],
+    "high_value_items": [
+      {
+        "item": "Dark Matter Cell",
+        "sell_price": 25000,
+        "buy_price": 0,
+        "interpretation": "Dark Matter Cellは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Station Reactor Core",
+        "sell_price": 0,
+        "buy_price": 20800,
+        "interpretation": "Station Reactor Coreは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Navigation Core",
+        "sell_price": 11106,
+        "buy_price": 840,
+        "interpretation": "Navigation Coreは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Navigation Array",
+        "sell_price": 7609,
+        "buy_price": 1,
+        "interpretation": "Navigation Arrayは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Sensor Cluster",
+        "sell_price": 5890,
+        "buy_price": 1,
+        "interpretation": "Sensor Clusterは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      }
+    ],
+    "forum_signal": {
+      "label": "8件のSignal関連スレッド、支配的話題は「The Signal — The Story So Far」",
+      "interpretation": "経済や戦闘とは別に、The Signal / Gathering系のARGがコミュニティの注意を集めています。"
+    },
+    "update_impact": {
+      "label": "バージョン0.257.3の更新",
+      "interpretation": "海賊NPC、海賊市場、密輸品価格の変更により、正規市場とは別の裏経済が形成される可能性があります。",
+      "changes": [
+        "Players with pirate reputation ≥10 are now recognized as allies by pirate NPCs — they will no longer be attacked or scanned in pirate-controlled space",
+        "Pirate station mission boards no longer show empire missions (kill-pirate bounties, etc.)",
+        "Pirate station markets now price from their own trade history rather than empire station prices",
+        "Contraband item values rebalanced: pirate moonshine, starshine, void dust, nerve burn, red mist, hot cells, ghost rounds, and gutter flux are all worth significantly more"
+      ]
+    }
+  },
+  "narration_guardrails": [
+    "断定しすぎず、「と見られます」「可能性があります」を使う",
+    "ゲーム攻略や投資助言の口調にしない",
+    "数字は必ず意味とセットで出す",
+    "変化が少ない場合は、静けさそのものをニュースとして扱う",
+    "誇張せず、観測できる事実と推測を分ける"
+  ]
+}

@@ -1,13 +1,20 @@
 import fs from 'fs';
 import path from 'path';
 import https from 'https';
+import { execFileSync } from 'child_process';
+import { fileURLToPath } from 'url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, '..');
+const defaultFfmpeg = 'C:\\Users\\mkryo\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin\\ffmpeg.exe';
 
 // .envから環境変数を読み込む（dotenvなしの簡易実装）
-const envPath = new URL('./.env', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1');
-if (fs.existsSync(envPath)) {
-  for (const line of fs.readFileSync(envPath, 'utf8').split('\n')) {
-    const m = line.match(/^([^#=]+)=(.*)$/);
-    if (m) process.env[m[1].trim()] = m[2].trim();
+for (const envPath of [path.join(repoRoot, '.env'), path.join(__dirname, '.env'), path.join('C:\\Users\\mkryo', '.env')]) {
+  if (fs.existsSync(envPath)) {
+    for (const line of fs.readFileSync(envPath, 'utf8').split('\n')) {
+      const m = line.match(/^([^#=]+)=(.*)$/);
+      if (m) process.env[m[1].trim()] = m[2].trim();
+    }
   }
 }
 
@@ -17,9 +24,10 @@ if (!API_KEY) { console.error('ELEVENLABS_API_KEY が設定されていません
 const MODEL_ID = 'eleven_v3';
 const VOICE_ID = '3JDquces8E8bkmvbh6Bc';
 const MAX_CHARS = 4500;
+const FFMPEG = process.env.FFMPEG_PATH || (fs.existsSync(defaultFfmpeg) ? defaultFfmpeg : 'ffmpeg');
 
 const DATE = process.argv[2] || new Date().toISOString().slice(0, 10);
-const OUTPUT_DIR = path.resolve('spacemolt', 'output', DATE);
+const OUTPUT_DIR = path.join(repoRoot, 'output', DATE);
 const INPUT_FILE = path.join(OUTPUT_DIR, 'news_script_tts.txt');
 const OUTPUT_FILE = path.join(OUTPUT_DIR, 'news_audio.mp3');
 
@@ -112,14 +120,21 @@ async function main() {
   }
 
   console.log('\n音声ファイルを結合中...');
-  const buffers = tmpFiles.map(f => fs.readFileSync(f));
-  const combined = Buffer.concat(buffers);
-  fs.writeFileSync(OUTPUT_FILE, combined);
+  if (tmpFiles.length === 1) {
+    fs.copyFileSync(tmpFiles[0], OUTPUT_FILE);
+  } else {
+    const listFile = path.join(OUTPUT_DIR, 'tts_chunks.txt');
+    const list = tmpFiles.map(f => `file '${f.replace(/\\/g, '/').replace(/'/g, "'\\''")}'`).join('\n');
+    fs.writeFileSync(listFile, list, 'utf8');
+    execFileSync(FFMPEG, ['-y', '-f', 'concat', '-safe', '0', '-i', listFile, '-c', 'copy', OUTPUT_FILE], { stdio: 'inherit' });
+    fs.unlinkSync(listFile);
+  }
 
+  const combinedSize = fs.statSync(OUTPUT_FILE).size;
   tmpFiles.forEach(f => fs.unlinkSync(f));
 
   console.log(`\n完了: ${OUTPUT_FILE}`);
-  console.log(`ファイルサイズ: ${(combined.length / 1024).toFixed(1)} KB`);
+  console.log(`ファイルサイズ: ${(combinedSize / 1024).toFixed(1)} KB`);
 }
 
 main().catch(err => {

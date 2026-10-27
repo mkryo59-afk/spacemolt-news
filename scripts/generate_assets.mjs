@@ -1,16 +1,23 @@
 import fs from 'fs';
 import path from 'path';
 import { execSync } from 'child_process';
+import { fileURLToPath } from 'url';
 
 const DATE = process.argv[2] || new Date().toISOString().slice(0, 10);
-const OUTPUT_DIR = path.resolve('spacemolt', 'output', DATE);
-const ASSETS_DIR = path.resolve('spacemolt', 'assets');
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, '..');
+const OUTPUT_DIR = path.join(repoRoot, 'output', DATE);
+const ASSETS_DIR = path.join(repoRoot, 'assets');
 
 // ── 音声ファイル確認 ─────────────────────────────────────
 const audioPath = path.join(OUTPUT_DIR, 'news_audio.mp3');
 if (!fs.existsSync(audioPath)) {
   console.error(`エラー: ${audioPath} が見つかりません`);
   process.exit(1);
+}
+const subtitleTextPath = path.join(OUTPUT_DIR, 'news_script_subtitles.txt');
+if (!fs.existsSync(subtitleTextPath)) {
+  console.warn(`警告: ${subtitleTextPath} が見つかりません。Whisper字幕のみ生成します。`);
 }
 const audioSize = fs.statSync(audioPath).size;
 console.log(`音声サイズ: ${audioSize} bytes`);

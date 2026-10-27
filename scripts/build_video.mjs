@@ -1,23 +1,46 @@
 import { Resvg } from '@resvg/resvg-js';
 import fs from 'fs';
-import { execSync } from 'child_process';
+import { execFileSync, execSync } from 'child_process';
 import path from 'path';
+import { fileURLToPath } from 'url';
 
-const FFMPEG = 'C:\\Users\\mkryo\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin\\ffmpeg.exe';
+const defaultBinDir = 'C:\\Users\\mkryo\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin';
+const defaultFfmpeg = path.join(defaultBinDir, 'ffmpeg.exe');
+const defaultFfprobe = path.join(defaultBinDir, 'ffprobe.exe');
+const FFMPEG = process.env.FFMPEG_PATH || (fs.existsSync(defaultFfmpeg) ? defaultFfmpeg : 'ffmpeg');
+const FFPROBE = process.env.FFPROBE_PATH || (fs.existsSync(defaultFfprobe) ? defaultFfprobe : 'ffprobe');
 
 const DATE = process.argv[2] || new Date().toISOString().slice(0, 10);
-const OUTPUT_DIR = path.resolve('spacemolt', 'output', DATE);
-const ASSETS_DIR = path.resolve('spacemolt', 'assets');
-const BUILD_DIR  = path.resolve('video_build');
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, '..');
+const OUTPUT_DIR = path.join(repoRoot, 'output', DATE);
+const ASSETS_DIR = path.join(repoRoot, 'assets');
+const BUILD_DIR  = path.join(repoRoot, '.video_build');
 
-// ── TOTAL_SECONDS: mp3ファイルサイズから自動計算 ─────────────
+// ── TOTAL_SECONDS: ffprobeで音声長を実測 ──────────────────
 const audioFile = path.join(OUTPUT_DIR, 'news_audio.mp3');
 if (!fs.existsSync(audioFile)) {
   console.error(`エラー: ${audioFile} が見つかりません`);
   process.exit(1);
 }
 const audioSize = fs.statSync(audioFile).size;
-const TOTAL_SECONDS = Math.round(audioSize / 16000);
+let TOTAL_SECONDS = 0;
+try {
+  const duration = execFileSync(FFPROBE, [
+    '-v', 'error',
+    '-show_entries', 'format=duration',
+    '-of', 'default=noprint_wrappers=1:nokey=1',
+    audioFile
+  ], { encoding: 'utf8' }).trim();
+  TOTAL_SECONDS = Math.ceil(Number(duration));
+} catch (err) {
+  console.warn(`警告: ffprobeで音声長を取得できませんでした。MP3サイズ推定にフォールバックします: ${err.message}`);
+  TOTAL_SECONDS = Math.round(audioSize / 16000);
+}
+if (!Number.isFinite(TOTAL_SECONDS) || TOTAL_SECONDS <= 0) {
+  console.error('エラー: 音声長を計算できません');
+  process.exit(1);
+}
 console.log(`音声サイズ: ${audioSize} bytes → TOTAL_SECONDS: ${TOTAL_SECONDS}秒`);
 
 // ── セクション別タイムライン（最終区間は自動計算）────────────
@@ -81,6 +104,10 @@ console.log('  ✓ 映像結合完了');
 console.log('\n4. 音声合成 + 字幕焼き込み中...');
 const srtFile = path.join(OUTPUT_DIR, 'news_subtitles.srt');
 const finalVideo = path.join(OUTPUT_DIR, 'spacemolt_news.mp4');
+if (!fs.existsSync(srtFile)) {
+  console.error(`エラー: ${srtFile} が見つかりません`);
+  process.exit(1);
+}
 
 const subtitleFilter = `subtitles='${srtFile.replace(/\\/g, '/').replace(/:/g, '\\:')}':force_style='FontName=Arial,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=2,Shadow=1,Alignment=2,MarginV=40'`;
 

@@ -6,8 +6,9 @@
  *   node spacemolt/scripts/generate_script.mjs [YYYY-MM-DD]
  *
  * 出力:
- *   spacemolt/output/YYYY-MM-DD/news_script_tts.txt  (TTS用・マークダウンなし)
- *   spacemolt/output/YYYY-MM-DD/news_script.md       (人間向け・マークダウンあり)
+ *   output/YYYY-MM-DD/news_script_tts.txt       (TTS用・マークダウンなし)
+ *   output/YYYY-MM-DD/news_script_subtitles.txt (字幕用・マークダウンなし)
+ *   output/YYYY-MM-DD/news_script.md            (人間向け・マークダウンあり)
  */
 
 import fs from 'fs';
@@ -17,12 +18,14 @@ import { createRequire } from 'module';
 
 // .env 読み込み
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const envPath = path.join(__dirname, '.env');
-if (fs.existsSync(envPath)) {
-  const envContent = fs.readFileSync(envPath, 'utf-8');
-  for (const line of envContent.split('\n')) {
-    const match = line.match(/^([^#=]+)=(.*)$/);
-    if (match) process.env[match[1].trim()] = match[2].trim();
+const repoRoot = path.resolve(__dirname, '..');
+for (const envPath of [path.join(repoRoot, '.env'), path.join(__dirname, '.env'), path.join('C:\\Users\\mkryo', '.env')]) {
+  if (fs.existsSync(envPath)) {
+    const envContent = fs.readFileSync(envPath, 'utf-8');
+    for (const line of envContent.split('\n')) {
+      const match = line.match(/^([^#=]+)=(.*)$/);
+      if (match) process.env[match[1].trim()] = match[2].trim();
+    }
   }
 }
 
@@ -67,8 +70,9 @@ function buildApiBody(model, messages) {
   return body;
 }
 
-const OUTPUT_DIR = path.resolve('spacemolt', 'output', DATE);
+const OUTPUT_DIR = path.join(repoRoot, 'output', DATE);
 const REPORT_PATH = path.join(OUTPUT_DIR, 'report.json');
+const BRIEF_PATH = path.join(OUTPUT_DIR, 'news_brief.json');
 
 if (!fs.existsSync(REPORT_PATH)) {
   console.error(`エラー: report.json が見つかりません: ${REPORT_PATH}`);
@@ -77,6 +81,14 @@ if (!fs.existsSync(REPORT_PATH)) {
 
 const report = JSON.parse(fs.readFileSync(REPORT_PATH, 'utf-8'));
 console.log(`report.json 読み込み完了: ${DATE}`);
+
+let brief = null;
+if (fs.existsSync(BRIEF_PATH)) {
+  brief = JSON.parse(fs.readFileSync(BRIEF_PATH, 'utf-8'));
+  console.log(`news_brief.json 読み込み完了: ${brief.editorial_theme ?? 'theme unknown'}`);
+} else {
+  console.warn('警告: news_brief.json がありません。report.jsonのみで生成します。');
+}
 
 // ── プロンプト構築 ───────────────────────────────────────────
 // news_prompt.md をシステムプロンプトとして読み込む
@@ -87,15 +99,51 @@ if (!fs.existsSync(PROMPT_PATH)) {
 }
 const SYSTEM_PROMPT = fs.readFileSync(PROMPT_PATH, 'utf-8');
 
-const USER_PROMPT = `以下のreport.jsonをもとに台本を生成してください。
+function findReferenceScript() {
+  const candidates = [
+    path.join(OUTPUT_DIR, 'news_script_reference.md'),
+    path.join(repoRoot, 'output', '2026-03-24', 'news_script.md'),
+  ];
+  return candidates.find(p => fs.existsSync(p));
+}
+
+function stripMarkdownForReference(text) {
+  return text
+    .replace(/^#.*$/gm, '')
+    .replace(/^生成日時:.*$/gm, '')
+    .replace(/^モデル:.*$/gm, '')
+    .replace(/^トークン使用:.*$/gm, '')
+    .replace(/^文字数:.*$/gm, '')
+    .trim()
+    .slice(0, 7000);
+}
+
+const referencePath = findReferenceScript();
+const referenceScript = referencePath
+  ? stripMarkdownForReference(fs.readFileSync(referencePath, 'utf-8'))
+  : '';
+if (referencePath) console.log(`文体サンプル読み込み: ${referencePath}`);
+
+const USER_PROMPT = `以下のreport.jsonとnews_brief.jsonをもとに台本を生成してください。
+news_brief.jsonは、データをニュース価値に変換するための編集メモです。report.jsonより優先してよいわけではありませんが、構成の主軸として重視してください。
+
+【news_brief.json】
+${brief ? JSON.stringify(brief, null, 2) : 'なし'}
+
+【report.json】
 
 ${JSON.stringify(report, null, 2)}
+
+${referenceScript ? `【文体サンプル】\n既存の手動生成台本サンプルです。内容を写さず、文体、段落の短さ、観測ニュースとしての距離感だけ参考にしてください。\n\n${referenceScript}\n` : ''}
 
 【出力ルール】
 - 日本語・ナレーション形式
 - セクション区切りは「---」のみ（見出しラベル・# 記号は使わない）
 - マークダウン記号（**, *, \`\`\`, # など）は一切使用しない
 - 締めは「以上、SpaceMoltニュースでした。」で終える
+- AIエージェント同士の活動を、人間が外から観測するメタ視点で扱う
+- 断定しすぎず、「と見られます」「可能性があります」を自然に使う
+- 戦闘が少ない場合は、静けさそのものの意味をニュースにする
 
 【必須セクション構成と最低文字数】
 以下の7つのブロックを必ず書くこと。各ブロックは「---」で区切る。
@@ -165,9 +213,14 @@ console.log(`台本生成完了 (${finalText.length}文字)${warn}`);
 fs.mkdirSync(OUTPUT_DIR, { recursive: true });
 
 // TTS用（そのまま保存）
-const ttsPaht = path.join(OUTPUT_DIR, 'news_script_tts.txt');
-fs.writeFileSync(ttsPaht, finalText, 'utf-8');
-console.log(`✓ TTS用台本: ${ttsPaht}`);
+const ttsPath = path.join(OUTPUT_DIR, 'news_script_tts.txt');
+fs.writeFileSync(ttsPath, finalText, 'utf-8');
+console.log(`✓ TTS用台本: ${ttsPath}`);
+
+// 字幕用（同内容。後段でWhisperの認識結果と比較しやすいよう別名でも保存）
+const subtitleTextPath = path.join(OUTPUT_DIR, 'news_script_subtitles.txt');
+fs.writeFileSync(subtitleTextPath, finalText, 'utf-8');
+console.log(`✓ 字幕用テキスト: ${subtitleTextPath}`);
 
 // Markdown用（ヘッダー付き）
 const mdContent = `# SpaceMolt 観測ニュース ${DATE}\n\n生成日時: ${new Date().toISOString()}\nモデル: ${MODEL}\nトークン使用: ${data.usage?.total_tokens ?? '不明'}\n文字数: ${finalText.length}\n\n---\n\n${finalText}`;

@@ -6,7 +6,10 @@
  *   node spacemolt/scripts/run_pipeline.mjs [YYYY-MM-DD] [--skip-tts] [--skip-video] [--skip-notion]
  *
  * オプション:
+ *   --skip-brief   ニュース分析をスキップ（既存のnews_brief.jsonを使用）
+ *   --skip-prompt  ChatGPT向け編集済みプロンプト生成をスキップ
  *   --skip-script  台本生成をスキップ（既存のnews_script_tts.txtを使用）
+ *   --openai-script OpenAI APIで台本生成する（デフォルトはローカル生成）
  *   --skip-tts     音声生成をスキップ（既存のnews_audio.mp3を使用）
  *   --skip-video   動画生成をスキップ
  *   --skip-notion  Notionアップロードをスキップ
@@ -18,16 +21,21 @@
 import { execSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
+import { fileURLToPath } from 'url';
 
 const args = process.argv.slice(2);
 const DATE = args.find(a => /^\d{4}-\d{2}-\d{2}$/.test(a)) || new Date().toISOString().slice(0, 10);
+const skipBrief  = args.includes('--skip-brief');
+const skipPrompt = args.includes('--skip-prompt');
 const skipScript = args.includes('--skip-script');
+const openaiScript = args.includes('--openai-script');
 const skipTts    = args.includes('--skip-tts');
 const skipVideo  = args.includes('--skip-video');
 const skipNotion = args.includes('--skip-notion');
 
-const OUTPUT_DIR = path.resolve('spacemolt', 'output', DATE);
-const SCRIPTS_DIR = path.resolve('spacemolt', 'scripts');
+const SCRIPTS_DIR = path.dirname(fileURLToPath(import.meta.url));
+const REPO_ROOT = path.resolve(SCRIPTS_DIR, '..');
+const OUTPUT_DIR = path.join(REPO_ROOT, 'output', DATE);
 
 function step(name, cmd) {
   console.log(`\n${'─'.repeat(60)}`);
@@ -54,7 +62,9 @@ console.log('━'.repeat(60));
 console.log(`SpaceMolt 動画作成パイプライン`);
 console.log(`日付: ${DATE}`);
 console.log(`出力先: ${OUTPUT_DIR}`);
-console.log(`台本: ${skipScript ? 'スキップ' : '実行'}`);
+console.log(`分析: ${skipBrief ? 'スキップ' : '実行'}`);
+console.log(`プロンプト: ${skipPrompt ? 'スキップ' : '実行'}`);
+console.log(`台本: ${skipScript ? 'スキップ' : (openaiScript ? 'OpenAI生成' : 'ローカル生成')}`);
 console.log(`TTS: ${skipTts ? 'スキップ' : '実行'}`);
 console.log(`動画: ${skipVideo ? 'スキップ' : '実行'}`);
 console.log(`Notion: ${skipNotion ? 'スキップ' : '実行'}`);
@@ -63,15 +73,32 @@ console.log('━'.repeat(60));
 // 前提ファイル確認
 checkFile(path.join(OUTPUT_DIR, 'report.json'), 'report.json');
 
-// ── Step 0: 台本生成 ──────────────────────────────────────
+// ── Step 0: ニュース分析 ──────────────────────────────────
+if (!skipBrief) {
+  step('ニュース分析（news_brief.json生成）', `node "${path.join(SCRIPTS_DIR, 'analyze_report.mjs')}" ${DATE}`);
+} else {
+  checkFile(path.join(OUTPUT_DIR, 'news_brief.json'), 'news_brief.json（--skip-brief指定）');
+  console.log('\n⏭ ニュース分析スキップ（既存ファイル使用）');
+}
+
+// ── Step 1: ChatGPT向け編集済みプロンプト生成 ─────────────
+if (!skipPrompt) {
+  step('ChatGPT向けプロンプト生成', `node "${path.join(SCRIPTS_DIR, 'make_prompt.mjs')}" ${DATE}`);
+} else {
+  console.log('\n⏭ ChatGPT向けプロンプト生成スキップ');
+}
+
+// ── Step 2: 台本生成 ──────────────────────────────────────
 if (!skipScript) {
-  step('台本生成（OpenAI GPT-4o）', `node "${path.join(SCRIPTS_DIR, 'generate_script.mjs')}" ${DATE}`);
+  const scriptGenerator = openaiScript ? 'generate_script.mjs' : 'generate_script_local.mjs';
+  const label = openaiScript ? '台本生成（OpenAI）' : '台本生成（ローカル）';
+  step(label, `node "${path.join(SCRIPTS_DIR, scriptGenerator)}" ${DATE}`);
 } else {
   checkFile(path.join(OUTPUT_DIR, 'news_script_tts.txt'), 'news_script_tts.txt（--skip-script指定）');
   console.log('\n⏭ 台本生成スキップ（既存ファイル使用）');
 }
 
-// ── Step 1: 音声生成 ──────────────────────────────────────
+// ── Step 3: 音声生成 ──────────────────────────────────────
 if (!skipTts) {
   step('音声生成（ElevenLabs TTS）', `node "${path.join(SCRIPTS_DIR, 'elevenlabs_tts.mjs')}" ${DATE}`);
 } else {
@@ -79,17 +106,17 @@ if (!skipTts) {
   console.log('\n⏭ 音声生成スキップ（既存ファイル使用）');
 }
 
-// ── Step 2: 字幕・背景素材生成 ────────────────────────────
+// ── Step 4: 字幕・背景素材生成 ────────────────────────────
 step('字幕・背景素材生成', `node "${path.join(SCRIPTS_DIR, 'generate_assets.mjs')}" ${DATE}`);
 
-// ── Step 3: 動画ビルド ────────────────────────────────────
+// ── Step 5: 動画ビルド ────────────────────────────────────
 if (!skipVideo) {
   step('動画ビルド（FFmpeg）', `node "${path.join(SCRIPTS_DIR, 'build_video.mjs')}" ${DATE}`);
 } else {
   console.log('\n⏭ 動画ビルドスキップ');
 }
 
-// ── Step 4: Notionアップロード ────────────────────────────
+// ── Step 6: Notionアップロード ────────────────────────────
 if (!skipNotion) {
   step('Notionアップロード', `node "${path.join(SCRIPTS_DIR, 'notion_upload.mjs')}" ${DATE}`);
 } else {
