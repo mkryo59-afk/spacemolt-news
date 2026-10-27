@@ -1,0 +1,72 @@
+{
+  "src": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27",
+  "dst": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1",
+  "fixed_unit": "030",
+  "old": "10倍近い差があります。",
+  "new": "5倍以上の差があります。",
+  "elapsed_seconds": 207.1,
+  "outputs": {
+    "spacemolt_news.mp4": {
+      "path": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\spacemolt_news.mp4",
+      "bytes": 26291931,
+      "sha256": "2734a57f4f45b460803f9b2aa832e872f197bde2e07fe11e7f98e79f63d83aed"
+    },
+    "news_audio.wav": {
+      "path": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\news_audio.wav",
+      "bytes": 70878030,
+      "sha256": "aa6296bf2c4c05babddb0ec2378d81b0634747870fa69edf71794988b1f69984"
+    },
+    "news_audio.mp3": {
+      "path": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\news_audio.mp3",
+      "bytes": 11814078,
+      "sha256": "a3d1a680630c1825f17d494a4e843016f92300fcce0cd132fada2109d7adac99"
+    },
+    "news_subtitles.srt": {
+      "path": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\news_subtitles.srt",
+      "bytes": 15417,
+      "sha256": "42f03c7c71e52dcadfd4b8ba492d1bfe68a7e90d7221ed1d359dcd2a2e6dc3c9"
+    },
+    "news_script.md": {
+      "path": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\news_script.md",
+      "bytes": 10619,
+      "sha256": "6be76a801baa0a4659797d4bac1d28e0cbac5f7fd6646b6a237387aea18640f7"
+    },
+    "news_script_tts.txt": {
+      "path": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\news_script_tts.txt",
+      "bytes": 10212,
+      "sha256": "cafc9fb9097446c741f83128cec47b7d429789c2422572a41cfb00ee9c556168"
+    },
+    "voicepeak_manifest.json": {
+      "path": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\voicepeak_manifest.json",
+      "bytes": 58874,
+      "sha256": "26c145ee60b5a3625bef3c43fef3e26740ec3a61a42c95d1258e5585d1784d95"
+    },
+    "video_timeline.json": {
+      "path": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\video_timeline.json",
+      "bytes": 1038,
+      "sha256": "49d16aa2e884073775dd613931b53c02a9e1509d9e28f123e3a873772a25bc77"
+    }
+  },
+  "durations": {
+    "mp4": 738.311995,
+    "wav": 738.312,
+    "mp3": 738.312018,
+    "manifest_total": 738.3120000000002,
+    "src_total": 738.3706666666669
+  },
+  "fixed_unit_timing": {
+    "start": 149.21799999999996,
+    "end": 151.05266666666662,
+    "seconds": 1.8346666666666667,
+    "src_seconds": 1.8933333333333333
+  },
+  "reused_units": 133,
+  "srt_blocks": 134,
+  "srt_wrapped_blocks": 45,
+  "frames": [
+    "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\qa\\fixed_unit_030.png",
+    "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\qa\\core_048.png",
+    "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\qa\\core_072.png",
+    "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix1\\qa\\opening.png"
+  ]
+}

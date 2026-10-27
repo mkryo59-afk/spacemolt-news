@@ -35,7 +35,8 @@ const NARRATOR = opt('--narrator', 'Koharu Rikka');
 const SPEED = String(opt('--speed', '100'));
 const PITCH = String(opt('--pitch', '0'));
 const EMOTION = opt('--emotion', '');
-const MAX_LINE = Number(opt('--max-line', '30')); // 全角換算の1行上限（ASCIIは0.5）
+const MAX_LINE = Number(opt('--max-line', '22')); // 全角換算の1行上限（libass の自動折返しが起きない幅。fix1 の実測で 30 は広すぎた）
+const ASCII_W = Number(opt('--ascii-weight', '0.6')); // ASCII 1文字の幅（全角比。Arial の大文字が広いため 0.5 では不足）
 
 const binDir = 'C:\\Users\\mkryo\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin';
 const FFMPEG = process.env.FFMPEG_PATH || path.join(binDir, 'ffmpeg.exe');

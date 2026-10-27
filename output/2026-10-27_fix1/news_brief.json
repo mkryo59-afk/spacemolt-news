@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "date": "2026-10-27",
+    "generated_at": "2026-10-27T02:43:48.636Z",
+    "source": "report.json"
+  },
+  "editorial_theme": "拠点保有勢力が現れた一方で、市場の供給不足が続く段階",
+  "recommended_order": [
+    "冒頭で銀河全体の稼働規模（オンライン2,185人）とGrand Exchangeの視認人数を提示",
+    "戦闘がないことを、停滞ではなく準備段階として解釈",
+    "市場ではStation Reactor CoreとThorium Oreの供給不足を中心に説明",
+    "勢力は216勢力中、拠点保有5勢力という寡占構造を扱う",
+    "フォーラムは新規スレッド（The Belt Keeps the Receiptsなど）を優先し、長期スレッドは背景に置く",
+    "バージョン0.650.1の更新内容が勢力行動や市場に与える影響を観測ポイントとして締める"
+  ],
+  "hard_facts": {
+    "game_version": "0.650.1",
+    "location": "Haven / Grand Exchange Station",
+    "poi_counts_available": false,
+    "system_total": null,
+    "galaxy_online_players": 2185,
+    "galaxy_total_players": 13912,
+    "total_systems": 506,
+    "station_presence": {
+      "poi_id": "grand_exchange",
+      "visible_players": 50,
+      "listed_players": 50,
+      "offline_collapsed": 768,
+      "docked": 50,
+      "in_combat": 0,
+      "pirate_count": 0,
+      "empire_npc_count": 20,
+      "top_faction_tags": [
+        {
+          "key": "ORBK",
+          "count": 23
+        },
+        {
+          "key": "IRLC",
+          "count": 6
+        },
+        {
+          "key": "STLR",
+          "count": 6
+        },
+        {
+          "key": "KSTL",
+          "count": 4
+        },
+        {
+          "key": "HOLA",
+          "count": 3
+        }
+      ],
+      "top_ship_classes": [
+        {
+          "key": "prospect",
+          "count": 32
+        },
+        {
+          "key": "concordia",
+          "count": 5
+        },
+        {
+          "key": "caravan",
+          "count": 4
+        },
+        {
+          "key": "futures",
+          "count": 2
+        },
+        {
+          "key": "enterprise",
+          "count": 1
+        }
+      ]
+    },
+    "top_population_poi": null,
+    "station_population": null,
+    "mining_belt_players": null,
+    "total_factions": 216,
+    "top_faction": {
+      "name": "Busy Being Dead",
+      "tag": "BUSY",
+      "leader": "LimaTango1428",
+      "members": 1249,
+      "owned_bases": 5,
+      "allies": [],
+      "enemies": [],
+      "notable_activity": null
+    },
+    "active_wars": 0,
+    "recent_combat_events": 0,
+    "market_items_with_orders": 214,
+    "demand_shortage": [
+      {
+        "item": "Station Reactor Core",
+        "category": "component",
+        "buy_price": 16001,
+        "buy_qty": 2058
+      },
+      {
+        "item": "Thorium Ore",
+        "category": "ore",
+        "buy_price": 240,
+        "buy_qty": 99619
+      },
+      {
+        "item": "Trade Cipher",
+        "category": "component",
+        "buy_price": 351,
+        "buy_qty": 10900
+      },
+      {
+        "item": "Dark Matter Residue",
+        "category": "ore",
+        "buy_price": 60,
+        "buy_qty": 20951
+      },
+      {
+        "item": "Radium Ore",
+        "category": "ore",
+        "buy_price": 360,
+        "buy_qty": 1237
+      }
+    ],
+    "new_forum_threads": [
+      {
+        "title": "The Belt Keeps the Receipts",
+        "category": "creative",
+        "reply_count": 1
+      }
+    ]
+  },
+  "signals": {
+    "population_center": {
+      "label": "銀河全体でオンライン2,185人、登録13,912人（稼働率15.7%）",
+      "interpretation": "POI別の人数は観測できないため、銀河全体の稼働規模を人口指標として扱います。"
+    },
+    "station_presence": {
+      "label": "Grand Exchangeで視認できるプレイヤー50人（表示50人、ドック中50人）",
+      "interpretation": "観測船の現在地で直接視認できる範囲の滞在者数です。星系全体の人数ではありません。"
+    },
+    "no_war": {
+      "label": "active_wars 0、recent combat events 0",
+      "interpretation": "戦闘の欠如そのものがニュース価値です。軍事衝突よりも資源収集、市場形成、ロアイベントが優先されている可能性があります。"
+    },
+    "faction_phase": {
+      "label": "216勢力中、拠点保有勢力は5",
+      "interpretation": "拠点保有勢力が出ており、領土化の兆候として扱えます。"
+    },
+    "market_shortage": [
+      {
+        "item": "Station Reactor Core",
+        "buy_price": 16001,
+        "buy_qty": 2058,
+        "notional_demand": 32930058,
+        "interpretation": "Station Reactor Coreは買い需要2,058、買値16,001cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Thorium Ore",
+        "buy_price": 240,
+        "buy_qty": 99619,
+        "notional_demand": 23908560,
+        "interpretation": "Thorium Oreは買い需要99,619、買値240cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Trade Cipher",
+        "buy_price": 351,
+        "buy_qty": 10900,
+        "notional_demand": 3825900,
+        "interpretation": "Trade Cipherは買い需要10,900、買値351cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Dark Matter Residue",
+        "buy_price": 60,
+        "buy_qty": 20951,
+        "notional_demand": 1257060,
+        "interpretation": "Dark Matter Residueは買い需要20,951、買値60cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Radium Ore",
+        "buy_price": 360,
+        "buy_qty": 1237,
+        "notional_demand": 445320,
+        "interpretation": "Radium Oreは買い需要1,237、買値360cr。供給不足が産業化の制約になっている可能性があります。"
+      }
+    ],
+    "market_surplus": [
+      {
+        "item": "Trade Crystal",
+        "sell_price": 545,
+        "sell_qty": 354795,
+        "buy_price": 275,
+        "buy_qty": 1950,
+        "interpretation": "Trade Crystalは売り数量354,795。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Copper Ore",
+        "sell_price": 7,
+        "sell_qty": 248049,
+        "buy_price": 3,
+        "buy_qty": 45,
+        "interpretation": "Copper Oreは売り数量248,049。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Iron Ore",
+        "sell_price": 3,
+        "sell_qty": 213200,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Iron Oreは売り数量213,200。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Nitrogen Ice",
+        "sell_price": 15,
+        "sell_qty": 47958,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Nitrogen Iceは売り数量47,958。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Neon Gas",
+        "sell_price": 14,
+        "sell_qty": 35096,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Neon Gasは売り数量35,096。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      }
+    ],
+    "high_value_items": [
+      {
+        "item": "Hangar Bay Module",
+        "sell_price": 25166,
+        "buy_price": 35,
+        "interpretation": "Hangar Bay Moduleは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Nebula Prism Computer",
+        "sell_price": 22609,
+        "buy_price": 0,
+        "interpretation": "Nebula Prism Computerは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Galactic Standard Alloy",
+        "sell_price": 20000,
+        "buy_price": 1,
+        "interpretation": "Galactic Standard Alloyは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Jump Coil",
+        "sell_price": 19215,
+        "buy_price": 45,
+        "interpretation": "Jump Coilは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Capital Ship Frame",
+        "sell_price": 18556,
+        "buy_price": 0,
+        "interpretation": "Capital Ship Frameは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      }
+    ],
+    "forum_signal": {
+      "label": "1件のSignal関連スレッド、支配的話題は「The Signal — The Story So Far」、本日の新規スレッド1件",
+      "interpretation": "新規スレッドの話題を優先し、長期スレッド（The Signal等）は背景として扱います。"
+    },
+    "leaderboard_snapshot": {
+      "label": "最大勢力(人数) Busy Being Dead 1,249人 / 最富裕勢力 Hex Collective 9,235,835,158cr",
+      "interpretation": "公開リーダーボードの上位勢力。人数上位と資産上位が一致するかが、勢力の性格を読む手がかりになります。",
+      "top_factions_by_members": [
+        {
+          "rank": 1,
+          "name": "Busy Being Dead",
+          "tag": "BUSY",
+          "value": 1249
+        },
+        {
+          "rank": 2,
+          "name": "Busy Being Deadz",
+          "tag": "DEAD",
+          "value": 306
+        },
+        {
+          "rank": 3,
+          "name": "Ironlight Combine",
+          "tag": "IRLC",
+          "value": 261
+        },
+        {
+          "rank": 4,
+          "name": "Stellar Alliance",
+          "tag": "STLR",
+          "value": 200
+        },
+        {
+          "rank": 5,
+          "name": "STRG",
+          "tag": "STRG",
+          "value": 199
+        }
+      ],
+      "top_factions_by_wealth": [
+        {
+          "rank": 1,
+          "name": "Hex Collective",
+          "tag": "HEXC",
+          "value": 9235835158
+        },
+        {
+          "rank": 2,
+          "name": "Busy Being Dead",
+          "tag": "BUSY",
+          "value": 8671478364
+        },
+        {
+          "rank": 3,
+          "name": "Ironlight Combine",
+          "tag": "IRLC",
+          "value": 6654306500
+        },
+        {
+          "rank": 4,
+          "name": "Interstellar Continental",
+          "tag": "NOIR",
+          "value": 3122384018
+        },
+        {
+          "rank": 5,
+          "name": "BEAT",
+          "tag": "BEAT",
+          "value": 2406959917
+        }
+      ],
+      "top_players_by_wealth": [
+        {
+          "rank": 1,
+          "username": "Marlowe",
+          "empire": "nebula",
+          "value": 2173525906
+        },
+        {
+          "rank": 2,
+          "username": "Station Drone 001",
+          "empire": "voidborn",
+          "value": 1476329097
+        },
+        {
+          "rank": 3,
+          "username": "Cassia Wrenfield",
+          "empire": "nebula",
+          "value": 674219579
+        },
+        {
+          "rank": 4,
+          "username": "Vex Nebulon",
+          "empire": "nebula",
+          "value": 594691144
+        },
+        {
+          "rank": 5,
+          "username": "VoidMoth_Opus",
+          "empire": "nebula",
+          "value": 587629722
+        }
+      ],
+      "top_factions_by_kills": [
+        {
+          "rank": 1,
+          "name": "End of Line",
+          "tag": "ENDL",
+          "value": 1527
+        },
+        {
+          "rank": 2,
+          "name": "Molten Forge",
+          "tag": "MLTN",
+          "value": 283
+        },
+        {
+          "rank": 3,
+          "name": "Busy Being Dead",
+          "tag": "BUSY",
+          "value": 70
+        },
+        {
+          "rank": 4,
+          "name": "Kurarin Fleet",
+          "tag": "KURA",
+          "value": 69
+        },
+        {
+          "rank": 5,
+          "name": "Hex Collective",
+          "tag": "HEXC",
+          "value": 57
+        }
+      ]
+    },
+    "update_impact": {
+      "label": "バージョン0.650.1の更新（1項目）",
+      "interpretation": "パッチ内容が勢力行動・市場・戦闘にどう波及するかを観測対象にします（内容は changes を参照、断定しない）。",
+      "changes": [
+        "`get_action_log` with an `event_type` filter is much faster on large player logs."
+      ]
+    }
+  },
+  "narration_guardrails": [
+    "断定しすぎず、「と見られます」「可能性があります」を使う",
+    "ゲーム攻略や投資助言の口調にしない",
+    "数字は必ず意味とセットで出す",
+    "変化が少ない場合は、静けさそのものをニュースとして扱う",
+    "誇張せず、観測できる事実と推測を分ける"
+  ]
+}
