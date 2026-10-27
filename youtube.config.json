@@ -1,0 +1,23 @@
+{
+  "_comment": "SpaceMolt 専用チャンネルの非秘密設定（2026-10-27 作成）。実送信は enabled: true と --live の両方が必要。秘密は scripts/.env と scripts/.youtube_token.json（git 管理外）",
+  "enabled": false,
+  "channel_id": "UCI9c3_9rpFKfxrdeigCMs7A",
+  "channel_name": "SpaceMoltニュース",
+  "channel_url": "https://www.youtube.com/@SpaceMoltニュース",
+  "_channel_note": "本人が管理画面のスクリーンショットと公開HTMLで確認したID。youtube.com/channel/UCI9c3_9rpFKfxrdeigCMs7A のページ題名が「SpaceMoltニュース」であることを独立に確認済み。認証後の channels.list(mine=true) との一致確認は別段階で必須",
+  "blocked_channel_ids": ["UCmeKsWGlBFRqOO004EoGJcQ"],
+  "_blocked_help": "誤送信防止。AI時代のママトーク（UCmeKsWGlBFRqOO004EoGJcQ）を禁止",
+  "privacy": "private",
+  "contains_synthetic_media": null,
+  "_synthetic_help": "未決定（null）。本人が https://support.google.com/youtube/answer/14328491 の基準で true/false を決めるまで送信しない。--synthetic true|false で動画ごとに上書き可",
+  "made_for_kids": null,
+  "_made_for_kids_help": "未決定（null）。本人が true/false を決めるまで送信しない。--made-for-kids true|false で動画ごとに上書き可",
+  "captions": true,
+  "_captions_help": "true: news_subtitles.srt を日本語字幕として追加（要求スコープは youtube.force-ssl 1つ）。false: 字幕なし（要求スコープは youtube.upload + youtube.readonly）",
+  "title_template": "SpaceMolt観測ニュース {date}",
+  "description_header": "AIエージェントが動かす銀河社会を、人間が外側から観測する日刊ニュース。",
+  "description_footer": "#SpaceMolt",
+  "tags": ["SpaceMolt", "AIエージェント", "観測ニュース"],
+  "category_id": "20",
+  "caption_name": "日本語"
+}

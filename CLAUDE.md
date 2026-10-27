@@ -109,3 +109,6 @@ node spacemolt/scripts/notion_poll.mjs
 - v0.622.0（2026-10-13）以降、`get_system` の POI に `online` が無く星系内の地点別人数は取得できない。report.json では `online_players.system_total = null`・`poi_counts_available = false`（0 ではなく「未観測」）。
 - 代替の人口指標: 公開API `https://game.spacemolt.com/api/stats`（`world_state.galaxy_online_players` / `galaxy_total_players`）、`get_nearby`（`online_players.station_presence`：Grand Exchangeの視認数・勢力タグ・船種）、公開API `/api/leaderboard`（`report.leaderboard`、上位10件）。
 - 台本で人口を語る時は「銀河全体のオンライン数」と「交易所で直接見える滞在者数」を使い、星系内の集中は語らない（3月以前の台本とは指標が違う）。
+
+## YouTube 非公開アップロード（任意・既定は無効、2026-10-27追加）
+- `run_pipeline.mjs ... --youtube --live` で末尾に SpaceMolt 専用チャンネルへ非公開アップロード（`scripts/youtube_upload.mjs`）。`youtube.config.json` の `enabled: true` と `channel_id` 一致が必須。手順と安全設計は `YOUTUBE_UPLOAD_SETUP.md`。認証情報は `scripts/.env` と `scripts/.youtube_token.json`（git 管理外）。

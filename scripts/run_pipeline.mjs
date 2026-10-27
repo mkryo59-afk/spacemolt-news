@@ -14,6 +14,10 @@
  *   --skip-tts     音声生成をスキップ（既存のnews_audio.mp3を使用）
  *   --skip-video   動画生成をスキップ
  *   --skip-notion  Notionアップロードをスキップ
+ *   --youtube      末尾に SpaceMolt 専用チャンネルへの YouTube 非公開アップロードを実行（既定は無し）
+ *   --live         --youtube の実送信を許可（youtube.config.json の enabled も true が必要。無ければドライラン）
+ *   --synthetic true|false  containsSyntheticMedia を動画ごとに指定（youtube_upload.mjs に渡す）
+ *   --made-for-kids true|false  selfDeclaredMadeForKids を動画ごとに指定（youtube_upload.mjs に渡す）
  *
  * 前提条件:
  *   spacemolt/output/YYYY-MM-DD/report.json  ← merge_data.mjs で生成
@@ -34,6 +38,11 @@ const skipTts    = args.includes('--skip-tts');
 const ttsEngine  = (() => { const i = args.indexOf('--tts'); return i >= 0 && args[i + 1] ? args[i + 1] : 'voicepeak'; })();
 const skipVideo  = args.includes('--skip-video');
 const skipNotion = args.includes('--skip-notion');
+const doYoutube  = args.includes('--youtube');
+const ytLive     = args.includes('--live');
+const ytOpt = (n) => { const i = args.indexOf(n); return i >= 0 && args[i + 1] ? args[i + 1] : ''; };
+const ytSynthetic = ytOpt('--synthetic');
+const ytKids = ytOpt('--made-for-kids');
 
 const SCRIPTS_DIR = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(SCRIPTS_DIR, '..');
@@ -70,6 +79,7 @@ console.log(`台本: ${skipScript ? 'スキップ' : (openaiScript ? 'OpenAI生�
 console.log(`TTS: ${skipTts ? 'スキップ' : `実行（${ttsEngine}）`}`);
 console.log(`動画: ${skipVideo ? 'スキップ' : '実行'}`);
 console.log(`Notion: ${skipNotion ? 'スキップ' : '実行'}`);
+console.log(`YouTube: ${doYoutube ? (ytLive ? '実行（--live、config.enabled が true なら実送信）' : 'ドライラン') : 'なし'}`);
 console.log('━'.repeat(60));
 
 // 前提ファイル確認
@@ -141,6 +151,12 @@ if (!skipNotion) {
   step('Notionアップロード', `node "${path.join(SCRIPTS_DIR, 'notion_upload.mjs')}" ${DATE}`);
 } else {
   console.log('\n⏭ Notionアップロードスキップ');
+}
+
+// ── Step 7: YouTube 非公開アップロード（--youtube 指定時のみ。既定は無し） ──
+if (doYoutube) {
+  const ytArgs = [DATE, ytLive ? '--live' : '', ytSynthetic ? `--synthetic ${ytSynthetic}` : '', ytKids ? `--made-for-kids ${ytKids}` : ''].filter(Boolean).join(' ');
+  step('YouTube アップロード（SpaceMolt専用・非公開）', `node "${path.join(SCRIPTS_DIR, 'youtube_upload.mjs')}" ${ytArgs}`);
 }
 
 // ── 完了サマリー ──────────────────────────────────────────

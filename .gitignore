@@ -17,3 +17,10 @@ output/**/*.wav
 output/**/voice/
 output/**/voice_probe/
 output/**/*_run.log
+
+# YouTube アップロード工程（2026-10-27）
+scripts/.youtube_token.json
+output/**/youtube_upload.dryrun.json
+output/**/youtube_upload.session.json
+output/**/youtube_upload.lock
+output/**/*.tmp-*
