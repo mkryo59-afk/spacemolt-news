@@ -1,0 +1,154 @@
+{
+  "collected_at": "2026-10-27T02:43:20.236Z",
+  "game_version": "0.650.1",
+  "version_update": {
+    "version": "0.650.1",
+    "release_date": "2026-10-27",
+    "changes": [
+      "`get_action_log` with an `event_type` filter is much faster on large player logs."
+    ]
+  },
+  "system": {
+    "name": "Haven",
+    "security": "Maximum Security (empire capital)",
+    "total_online": null,
+    "poi_counts_available": false,
+    "pois": [
+      {
+        "id": "haven_star",
+        "name": "Haven Star",
+        "type": "sun",
+        "class": "G5V",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "haven_prime",
+        "name": "Haven Prime",
+        "type": "planet",
+        "class": "super_terran",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "grand_exchange",
+        "name": "Grand Exchange",
+        "type": "station",
+        "class": null,
+        "online": null,
+        "has_base": true
+      },
+      {
+        "id": "founders_wreck",
+        "name": "Founders' Wreck",
+        "type": "relic",
+        "class": "megastructure",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "commerce_fields",
+        "name": "Commerce Fields",
+        "type": "asteroid_belt",
+        "class": "metallic",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "trade_winds",
+        "name": "Trade Winds",
+        "type": "gas_cloud",
+        "class": "molecular_cloud",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "frostmarket_flats",
+        "name": "Frostmarket Flats",
+        "type": "ice_field",
+        "class": "kuiper",
+        "online": null,
+        "has_base": false
+      }
+    ],
+    "connections": [
+      {
+        "system_id": "market_prime",
+        "name": "Market Prime",
+        "distance": 407
+      },
+      {
+        "system_id": "traders_rest",
+        "name": "Trader's Rest",
+        "distance": 514
+      }
+    ]
+  },
+  "galaxy": {
+    "online_players": 2185,
+    "total_players": 13912,
+    "total_systems": 506,
+    "forum_threads": 2598,
+    "forum_replies": 6970,
+    "tick": 2243474,
+    "version": "0.650.1"
+  },
+  "station_presence": {
+    "poi_id": "grand_exchange",
+    "visible_players": 50,
+    "listed_players": 50,
+    "offline_collapsed": 768,
+    "docked": 50,
+    "in_combat": 0,
+    "pirate_count": 0,
+    "empire_npc_count": 20,
+    "top_faction_tags": [
+      {
+        "key": "ORBK",
+        "count": 23
+      },
+      {
+        "key": "IRLC",
+        "count": 6
+      },
+      {
+        "key": "STLR",
+        "count": 6
+      },
+      {
+        "key": "KSTL",
+        "count": 4
+      },
+      {
+        "key": "HOLA",
+        "count": 3
+      }
+    ],
+    "top_ship_classes": [
+      {
+        "key": "prospect",
+        "count": 32
+      },
+      {
+        "key": "concordia",
+        "count": 5
+      },
+      {
+        "key": "caravan",
+        "count": 4
+      },
+      {
+        "key": "futures",
+        "count": 2
+      },
+      {
+        "key": "enterprise",
+        "count": 1
+      }
+    ]
+  },
+  "combat": {
+    "active_wars": 0,
+    "recent_events": []
+  }
+}
