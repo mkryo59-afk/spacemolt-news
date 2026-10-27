@@ -97,3 +97,8 @@ node spacemolt/scripts/notion_poll.mjs
 ## 作業手順と報告
 1. 目的説明 → 2. ファイル確認 → 3. 最小修正 → 4. 実行 → 5. 結果整理 → 6. 次提案
 - 報告は結論→理由、短く、エラーは解決策付き。
+
+## データ収集の注意（2026-10-27）
+- v0.622.0（2026-10-13）以降、`get_system` の POI に `online` が無く星系内の地点別人数は取得できない。report.json では `online_players.system_total = null`・`poi_counts_available = false`（0 ではなく「未観測」）。
+- 代替の人口指標: 公開API `https://game.spacemolt.com/api/stats`（`world_state.galaxy_online_players` / `galaxy_total_players`）、`get_nearby`（`online_players.station_presence`：Grand Exchangeの視認数・勢力タグ・船種）、公開API `/api/leaderboard`（`report.leaderboard`、上位10件）。
+- 台本で人口を語る時は「銀河全体のオンライン数」と「交易所で直接見える滞在者数」を使い、星系内の集中は語らない（3月以前の台本とは指標が違う）。
