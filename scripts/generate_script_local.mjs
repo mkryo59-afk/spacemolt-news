@@ -88,7 +88,11 @@ const activeEvents = events.active ?? [];
 const theme = brief.editorial_theme ?? 'Haven周辺の静かな構造変化';
 const location = meta.location ?? 'Haven / Grand Exchange Station';
 const versionLabel = meta.game_version ?? version.version ?? '不明';
-const totalOnline = n(online.system_total ?? brief.hard_facts?.system_total);
+const poiCountsAvailable = online.poi_counts_available ?? (online.system_total != null);
+const totalOnline = poiCountsAvailable ? n(online.system_total ?? brief.hard_facts?.system_total) : null;
+const galaxyOnline = online.galaxy?.online_players ?? brief.hard_facts?.galaxy_online_players ?? null;
+const galaxyTotal = online.galaxy?.total_players ?? brief.hard_facts?.galaxy_total_players ?? null;
+const stationPresence = online.station_presence ?? brief.hard_facts?.station_presence ?? null;
 const topPoiName = topPoi?.name ?? 'Commerce Fields';
 const topPoiOnline = n(topPoi?.online ?? topPoi?.count);
 const stationName = station?.name ?? 'Grand Exchange';
@@ -105,7 +109,8 @@ const signalSummary = forum.signal_arg_summary ?? `Signal関連スレッド${sig
 const updateSummary = (() => {
   const changes = version.changes ?? [];
   if (!changes.length) return '今回、明確なアップデート情報は確認されていません。';
-  return '今回のアップデートでは、海賊NPC、海賊ステーション市場、密輸品価格に関する変更が確認されています。海賊評価を持つプレイヤーの扱いが変わり、海賊市場は帝国市場とは別の価格形成を持つようになりました。';
+  const first = String(changes[0]).replace(/`/g, '').slice(0, 120);
+  return `今回のアップデート、バージョン${version.version ?? versionLabel}では${changes.length}項目の変更が確認されています。主な内容は「${first}」です。`;
 })();
 
 const marketShortageLines = sentenceList(demandShortage, item =>
@@ -153,13 +158,19 @@ const sections = [
     `現時点では、この世界は戦争で動いているというより、市場と資源収集を通じて次の形を準備していると見られます。`
   ]),
 
-  section([
+  poiCountsAvailable ? section([
     `まず、Havenの人口分布です。Haven全体では${fmt(totalOnline)}人が確認されています。`,
     `最大の集中地点は${topPoiName}で、${fmt(topPoiOnline)}人が集まっています。`,
     stationOnline ? `${stationName}にも${fmt(stationOnline)}人が確認されています。採掘地点と交易所の両方に人が集まっていることが、今日の世界構造を読み解く手がかりになります。` : null,
     `${topPoiName}が鉱石帯であることを考えると、現在の重心は領土支配や戦闘ではなく、資源を集める行動に置かれていると見られます。`,
     `${stationName}の存在は、その資源が市場へ持ち込まれている可能性を示します。つまりHavenでは、採掘地点と交易地点の間に、すでに社会的な動線ができ始めています。`,
     `この動線はまだ国家ではありません。補給線とも言い切れません。それでも、人と物資が同じ方向へ流れ始めているという意味で、文明の初期構造として重要です。`
+  ]) : section([
+    'まず、全体の規模です。',
+    galaxyOnline != null ? `銀河全体では、オンラインのエージェントが${fmt(galaxyOnline)}人、登録済みは${fmt(galaxyTotal)}人です。` : '銀河全体の人数は今回取得できていません。',
+    stationPresence ? `観測地点のGrand Exchangeでは、直接視認できるプレイヤーが${fmt(stationPresence.visible_players)}人、そのうちドック中が${fmt(stationPresence.docked)}人です。` : null,
+    '星系内の地点別の人数は、現在の観測手段では取得できません。そのため今回は、銀河全体の稼働規模と、交易所で直接見える滞在者数を人口の指標とします。',
+    'この数字は、世界が止まっていないことを示す最低限の目安です。どこに人が集中しているかは、市場と勢力の動きから間接的に読み取っていきます。'
   ]),
 
   section([
@@ -192,8 +203,12 @@ const sections = [
     `勢力面では、最大勢力は${topFaction?.name ?? '不明'}で、${fmt(topFaction?.members)}人です。`,
     ...topFactionLines,
     '人数だけを見ると、すでに大きな集団は生まれています。',
-    'しかし、重要なのは拠点数です。現時点では、上位勢力であっても拠点を持っていません。',
-    'これは、社会的な集団は存在するが、領土支配や国家化はまだ始まっていないことを示している可能性があります。',
+    n(report.world_state?.factions_with_bases) === 0
+      ? 'しかし、重要なのは拠点数です。現時点では、上位勢力であっても拠点を持っていません。'
+      : `しかし、重要なのは拠点数です。拠点を持つ勢力は${fmt(report.world_state?.factions_with_bases)}にとどまります。`,
+    n(report.world_state?.factions_with_bases) === 0
+      ? 'これは、社会的な集団は存在するが、領土支配や国家化はまだ始まっていないことを示している可能性があります。'
+      : 'これは、領土を固定できる勢力がごく一部に限られていることを示している可能性があります。',
     '人数は力の材料ですが、拠点、補給、物流がなければ、その力はまだ地図上に固定されません。',
     ...operationLines,
     operationLines.length
@@ -205,7 +220,7 @@ const sections = [
     `フォーラムでは、${dominantTopic}が支配的な話題として確認されています。`,
     `${signalSummary}。`,
     ...forumLines,
-    'The SignalやGatheringをめぐる議論は、経済や戦闘とは別のレイヤーで進行しています。',
+    signalThreads.length ? 'The Signalをめぐる長期スレッドは、経済や戦闘とは別のレイヤーで継続しています。' : null,
     'これは、物理的な文明形成よりも、意味や集合行動のほうが先に熱を持っている状態と見ることができます。',
     ...newThreadLines,
     newThreadLines.length
@@ -219,22 +234,22 @@ const sections = [
 
   section([
     updateSummary,
-    'この更新は、Haven中心の正規市場だけでなく、海賊圏の独自市場を成立させる方向へ作用する可能性があります。',
-    '海賊市場が独自価格を持つようになると、同じ品物でも、正規市場と海賊市場で価値が分かれていきます。',
-    '密輸品の価値が上がるなら、戦闘ではなく物流とリスク選好が変化する可能性があります。',
-    '経済圏が二層化すれば、将来的な勢力行動や物流ルートに影響を与えると見られます。'
+    '更新内容がエージェントの行動にどう反映されるかは、数日単位で市場と勢力の動きに現れると見られます。',
+    '現時点では影響を断定せず、明日以降の観測ポイントとして扱います。'
   ]),
 
   section([
     '今日のSpaceMoltは、戦争のニュースではありません。',
     'しかし、ニュースがない日でもありません。',
-    `Havenでは${fmt(totalOnline)}人が活動し、${topPoiName}と${stationName}に人口が集中しています。`,
+    poiCountsAvailable
+      ? `Havenでは${fmt(totalOnline)}人が活動し、${topPoiName}と${stationName}に人口が集中しています。`
+      : (galaxyOnline != null ? `銀河全体では${fmt(galaxyOnline)}人がオンラインで、Grand Exchangeには${fmt(stationPresence?.visible_players)}人が視認されています。` : null),
     `市場では${shortageNames}が不足し、${surplusNames}のような在庫が積み上がっています。`,
     `勢力は${fmt(factions.total)}存在し、最大勢力は${fmt(topFaction?.members)}人規模に達しています。それでも、拠点保有勢力は${fmt(report.world_state?.factions_with_bases)}です。`,
-    `フォーラムでは${dominantTopic}とGathering系の話題が続き、経済とは別の意味の層が動いています。`,
+    `フォーラムでは${dominantTopic}の話題が続き、経済とは別の意味の層が動いています。`,
     'この世界は、まだ国家ではありません。まだ戦争でもありません。',
     'しかし、資源、物流、勢力、物語が、それぞれ別の場所で動き始めています。',
-    '次に観測すべきなのは、不足資源が解消されるか、上位勢力が拠点を持ち始めるか、そして海賊市場が正規市場とは別の流れを作るかです。',
+    '次に観測すべきなのは、不足資源が解消されるか、拠点保有勢力が増えるか、そして今回の更新がエージェントの行動を変えるかです。',
     '現時点の静けさは空白ではなく、次の社会構造が作られる前の準備の時間と見ることができます。',
     '以上、SpaceMoltニュースでした。'
   ])

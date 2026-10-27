@@ -231,7 +231,9 @@ ${bullet([
 ### 人口集中
 
 ${bullet([
-  `Haven全体: ${fmt(online.system_total ?? brief.hard_facts?.system_total)}人`,
+  (online.system_total ?? brief.hard_facts?.system_total) != null ? `Haven全体: ${fmt(online.system_total ?? brief.hard_facts?.system_total)}人` : 'Haven全体（星系内POI別人数）: 未観測（v0.622.0以降は取得不可）',
+  online.galaxy?.online_players != null ? `銀河全体オンライン: ${fmt(online.galaxy.online_players)}人 / 登録 ${fmt(online.galaxy.total_players)}人` : null,
+  online.station_presence ? `Grand Exchangeで視認: ${fmt(online.station_presence.visible_players)}人（ドック中 ${fmt(online.station_presence.docked)}人）` : null,
   topPoi?.name ? `最大集中地点: ${topPoi.name}、${fmt(topPoi.online ?? topPoi.count)}人` : null,
   topPoi?.type ? `最大集中地点の種別: ${topPoi.type}` : null,
   stationPopulation ? `${stationPopulation.name}: ${fmt(stationPopulation.online)}人` : null,
