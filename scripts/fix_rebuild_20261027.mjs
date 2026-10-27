@@ -165,7 +165,7 @@ ff(['-i', WAV_OUT, '-c:a', 'libmp3lame', '-b:a', '128k', '-ar', '44100', '-ac', 
 log(`再連結: ${cursor.toFixed(3)}s（原本 ${srcManifest.total_seconds.toFixed(3)}s、差 ${(cursor - srcManifest.total_seconds).toFixed(3)}s）`);
 
 // ── 6. SRT（英語名の途中で割れない明示改行） ──────────────────
-const width = ch => (/[\x20-\x7E]/.test(ch) ? 0.5 : 1);
+const width = ch => (/[\x20-\x7E]/.test(ch) ? ASCII_W : 1);
 const textWidth = s => [...s].reduce((a, c) => a + width(c), 0);
 function tokens(s) { // 改行してよい位置で分割: 「、」「。」の後ろ、英数字塊の前後（英数字塊の内側では割らない）
   const out = []; let cur = '';
