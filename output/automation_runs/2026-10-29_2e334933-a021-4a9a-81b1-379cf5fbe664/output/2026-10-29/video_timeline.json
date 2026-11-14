@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-29",
+  "generated_at": "2026-10-29T07:24:40.232Z",
+  "total_seconds": 349.6186666666665,
+  "segments": [
+    {
+      "svg": "bg_opening.svg",
+      "start": 0,
+      "sections": [
+        "オープニング"
+      ],
+      "duration": 32.569
+    },
+    {
+      "svg": "bg_system.svg",
+      "start": 32.569,
+      "sections": [
+        "観測範囲と戦況"
+      ],
+      "duration": 35.374
+    },
+    {
+      "svg": "bg_faction.svg",
+      "start": 67.943,
+      "sections": [
+        "勢力"
+      ],
+      "duration": 45.375
+    },
+    {
+      "svg": "bg_market.svg",
+      "start": 113.318,
+      "sections": [
+        "市場の注文"
+      ],
+      "duration": 83.887
+    },
+    {
+      "svg": "bg_system.svg",
+      "start": 197.205,
+      "sections": [
+        "精錬の記録",
+        "一回の調査結果",
+        "更新とまとめ"
+      ],
+      "duration": 152.414
+    }
+  ]
+}

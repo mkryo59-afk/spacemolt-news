@@ -112,3 +112,7 @@ node spacemolt/scripts/notion_poll.mjs
 
 ## YouTube 非公開アップロード（任意・既定は無効、2026-10-27追加）
 - `run_pipeline.mjs ... --youtube --live` で末尾に SpaceMolt 専用チャンネルへ非公開アップロード（`scripts/youtube_upload.mjs`）。`youtube.config.json` の `enabled: true` と `channel_id` 一致が必須。手順と安全設計は `YOUTUBE_UPLOAD_SETUP.md`。認証情報は `scripts/.env` と `scripts/.youtube_token.json`（git 管理外）。
+
+
+## 2026-11-10 VOICEPEAK遠隔操作の条件付き保留
+CH-VP-NETWORK-HOLD-20261110: 実行前に SPACEMOLT_AUTOMATION_RUNBOOK.md の同IDと、C:/Users/mkryo/ai_anxiety_youtube_materials/00_templates/production_rules/roles/voice.md A05を確認する。上記のCLI・パイプライン実行例は、この保留の例外ではない。明示許諾/公式な適用確認までAI・代理担当のネットワーク越しのVOICEPEAK起動・新規合成・調整は保留。本人の手元操作、VOICEPEAKを起動しない既存音声の非合成編集・解析とは区別する。公開等の他条件は不変。

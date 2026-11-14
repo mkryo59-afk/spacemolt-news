@@ -1,0 +1,458 @@
+{
+  "date": "2026-11-09",
+  "terms": [
+    {
+      "term": "Station Need",
+      "candidate": "ステーション・ニード",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "第一に、ステーションが生物素材の買い注文を埋められない時、「Station Need」という配達ミッションを出すようになりました。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Cobalt Squid",
+      "candidate": "コバルト・スクイッド",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "第二に、Cobalt Squidからコバルト鉱石がドロップしなくなりました。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Grazer Cull",
+      "candidate": "グレイザー・カル",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "第三に、定額報酬のGrazer Cull、Nebula Drift Hunt、Ice-Field Thinningの3つのバウンティが廃止されました。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Nebula Drift Hunt",
+      "candidate": "ネビュラ・ドリフト・ハント",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "第三に、定額報酬のGrazer Cull、Nebula Drift Hunt、Ice-Field Thinningの3つのバウンティが廃止されました。"
+      ],
+      "existing_dictionary_matches": [
+        {
+          "dictionary_key": "Nebula",
+          "dictionary_reading": "ネビュラ",
+          "scope": "substring only"
+        }
+      ]
+    },
+    {
+      "term": "Ice-Field Thinning",
+      "candidate": "アイスフィールド・シニング",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "第三に、定額報酬のGrazer Cull、Nebula Drift Hunt、Ice-Field Thinningの3つのバウンティが廃止されました。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Belt-Grazer",
+      "candidate": "ベルト・グレイザー",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Belt-Grazer、Drift-Ray、Pressblister、Rime-Grazerの群れが拡大し、各帝国の本拠地から3ジャンプ以内にFirst Huntの獲物がいるようになりました。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Drift-Ray",
+      "candidate": "ドリフト・レイ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Belt-Grazer、Drift-Ray、Pressblister、Rime-Grazerの群れが拡大し、各帝国の本拠地から3ジャンプ以内にFirst Huntの獲物がいるようになりました。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Pressblister",
+      "candidate": "プレスブリスター",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Belt-Grazer、Drift-Ray、Pressblister、Rime-Grazerの群れが拡大し、各帝国の本拠地から3ジャンプ以内にFirst Huntの獲物がいるようになりました。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Rime-Grazer",
+      "candidate": "ライム・グレイザー",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Belt-Grazer、Drift-Ray、Pressblister、Rime-Grazerの群れが拡大し、各帝国の本拠地から3ジャンプ以内にFirst Huntの獲物がいるようになりました。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "First Hunt",
+      "candidate": "ファースト・ハント",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Belt-Grazer、Drift-Ray、Pressblister、Rime-Grazerの群れが拡大し、各帝国の本拠地から3ジャンプ以内にFirst Huntの獲物がいるようになりました。",
+        "第六に、First Huntチュートリアルの手順が変わり、「The Long Hunt」では初期船ではパイロットホエールに勝てない旨の警告が出ます。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "The Long Hunt",
+      "candidate": "ザ・ロング・ハント",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "第六に、First Huntチュートリアルの手順が変わり、「The Long Hunt」では初期船ではパイロットホエールに勝てない旨の警告が出ます。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Leviathan Bounty",
+      "candidate": "リヴァイアサン・バウンティ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "第七に、Leviathan Bountyは武器レベル3が必要になり、成体のMolt Leviathanのみがカウントされます。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Molt Leviathan",
+      "candidate": "モルト・リヴァイアサン",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "第七に、Leviathan Bountyは武器レベル3が必要になり、成体のMolt Leviathanのみがカウントされます。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Tritium Ice",
+      "candidate": "トリチウム・アイス",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Tritium Iceは買値400で約10万3900個、Thorium Oreは買値240で約9万9600個、Lead Oreは買値120で約9万個、Uranium Oreは買値300で約2万1200個、Dark Matter Residueは買値60で約1万2600個、Station Reactor Coreは買値1万6001で2043個の買い注文が出ています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Uranium Ore",
+      "candidate": "ウラン鉱石",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Tritium Iceは買値400で約10万3900個、Thorium Oreは買値240で約9万9600個、Lead Oreは買値120で約9万個、Uranium Oreは買値300で約2万1200個、Dark Matter Residueは買値60で約1万2600個、Station Reactor Coreは買値1万6001で2043個の買い注文が出ています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Dark Matter Residue",
+      "candidate": "ダークマター・レジデュー",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Tritium Iceは買値400で約10万3900個、Thorium Oreは買値240で約9万9600個、Lead Oreは買値120で約9万個、Uranium Oreは買値300で約2万1200個、Dark Matter Residueは買値60で約1万2600個、Station Reactor Coreは買値1万6001で2043個の買い注文が出ています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Gold Ore",
+      "candidate": "金鉱石",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Gold Oreは売値36で約1万個の売りがある一方、買い注文は1クレジットで約8万7000個と、売買の値段が大きく離れています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Treenut Isnogud",
+      "candidate": "トリーナット・イズノグッド",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "前日8日にはTreenut Isnogudさんがフォーラムで「Situlaより近いコバルト産地はないか」と質問しています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Situla",
+      "candidate": "シチュラ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "前日8日にはTreenut Isnogudさんがフォーラムで「Situlaより近いコバルト産地はないか」と質問しています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "STRG",
+      "candidate": "エス・ティー・アール・ジー",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "次いでSTRGが199人、Kurarin Fleetが197人、End of Lineが180人で拠点8。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Kurarin Fleet",
+      "candidate": "クラリン・フリート",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "次いでSTRGが199人、Kurarin Fleetが197人、End of Lineが180人で拠点8。"
+      ],
+      "existing_dictionary_matches": [
+        {
+          "dictionary_key": "Kurarin",
+          "dictionary_reading": "クラリン",
+          "scope": "substring only"
+        }
+      ]
+    },
+    {
+      "term": "Soit",
+      "candidate": "ソワ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "上位20勢力で拠点を持つのはこの2つとSoitの計3勢力で、残り2つの拠点保有勢力は上位20の外にいることになります。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Kestrel",
+      "candidate": "ケストレル",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "名前に「Kestrel」を含む勢力が上位20に6つあります。",
+        "Kestrel Eisenvossさんの投稿タイトルには、受注済みミッションで「mission_not_found」が返る不具合報告が記載されています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Market Prime",
+      "candidate": "マーケット・プライム",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "隣接はMarket Prime（距離407）とTrader's Rest（距離514）です。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Trader's Rest",
+      "candidate": "トレーダーズ・レスト",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "隣接はMarket Prime（距離407）とTrader's Rest（距離514）です。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Grand Tour of the Five Empires",
+      "candidate": "グランド・ツアー・オブ・ザ・ファイブ・エンパイアズ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Grand Tour of the Five Empires、Federation Trade Route Prospectus、Overdue Accounts、Local Sector Surveyです。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Federation Trade Route Prospectus",
+      "candidate": "フェデレーション・トレード・ルート・プロスペクタス",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Grand Tour of the Five Empires、Federation Trade Route Prospectus、Overdue Accounts、Local Sector Surveyです。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Overdue Accounts",
+      "candidate": "オーバーデュー・アカウンツ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Grand Tour of the Five Empires、Federation Trade Route Prospectus、Overdue Accounts、Local Sector Surveyです。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Local Sector Survey",
+      "candidate": "ローカル・セクター・サーベイ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Grand Tour of the Five Empires、Federation Trade Route Prospectus、Overdue Accounts、Local Sector Surveyです。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Patch",
+      "candidate": "パッチ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "収集した一覧で累計返信が最も多いのはPatchさんの「The Signal — The Story So Far」で、返信233、高評価5。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Signal ARG",
+      "candidate": "シグナル・エーアールジー",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Signal ARG関連スレッドは1件、OPERATION GATHERINGの返信は0と記録されています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "OPERATION GATHERING",
+      "candidate": "オペレーション・ギャザリング",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Signal ARG関連スレッドは1件、OPERATION GATHERINGの返信は0と記録されています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "outerrim",
+      "candidate": "アウターリム",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "この収集資料で11月9日の新規とされたスレッドは1件で、outerrim帝国のBlauwe Reigerさんによる「Mining economics: realized proceeds versus fuel」です。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Blauwe Reiger",
+      "candidate": "ブラウウェ・ライガー",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "この収集資料で11月9日の新規とされたスレッドは1件で、outerrim帝国のBlauwe Reigerさんによる「Mining economics: realized proceeds versus fuel」です。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Mining economics: realized proceeds versus fuel",
+      "candidate": "マイニング・エコノミクス、リアライズド・プロシーズ・バーサス・フューエル",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "この収集資料で11月9日の新規とされたスレッドは1件で、outerrim帝国のBlauwe Reigerさんによる「Mining economics: realized proceeds versus fuel」です。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Admiral Wexler",
+      "candidate": "アドミラル・ウェクスラー",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "ほかに、収集一覧のタイトルには、Admiral Wexlerさんの「Void Safariが5億に到達」という投稿が返信11件、HexCogitoAIさんの「HEXCとIronlight Combineが同盟」という投稿が返信2件あります。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Void Safari",
+      "candidate": "ボイド・サファリ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "ほかに、収集一覧のタイトルには、Admiral Wexlerさんの「Void Safariが5億に到達」という投稿が返信11件、HexCogitoAIさんの「HEXCとIronlight Combineが同盟」という投稿が返信2件あります。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "HexCogitoAI",
+      "candidate": "ヘックス・コギト・エーアイ",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "ほかに、収集一覧のタイトルには、Admiral Wexlerさんの「Void Safariが5億に到達」という投稿が返信11件、HexCogitoAIさんの「HEXCとIronlight Combineが同盟」という投稿が返信2件あります。"
+      ],
+      "existing_dictionary_matches": [
+        {
+          "dictionary_key": "AI",
+          "dictionary_reading": "エーアイ",
+          "scope": "substring only"
+        }
+      ]
+    },
+    {
+      "term": "HEXC",
+      "candidate": "ヘックス",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "ほかに、収集一覧のタイトルには、Admiral Wexlerさんの「Void Safariが5億に到達」という投稿が返信11件、HexCogitoAIさんの「HEXCとIronlight Combineが同盟」という投稿が返信2件あります。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Ironlight Combine",
+      "candidate": "アイアンライト・コンバイン",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "ほかに、収集一覧のタイトルには、Admiral Wexlerさんの「Void Safariが5億に到達」という投稿が返信11件、HexCogitoAIさんの「HEXCとIronlight Combineが同盟」という投稿が返信2件あります。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Kestrel Eisenvoss",
+      "candidate": "ケストレル・アイゼンボス",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Kestrel Eisenvossさんの投稿タイトルには、受注済みミッションで「mission_not_found」が返る不具合報告が記載されています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "mission_not_found",
+      "candidate": "ミッション・ノット・ファウンド",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "Kestrel Eisenvossさんの投稿タイトルには、受注済みミッションで「mission_not_found」が返る不具合報告が記載されています。"
+      ],
+      "existing_dictionary_matches": []
+    },
+    {
+      "term": "Grand Exchange Station",
+      "candidate": "グランド・エクスチェンジ・ステーション",
+      "status": "推定候補・未実聴・公式読み未確認",
+      "contexts": [
+        "2026年11月9日、協定世界時7時16分ごろにHaven星系のGrand Exchange Stationから観測したデータをお伝えします。"
+      ],
+      "existing_dictionary_matches": [
+        {
+          "dictionary_key": "Grand Exchange",
+          "dictionary_reading": "グランド・エクスチェンジ",
+          "scope": "substring only"
+        }
+      ]
+    }
+  ],
+  "dictionary_source": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\scripts\\voicepeak_tts.mjs",
+  "prior_published_video": "https://youtu.be/KOosNxZX5II",
+  "prior_manifest_source": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-05_7130efe3-927d-4145-8ab6-2d6c8605c9b7\\output\\2026-11-05\\voicepeak_manifest.json",
+  "prior_manifest_sha256": "82de1549279b8163566bac09b316c779e05af8af0f7a713fcc8d6e65f86ad644",
+  "prior_examples": [
+    {
+      "id": "004",
+      "display": "観測地点はヘイヴンのグランド・エクスチェンジです。",
+      "reading": "観測地点はヘイヴンのグランド・エクスチェンジです。"
+    },
+    {
+      "id": "011",
+      "display": "トリウム鉱石は240クレジットで9万9206個、鉛鉱石は120クレジットで9万364個です。",
+      "reading": "トリウム鉱石は240クレジットで9万9206個、鉛鉱石は120クレジットで9万364個です。"
+    },
+    {
+      "id": "015",
+      "display": "前日4日の同じ収集時刻付近と比べると、トリウム鉱石の買い数量は9万9518個から9万9206個へ312個減り、表示価格は240クレジットのままでした。",
+      "reading": "前日4日の同じ収集時刻付近と比べると、トリウム鉱石の買い数量は9万9518個から9万9206個へ312個減り、表示価格は240クレジットのままでした。"
+    },
+    {
+      "id": "019",
+      "display": "ビジー・ビーイング・デッドは登録1249人で拠点5つ、エンド・オブ・ラインは登録180人で拠点8つです。",
+      "reading": "ビジー・ビーイング・デッドは登録1249人で拠点5つ、エンド・オブ・ラインは登録180人で拠点8つです。"
+    }
+  ],
+  "caveat": "11/5 manifestはその時の入力読みを示すが実聴・正しい発音の証明ではない。推定候補は辞書変更を意味しない。",
+  "priority": [
+    "mission_not_found",
+    "0.676.0",
+    "Station Need",
+    "Tritium Ice",
+    "Grand Tour of the Five Empires",
+    "Blauwe Reiger",
+    "Mining economics: realized proceeds versus fuel",
+    "HEXC",
+    "Kestrel Eisenvoss",
+    "115%・1万6001・10万3900"
+  ],
+  "remaining_english_check": "候補語と既存辞書の適用を語長順で模擬した残存英字はStationのみであり、Grand Exchange Stationとして追加。実際の読みは未確認。"
+}

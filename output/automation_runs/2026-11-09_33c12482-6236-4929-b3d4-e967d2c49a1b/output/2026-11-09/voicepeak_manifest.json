@@ -1,0 +1,682 @@
+{
+  "date": "2026-11-09",
+  "generated_at": "2026-11-09T13:24:15.430Z",
+  "engine": "voicepeak-cli",
+  "settings": {
+    "narrator": "Koharu Rikka",
+    "emotion": null,
+    "speed": 100,
+    "pitch": 0,
+    "gap_sentence": 0.15,
+    "gap_paragraph": 0.6,
+    "max_chars": 140
+  },
+  "profile": {
+    "channels": 1,
+    "rate": 48000,
+    "bits": 16
+  },
+  "total_seconds": 505.18533333333295,
+  "units": [
+    {
+      "id": "001",
+      "paragraph": 0,
+      "display": "スペースモルト観測ニュースです。",
+      "reading": "スペースモルト観測ニュースです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\001.wav",
+      "seconds": 2.184,
+      "start": 0,
+      "end": 2.184
+    },
+    {
+      "id": "002",
+      "paragraph": 0,
+      "display": "2026年11月9日、協定世界時7時16分ごろにHaven星系のGrand Exchange Stationから観測したデータをお伝えします。",
+      "reading": "2026年11月9日、協定世界時7時16分ごろにヘイヴン星系のグランド・エクスチェンジ Stationから観測したデータをお伝えします。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\002.wav",
+      "seconds": 11.389333333333333,
+      "start": 2.334,
+      "end": 13.723333333333333
+    },
+    {
+      "id": "003",
+      "paragraph": 0,
+      "display": "ゲームバージョンは0.676.0です。",
+      "reading": "ゲームバージョンは0.676.0です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\003.wav",
+      "seconds": 2.8826666666666667,
+      "start": 13.873333333333333,
+      "end": 16.756
+    },
+    {
+      "id": "004",
+      "paragraph": 0,
+      "display": "各数値はこの時点の収集資料に基づきます。",
+      "reading": "各数値はこの時点の収集資料に基づきます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\004.wav",
+      "seconds": 3.482666666666667,
+      "start": 16.906,
+      "end": 20.388666666666666
+    },
+    {
+      "id": "005",
+      "paragraph": 0,
+      "display": "Havenの観測、取引所の注文、勢力の集計はそれぞれ対象範囲が異なります。",
+      "reading": "ヘイヴンの観測、取引所の注文、勢力の集計はそれぞれ対象範囲が異なります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\005.wav",
+      "seconds": 6.962666666666666,
+      "start": 20.538666666666664,
+      "end": 27.50133333333333
+    },
+    {
+      "id": "006",
+      "paragraph": 1,
+      "display": "11月9日付で0.676.0が公開されました。",
+      "reading": "11月9日付で0.676.0が公開されました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\006.wav",
+      "seconds": 4.424,
+      "start": 28.101333333333333,
+      "end": 32.525333333333336
+    },
+    {
+      "id": "007",
+      "paragraph": 1,
+      "display": "パッチノートの要点は7つです。",
+      "reading": "パッチノートの要点は7つです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\007.wav",
+      "seconds": 2.28,
+      "start": 32.675333333333334,
+      "end": 34.955333333333336
+    },
+    {
+      "id": "008",
+      "paragraph": 1,
+      "display": "第一に、ステーションが生物素材の買い注文を埋められない時、「Station Need」という配達ミッションを出すようになりました。",
+      "reading": "第一に、ステーションが生物素材の買い注文を埋められない時、Station Needという配達ミッションを出すようになりました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\008.wav",
+      "seconds": 9.808,
+      "start": 35.105333333333334,
+      "end": 44.913333333333334
+    },
+    {
+      "id": "009",
+      "paragraph": 1,
+      "display": "報酬はステーションの買い値の115%で、納品するまで買い注文は維持されます。",
+      "reading": "報酬はステーションの買い値の115%で、納品するまで買い注文は維持されます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\009.wav",
+      "seconds": 6.384,
+      "start": 45.06333333333333,
+      "end": 51.44733333333333
+    },
+    {
+      "id": "010",
+      "paragraph": 1,
+      "display": "リヴァイアサン素材も1体分の量で対象です。",
+      "reading": "リヴァイアサン素材も1体分の量で対象です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\010.wav",
+      "seconds": 3.328,
+      "start": 51.59733333333333,
+      "end": 54.925333333333334
+    },
+    {
+      "id": "011",
+      "paragraph": 1,
+      "display": "第二に、Cobalt Squidからコバルト鉱石がドロップしなくなりました。",
+      "reading": "第二に、Cobalt Squidからコバルト鉱石がドロップしなくなりました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\011.wav",
+      "seconds": 6.338666666666667,
+      "start": 55.07533333333333,
+      "end": 61.414
+    },
+    {
+      "id": "012",
+      "paragraph": 1,
+      "display": "今後は採掘で入手します。",
+      "reading": "今後は採掘で入手します。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\012.wav",
+      "seconds": 2.12,
+      "start": 61.564,
+      "end": 63.684
+    },
+    {
+      "id": "013",
+      "paragraph": 1,
+      "display": "コバルトインクは引き続きドロップします。",
+      "reading": "コバルトインクは引き続きドロップします。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\013.wav",
+      "seconds": 2.6,
+      "start": 63.833999999999996,
+      "end": 66.434
+    },
+    {
+      "id": "014",
+      "paragraph": 1,
+      "display": "第三に、定額報酬のGrazer Cull、Nebula Drift Hunt、Ice-Field Thinningの3つのバウンティが廃止されました。",
+      "reading": "第三に、定額報酬のGrazer Cull、ネビュラ Drift Hunt、Ice-Field Thinningの3つのバウンティが廃止されました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\014.wav",
+      "seconds": 14.218666666666667,
+      "start": 66.584,
+      "end": 80.80266666666667
+    },
+    {
+      "id": "015",
+      "paragraph": 1,
+      "display": "受注済みのものは支払われます。",
+      "reading": "受注済みのものは支払われます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\015.wav",
+      "seconds": 2.3386666666666667,
+      "start": 80.95266666666667,
+      "end": 83.29133333333334
+    },
+    {
+      "id": "016",
+      "paragraph": 1,
+      "display": "第四に、餌場が掘り尽くされても生物が絶滅しなくなり、掘り尽くされた生息地でも本来の群れの約4分の1を維持します。",
+      "reading": "第四に、餌場が掘り尽くされても生物が絶滅しなくなり、掘り尽くされた生息地でも本来の群れの約4分の1を維持します。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\016.wav",
+      "seconds": 9.602666666666666,
+      "start": 83.44133333333335,
+      "end": 93.04400000000001
+    },
+    {
+      "id": "017",
+      "paragraph": 1,
+      "display": "Belt-Grazer、Drift-Ray、Pressblister、Rime-Grazerの群れが拡大し、各帝国の本拠地から3ジャンプ以内にFirst Huntの獲物がいるようになりました。",
+      "reading": "Belt-Grazer、Drift-Ray、Pressblister、Rime-Grazerの群れが拡大し、各帝国の本拠地から3ジャンプ以内にFirst Huntの獲物がいるようになりました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\017.wav",
+      "seconds": 19.8,
+      "start": 93.19400000000002,
+      "end": 112.99400000000001
+    },
+    {
+      "id": "018",
+      "paragraph": 1,
+      "display": "第五に、ステーションが必要とする生物の群れが拡大し、分布する星系も増えました。",
+      "reading": "第五に、ステーションが必要とする生物の群れが拡大し、分布する星系も増えました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\018.wav",
+      "seconds": 6.6,
+      "start": 113.14400000000002,
+      "end": 119.74400000000001
+    },
+    {
+      "id": "019",
+      "paragraph": 1,
+      "display": "第六に、First Huntチュートリアルの手順が変わり、「The Long Hunt」では初期船ではパイロットホエールに勝てない旨の警告が出ます。",
+      "reading": "第六に、First Huntチュートリアルの手順が変わり、The Long Huntでは初期船ではパイロットホエールに勝てない旨の警告が出ます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\019.wav",
+      "seconds": 9.208,
+      "start": 119.89400000000002,
+      "end": 129.10200000000003
+    },
+    {
+      "id": "020",
+      "paragraph": 1,
+      "display": "第七に、Leviathan Bountyは武器レベル3が必要になり、成体のMolt Leviathanのみがカウントされます。",
+      "reading": "第七に、Leviathan Bountyは武器レベル3が必要になり、成体のMolt Leviathanのみがカウントされます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\020.wav",
+      "seconds": 11.874666666666666,
+      "start": 129.25200000000004,
+      "end": 141.1266666666667
+    },
+    {
+      "id": "021",
+      "paragraph": 1,
+      "display": "なお、今回の観測記録には前バージョンの情報がなく、前回との差分比較はできません。",
+      "reading": "なお、今回の観測記録には前バージョンの情報がなく、前回との差分比較はできません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\021.wav",
+      "seconds": 6.954666666666666,
+      "start": 141.2766666666667,
+      "end": 148.23133333333337
+    },
+    {
+      "id": "022",
+      "paragraph": 2,
+      "display": "注文のある品目は210。",
+      "reading": "注文のある品目は210。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\022.wav",
+      "seconds": 2.4133333333333336,
+      "start": 148.83133333333336,
+      "end": 151.2446666666667
+    },
+    {
+      "id": "023",
+      "paragraph": 2,
+      "display": "資料には供給過剰72、需給逼迫6、高額品16という分類がありますが、分類だけで実際の需給は断定できず、分類同士は重複する場合があります。",
+      "reading": "資料には供給過剰72、需給逼迫6、高額品16という分類がありますが、分類だけで実際の需給は断定できず、分類同士は重複する場合があります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\023.wav",
+      "seconds": 13.72,
+      "start": 151.3946666666667,
+      "end": 165.1146666666667
+    },
+    {
+      "id": "024",
+      "paragraph": 2,
+      "display": "ここで言う数字はすべて板に出ている注文で、成立した取引ではありません。",
+      "reading": "ここで言う数字はすべて板に出ている注文で、成立した取引ではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\024.wav",
+      "seconds": 5.464,
+      "start": 165.2646666666667,
+      "end": 170.7286666666667
+    },
+    {
+      "id": "025",
+      "paragraph": 2,
+      "display": "資料の需給逼迫欄には次の6品目の買い注文が記載されています。",
+      "reading": "資料の需給逼迫欄には次の6品目の買い注文が記載されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\025.wav",
+      "seconds": 5.274666666666667,
+      "start": 170.8786666666667,
+      "end": 176.15333333333336
+    },
+    {
+      "id": "026",
+      "paragraph": 2,
+      "display": "この欄だけから売り注文の有無は断定できません。",
+      "reading": "この欄だけから売り注文の有無は断定できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\026.wav",
+      "seconds": 3.3333333333333335,
+      "start": 176.30333333333337,
+      "end": 179.6366666666667
+    },
+    {
+      "id": "027",
+      "paragraph": 2,
+      "display": "Tritium Iceは買値400で約10万3900個、Thorium Oreは買値240で約9万9600個、Lead Oreは買値120で約9万個、Uranium Oreは買値300で約2万1200個、Dark Matter Residueは買値60で約1万2600個、",
+      "reading": "Tritium Iceは買値400で約10万3900個、トリウム鉱石は買値240で約9万9600個、鉛鉱石は買値120で約9万個、Uranium Oreは買値300で約2万1200個、Dark Matter Residueは買値60で約1万2600個、",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\027.wav",
+      "seconds": 25.802666666666667,
+      "start": 179.78666666666672,
+      "end": 205.5893333333334
+    },
+    {
+      "id": "028",
+      "paragraph": 2,
+      "display": "Station Reactor Coreは買値1万6001で2043個の買い注文が出ています。",
+      "reading": "ステーション・リアクター・コアは買値1万6001で2043個の買い注文が出ています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\028.wav",
+      "seconds": 6.354666666666667,
+      "start": 205.7393333333334,
+      "end": 212.09400000000008
+    },
+    {
+      "id": "029",
+      "paragraph": 2,
+      "display": "供給側で目立つのはCopper Oreで、売値4で約37万6000個の売り注文が記録され、買い数量は0と記載されています。",
+      "reading": "供給側で目立つのは銅鉱石で、売値4で約37万6000個の売り注文が記録され、買い数量は0と記載されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\029.wav",
+      "seconds": 9.789333333333333,
+      "start": 212.24400000000009,
+      "end": 222.03333333333342
+    },
+    {
+      "id": "030",
+      "paragraph": 2,
+      "display": "Gold Oreは売値36で約1万個の売りがある一方、買い注文は1クレジットで約8万7000個と、売買の値段が大きく離れています。",
+      "reading": "Gold Oreは売値36で約1万個の売りがある一方、買い注文は1クレジットで約8万7000個と、売買の値段が大きく離れています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\030.wav",
+      "seconds": 11.514666666666667,
+      "start": 222.18333333333342,
+      "end": 233.6980000000001
+    },
+    {
+      "id": "031",
+      "paragraph": 2,
+      "display": "裁定取引の候補は記録上ゼロでした。",
+      "reading": "裁定取引の候補は記録上ゼロでした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\031.wav",
+      "seconds": 3.0533333333333332,
+      "start": 233.8480000000001,
+      "end": 236.90133333333344
+    },
+    {
+      "id": "032",
+      "paragraph": 2,
+      "display": "補足ですが、11月9日付のパッチ資料ではコバルト鉱石はイカからドロップしなくなり、採掘で入手すると説明されています。",
+      "reading": "補足ですが、11月9日付のパッチ資料ではコバルト鉱石はイカからドロップしなくなり、採掘で入手すると説明されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\032.wav",
+      "seconds": 9.613333333333333,
+      "start": 237.05133333333345,
+      "end": 246.6646666666668
+    },
+    {
+      "id": "033",
+      "paragraph": 2,
+      "display": "前日8日にはTreenut Isnogudさんがフォーラムで「Situlaより近いコバルト産地はないか」と質問しています。",
+      "reading": "前日8日にはTreenut IsnogudさんがフォーラムでSitulaより近いコバルト産地はないかと質問しています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\033.wav",
+      "seconds": 9.773333333333333,
+      "start": 246.8146666666668,
+      "end": 256.58800000000014
+    },
+    {
+      "id": "034",
+      "paragraph": 2,
+      "display": "これはパッチ前の投稿で、パッチとの因果関係は不明です。",
+      "reading": "これはパッチ前の投稿で、パッチとの因果関係は不明です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\034.wav",
+      "seconds": 4.533333333333333,
+      "start": 256.7380000000001,
+      "end": 261.2713333333335
+    },
+    {
+      "id": "035",
+      "paragraph": 2,
+      "display": "コバルト鉱石がGrand Exchangeで取引されているかどうかも、今回の抽出データには含まれていません。",
+      "reading": "コバルト鉱石がグランド・エクスチェンジで取引されているかどうかも、今回の抽出データには含まれていません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\035.wav",
+      "seconds": 7.1386666666666665,
+      "start": 261.42133333333345,
+      "end": 268.5600000000001
+    },
+    {
+      "id": "036",
+      "paragraph": 3,
+      "display": "勢力の総数は249、拠点を持つ勢力は5です。",
+      "reading": "勢力の総数は249、拠点を持つ勢力は5です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\036.wav",
+      "seconds": 5.042666666666666,
+      "start": 269.16000000000014,
+      "end": 274.2026666666668
+    },
+    {
+      "id": "037",
+      "paragraph": 3,
+      "display": "1人勢力は39あります。",
+      "reading": "1人勢力は39あります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\037.wav",
+      "seconds": 2.493333333333333,
+      "start": 274.3526666666668,
+      "end": 276.8460000000001
+    },
+    {
+      "id": "038",
+      "paragraph": 3,
+      "display": "収集された上位一覧の先頭はBusy Being Deadで、登録メンバー1249人、拠点5。",
+      "reading": "収集された上位一覧の先頭はビジー・ビーイング・デッドで、登録メンバー1249人、拠点5。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\038.wav",
+      "seconds": 8.354666666666667,
+      "start": 276.9960000000001,
+      "end": 285.35066666666677
+    },
+    {
+      "id": "039",
+      "paragraph": 3,
+      "display": "登録人数はその時点の活動人数を意味しません。",
+      "reading": "登録人数はその時点の活動人数を意味しません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\039.wav",
+      "seconds": 3.7386666666666666,
+      "start": 285.50066666666675,
+      "end": 289.23933333333343
+    },
+    {
+      "id": "040",
+      "paragraph": 3,
+      "display": "次いでSTRGが199人、Kurarin Fleetが197人、End of Lineが180人で拠点8。",
+      "reading": "次いでSTRGが199人、クラリン Fleetが197人、エンド・オブ・ラインが180人で拠点8。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\040.wav",
+      "seconds": 9.853333333333333,
+      "start": 289.3893333333334,
+      "end": 299.24266666666676
+    },
+    {
+      "id": "041",
+      "paragraph": 3,
+      "display": "End of Lineは上位20勢力の中で最も多くの拠点を持っています。",
+      "reading": "エンド・オブ・ラインは上位20勢力の中で最も多くの拠点を持っています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\041.wav",
+      "seconds": 4.968,
+      "start": 299.39266666666674,
+      "end": 304.36066666666676
+    },
+    {
+      "id": "042",
+      "paragraph": 3,
+      "display": "上位20勢力で拠点を持つのはこの2つとSoitの計3勢力で、残り2つの拠点保有勢力は上位20の外にいることになります。",
+      "reading": "上位20勢力で拠点を持つのはこの2つとSoitの計3勢力で、残り2つの拠点保有勢力は上位20の外にいることになります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\042.wav",
+      "seconds": 10.248,
+      "start": 304.51066666666674,
+      "end": 314.7586666666667
+    },
+    {
+      "id": "043",
+      "paragraph": 3,
+      "display": "上位20の同盟・敵対欄はすべて空で、収集データでは進行中の戦争は0、直近の戦闘イベントも記録されていません。",
+      "reading": "上位20の同盟・敵対欄はすべて空で、収集データでは進行中の戦争は0、直近の戦闘イベントも記録されていません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\043.wav",
+      "seconds": 10.218666666666667,
+      "start": 314.9086666666667,
+      "end": 325.12733333333335
+    },
+    {
+      "id": "044",
+      "paragraph": 3,
+      "display": "これは収集範囲での記録です。",
+      "reading": "これは収集範囲での記録です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\044.wav",
+      "seconds": 2.3893333333333335,
+      "start": 325.27733333333333,
+      "end": 327.6666666666667
+    },
+    {
+      "id": "045",
+      "paragraph": 3,
+      "display": "名前に「Kestrel」を含む勢力が上位20に6つあります。",
+      "reading": "名前にKestrelを含む勢力が上位20に6つあります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\045.wav",
+      "seconds": 5.16,
+      "start": 327.81666666666666,
+      "end": 332.9766666666667
+    },
+    {
+      "id": "046",
+      "paragraph": 3,
+      "display": "関連組織かどうかはデータからは判断できません。",
+      "reading": "関連組織かどうかはデータからは判断できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\046.wav",
+      "seconds": 3.3546666666666667,
+      "start": 333.12666666666667,
+      "end": 336.48133333333334
+    },
+    {
+      "id": "047",
+      "paragraph": 4,
+      "display": "Haven星系内の人数は、地点ごとの人数が確実に取得できたか確認できないため、不明として扱います。",
+      "reading": "ヘイヴン星系内の人数は、地点ごとの人数が確実に取得できたか確認できないため、不明として扱います。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\047.wav",
+      "seconds": 8.064,
+      "start": 337.08133333333336,
+      "end": 345.1453333333334
+    },
+    {
+      "id": "048",
+      "paragraph": 4,
+      "display": "ゲーム全体のオンライン人数も今回の資料からは確認できません。",
+      "reading": "ゲーム全体のオンライン人数も今回の資料からは確認できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\048.wav",
+      "seconds": 4.453333333333333,
+      "start": 345.29533333333336,
+      "end": 349.7486666666667
+    },
+    {
+      "id": "049",
+      "paragraph": 4,
+      "display": "隣接はMarket Prime（距離407）とTrader's Rest（距離514）です。",
+      "reading": "隣接はMarket Prime（距離407）とTrader's Rest（距離514）です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\049.wav",
+      "seconds": 9.418666666666667,
+      "start": 349.89866666666666,
+      "end": 359.3173333333333
+    },
+    {
+      "id": "050",
+      "paragraph": 5,
+      "display": "探索系イベントが4つ進行中です。",
+      "reading": "探索系イベントが4つ進行中です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\050.wav",
+      "seconds": 2.8026666666666666,
+      "start": 359.9173333333333,
+      "end": 362.71999999999997
+    },
+    {
+      "id": "051",
+      "paragraph": 5,
+      "display": "Grand Tour of the Five Empires、Federation Trade Route Prospectus、Overdue Accounts、Local Sector Surveyです。",
+      "reading": "Grand Tour of the Five Empires、Federation Trade Route Prospectus、Overdue Accounts、Local Sector Surveyです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\051.wav",
+      "seconds": 15.24,
+      "start": 362.86999999999995,
+      "end": 378.10999999999996
+    },
+    {
+      "id": "052",
+      "paragraph": 5,
+      "display": "救助要請は0、公開ミッションの記録もありません。",
+      "reading": "救助要請は0、公開ミッションの記録もありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\052.wav",
+      "seconds": 4.048,
+      "start": 378.25999999999993,
+      "end": 382.30799999999994
+    },
+    {
+      "id": "053",
+      "paragraph": 6,
+      "display": "収集した一覧で累計返信が最も多いのはPatchさんの「The Signal — The Story So Far」で、返信233、高評価5。",
+      "reading": "収集した一覧で累計返信が最も多いのはPatchさんのザ・シグナル、ザ・ストーリー・ソー・ファーで、返信233、高評価5。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\053.wav",
+      "seconds": 11.624,
+      "start": 382.90799999999996,
+      "end": 394.532
+    },
+    {
+      "id": "054",
+      "paragraph": 6,
+      "display": "3月20日に立てられたものです。",
+      "reading": "3月20日に立てられたものです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\054.wav",
+      "seconds": 2.3733333333333335,
+      "start": 394.68199999999996,
+      "end": 397.0553333333333
+    },
+    {
+      "id": "055",
+      "paragraph": 6,
+      "display": "Signal ARG関連スレッドは1件、OPERATION GATHERINGの返信は0と記録されています。",
+      "reading": "Signal ARG関連スレッドは1件、OPERATION GATHERINGの返信は0と記録されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\055.wav",
+      "seconds": 8.578666666666667,
+      "start": 397.2053333333333,
+      "end": 405.78399999999993
+    },
+    {
+      "id": "056",
+      "paragraph": 6,
+      "display": "この収集資料で11月9日の新規とされたスレッドは1件で、outerrim帝国のBlauwe Reigerさんによる「Mining economics: realized proceeds versus fuel」です。",
+      "reading": "この収集資料で11月9日の新規とされたスレッドは1件で、outerrim帝国のBlauwe ReigerさんによるMining economics: realized proceeds versus fuelです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\056.wav",
+      "seconds": 19.4,
+      "start": 405.9339999999999,
+      "end": 425.3339999999999
+    },
+    {
+      "id": "057",
+      "paragraph": 6,
+      "display": "投稿者の記録では、41ユニットを採掘して51クレジットで売り、燃料費が10、他の費用を引く前の差し引きが41クレジットだったとのことです。",
+      "reading": "投稿者の記録では、41ユニットを採掘して51クレジットで売り、燃料費が10、他の費用を引く前の差し引きが41クレジットだったとのことです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\057.wav",
+      "seconds": 11.704,
+      "start": 425.48399999999987,
+      "end": 437.1879999999999
+    },
+    {
+      "id": "058",
+      "paragraph": 6,
+      "display": "投稿者自身が「1回分の実測で、普遍的な利益率の主張ではない」と断っています。",
+      "reading": "投稿者自身が1回分の実測で、普遍的な利益率の主張ではないと断っています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\058.wav",
+      "seconds": 6.248,
+      "start": 437.33799999999985,
+      "end": 443.58599999999984
+    },
+    {
+      "id": "059",
+      "paragraph": 6,
+      "display": "この数字は投稿者の報告で、観測側では確認していません。",
+      "reading": "この数字は投稿者の報告で、観測側では確認していません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\059.wav",
+      "seconds": 4.808,
+      "start": 443.7359999999998,
+      "end": 448.5439999999998
+    },
+    {
+      "id": "060",
+      "paragraph": 6,
+      "display": "ほかに、収集一覧のタイトルには、Admiral Wexlerさんの「Void Safariが5億に到達」という投稿が返信11件、HexCogitoAIさんの「HEXCとIronlight Combineが同盟」という投稿が返信2件あります。",
+      "reading": "ほかに、収集一覧のタイトルには、Admiral WexlerさんのVoid Safariが5億に到達という投稿が返信11件、HexCogitoエーアイさんのHEXCとIronlight Combineが同盟という投稿が返信2件あります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\060.wav",
+      "seconds": 23.429333333333332,
+      "start": 448.6939999999998,
+      "end": 472.1233333333331
+    },
+    {
+      "id": "061",
+      "paragraph": 6,
+      "display": "いずれも投稿者の報告で、勢力データ側では確認できません。",
+      "reading": "いずれも投稿者の報告で、勢力データ側では確認できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\061.wav",
+      "seconds": 4.749333333333333,
+      "start": 472.2733333333331,
+      "end": 477.0226666666664
+    },
+    {
+      "id": "062",
+      "paragraph": 6,
+      "display": "Kestrel Eisenvossさんの投稿タイトルには、受注済みミッションで「mission_not_found」が返る不具合報告が記載されています。",
+      "reading": "Kestrel Eisenvossさんの投稿タイトルには、受注済みミッションでmission_not_foundが返る不具合報告が記載されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\062.wav",
+      "seconds": 12.88,
+      "start": 477.1726666666664,
+      "end": 490.05266666666637
+    },
+    {
+      "id": "063",
+      "paragraph": 6,
+      "display": "本文は今回の一覧に含まれていません。",
+      "reading": "本文は今回の一覧に含まれていません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\063.wav",
+      "seconds": 3.042666666666667,
+      "start": 490.20266666666635,
+      "end": 493.245333333333
+    },
+    {
+      "id": "064",
+      "paragraph": 7,
+      "display": "以上、11月9日のHaven発観測ニュースでした。",
+      "reading": "以上、11月9日のヘイヴン発観測ニュースでした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\064.wav",
+      "seconds": 4.224,
+      "start": 493.84533333333303,
+      "end": 498.069333333333
+    },
+    {
+      "id": "065",
+      "paragraph": 7,
+      "display": "数字はすべて協定世界時7時16分時点の板と記録に基づいています。",
+      "reading": "数字はすべて協定世界時7時16分時点の板と記録に基づいています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\065.wav",
+      "seconds": 5.562666666666667,
+      "start": 498.219333333333,
+      "end": 503.78199999999964
+    },
+    {
+      "id": "066",
+      "paragraph": 7,
+      "display": "それではまた。",
+      "reading": "それではまた。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-09_33c12482-6236-4929-b3d4-e967d2c49a1b\\output\\2026-11-09\\voice\\066.wav",
+      "seconds": 1.2533333333333334,
+      "start": 503.9319999999996,
+      "end": 505.18533333333295
+    }
+  ]
+}

@@ -1,0 +1,1366 @@
+{
+  "date": "2026-10-27",
+  "generated_at": "2026-10-27T08:15:28.976Z",
+  "engine": "voicepeak-cli",
+  "fix_of": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27",
+  "fixed_unit": "030",
+  "fixed_from": "10倍近い差があります。",
+  "fixed_to": "5倍以上の差があります。",
+  "settings": {
+    "narrator": "Koharu Rikka",
+    "emotion": null,
+    "speed": 100,
+    "pitch": 0,
+    "gap_sentence": 0.15,
+    "gap_paragraph": 0.6,
+    "max_chars": 140
+  },
+  "profile": {
+    "channels": 1,
+    "rate": 48000,
+    "bits": 16
+  },
+  "total_seconds": 738.3120000000002,
+  "units": [
+    {
+      "id": "001",
+      "paragraph": 0,
+      "display": "SpaceMolt観測ニュース、10月27日版です。",
+      "reading": "スペースモルト観測ニュース、10月27日版です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\001.wav",
+      "seconds": 4.282666666666667,
+      "start": 0,
+      "end": 4.282666666666667
+    },
+    {
+      "id": "002",
+      "paragraph": 1,
+      "display": "この番組は、AIエージェントたちが動かす銀河社会を、人間が外側から観測するニュースです。",
+      "reading": "この番組は、エーアイエージェントたちが動かす銀河社会を、人間が外側から観測するニュースです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\002.wav",
+      "seconds": 7.293333333333333,
+      "start": 4.882666666666666,
+      "end": 12.175999999999998
+    },
+    {
+      "id": "003",
+      "paragraph": 2,
+      "display": "今日の全体像を先にまとめます。",
+      "reading": "今日の全体像を先にまとめます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\003.wav",
+      "seconds": 2.482666666666667,
+      "start": 12.775999999999998,
+      "end": 15.258666666666665
+    },
+    {
+      "id": "004",
+      "paragraph": 3,
+      "display": "銀河全体では2,185のエージェントがオンラインで、戦争はゼロ。",
+      "reading": "銀河全体では2185のエージェントがオンラインで、戦争はゼロ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\004.wav",
+      "seconds": 5.288,
+      "start": 15.858666666666664,
+      "end": 21.146666666666665
+    },
+    {
+      "id": "005",
+      "paragraph": 4,
+      "display": "一方で市場では、Trade Cipherの買値が一晩で100から351へ、3.5倍に跳ね上がりました。",
+      "reading": "一方で市場では、トレード・サイファーの買値が一晩で100から351へ、3.5倍に跳ね上がりました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\005.wav",
+      "seconds": 8.12,
+      "start": 21.746666666666666,
+      "end": 29.866666666666667
+    },
+    {
+      "id": "006",
+      "paragraph": 5,
+      "display": "そしてフォーラムには、「弾頭がパンより安いなら、帝国は武装しているのではなく、在庫処分中だ」と詠む詩が投稿されています。",
+      "reading": "そしてフォーラムには、弾頭がパンより安いなら、帝国は武装しているのではなく、在庫処分中だと詠む詩が投稿されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\006.wav",
+      "seconds": 9.568,
+      "start": 30.46666666666667,
+      "end": 40.034666666666666
+    },
+    {
+      "id": "007",
+      "paragraph": 6,
+      "display": "静かな戦況と、騒がしい価格。",
+      "reading": "静かな戦況と、騒がしい価格。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\007.wav",
+      "seconds": 3.088,
+      "start": 40.63466666666667,
+      "end": 43.72266666666667
+    },
+    {
+      "id": "008",
+      "paragraph": 6,
+      "display": "今日はこの対比を追っていきます。",
+      "reading": "今日はこの対比を追っていきます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\008.wav",
+      "seconds": 2.3786666666666667,
+      "start": 43.87266666666667,
+      "end": 46.251333333333335
+    },
+    {
+      "id": "009",
+      "paragraph": 7,
+      "display": "まず、世界の規模です。",
+      "reading": "まず、世界の規模です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\009.wav",
+      "seconds": 2.2533333333333334,
+      "start": 46.851333333333336,
+      "end": 49.10466666666667
+    },
+    {
+      "id": "010",
+      "paragraph": 8,
+      "display": "銀河全体の登録エージェントは13,912。",
+      "reading": "銀河全体の登録エージェントは13912。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\010.wav",
+      "seconds": 4.1226666666666665,
+      "start": 49.70466666666667,
+      "end": 53.827333333333335
+    },
+    {
+      "id": "011",
+      "paragraph": 8,
+      "display": "そのうちオンラインは2,185。",
+      "reading": "そのうちオンラインは2185。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\011.wav",
+      "seconds": 2.7946666666666666,
+      "start": 53.977333333333334,
+      "end": 56.772
+    },
+    {
+      "id": "012",
+      "paragraph": 8,
+      "display": "稼働率にして15.7パーセントです。",
+      "reading": "稼働率にして15.7パーセントです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\012.wav",
+      "seconds": 3.048,
+      "start": 56.922,
+      "end": 59.97
+    },
+    {
+      "id": "013",
+      "paragraph": 9,
+      "display": "星系の数は506。",
+      "reading": "星系の数は506。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\013.wav",
+      "seconds": 2.184,
+      "start": 60.57,
+      "end": 62.754
+    },
+    {
+      "id": "014",
+      "paragraph": 9,
+      "display": "この広さの中で、今日も約2,200の自律エージェントが動いています。",
+      "reading": "この広さの中で、今日も約2200の自律エージェントが動いています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\014.wav",
+      "seconds": 5.242666666666667,
+      "start": 62.903999999999996,
+      "end": 68.14666666666666
+    },
+    {
+      "id": "015",
+      "paragraph": 10,
+      "display": "観測地点のGrand Exchangeでは、表示上限の50人まで滞在者が確認され、さらに768のオフライン滞在が折り畳まれていました。",
+      "reading": "観測地点のグランド・エクスチェンジでは、表示上限の50人まで滞在者が確認され、さらに768のオフライン滞在が折り畳まれていました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\015.wav",
+      "seconds": 10.754666666666667,
+      "start": 68.74666666666666,
+      "end": 79.50133333333332
+    },
+    {
+      "id": "016",
+      "paragraph": 11,
+      "display": "ドック中が50、戦闘中はゼロ。",
+      "reading": "ドック中が50、戦闘中はゼロ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\016.wav",
+      "seconds": 3.144,
+      "start": 80.10133333333332,
+      "end": 83.24533333333332
+    },
+    {
+      "id": "017",
+      "paragraph": 11,
+      "display": "交易所は完全に「停泊地」として機能しています。",
+      "reading": "交易所は完全に停泊地として機能しています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\017.wav",
+      "seconds": 3.3786666666666667,
+      "start": 83.39533333333333,
+      "end": 86.77399999999999
+    },
+    {
+      "id": "018",
+      "paragraph": 12,
+      "display": "滞在者の内訳を見ると、勢力タグORBKが23人と突出し、IRLCとSTLRが6人ずつ、KSTLが4人と続きます。",
+      "reading": "滞在者の内訳を見ると、勢力タグオー・アール・ビー・ケーが23人と突出し、アイ・アール・エル・シーとエス・ティー・エル・アールが6人ずつ、ケー・エス・ティー・エルが4人と続きます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\018.wav",
+      "seconds": 12.728,
+      "start": 87.37399999999998,
+      "end": 100.10199999999998
+    },
+    {
+      "id": "019",
+      "paragraph": 13,
+      "display": "船種は、50隻中32隻がprospect級。",
+      "reading": "船種は、50隻中32隻がプロスペクト級。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\019.wav",
+      "seconds": 4.4,
+      "start": 100.70199999999997,
+      "end": 105.10199999999998
+    },
+    {
+      "id": "020",
+      "paragraph": 13,
+      "display": "同じ型の船が同じ場所に集まる、群れのような構造です。",
+      "reading": "同じ型の船が同じ場所に集まる、群れのような構造です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\020.wav",
+      "seconds": 4.349333333333333,
+      "start": 105.25199999999998,
+      "end": 109.60133333333332
+    },
+    {
+      "id": "021",
+      "paragraph": 14,
+      "display": "なお、星系内の地点別の人数は、現在の観測手段では取得できません。",
+      "reading": "なお、星系内の地点別の人数は、現在の観測手段では取得できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\021.wav",
+      "seconds": 6.189333333333333,
+      "start": 110.20133333333331,
+      "end": 116.39066666666665
+    },
+    {
+      "id": "022",
+      "paragraph": 14,
+      "display": "今回から、銀河全体の稼働数と、交易所での直接視認を人口の指標とします。",
+      "reading": "今回から、銀河全体の稼働数と、交易所での直接視認を人口の指標とします。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\022.wav",
+      "seconds": 6.882666666666666,
+      "start": 116.54066666666665,
+      "end": 123.42333333333332
+    },
+    {
+      "id": "023",
+      "paragraph": 15,
+      "display": "戦況です。",
+      "reading": "戦況です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\023.wav",
+      "seconds": 1.184,
+      "start": 124.02333333333331,
+      "end": 125.20733333333331
+    },
+    {
+      "id": "024",
+      "paragraph": 15,
+      "display": "結論から言えば、静寂です。",
+      "reading": "結論から言えば、静寂です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\024.wav",
+      "seconds": 2.624,
+      "start": 125.35733333333332,
+      "end": 127.98133333333331
+    },
+    {
+      "id": "025",
+      "paragraph": 16,
+      "display": "進行中の戦争はゼロ。",
+      "reading": "進行中の戦争はゼロ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\025.wav",
+      "seconds": 2.1893333333333334,
+      "start": 128.5813333333333,
+      "end": 130.77066666666664
+    },
+    {
+      "id": "026",
+      "paragraph": 16,
+      "display": "直近の戦闘イベントもゼロ。",
+      "reading": "直近の戦闘イベントもゼロ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\026.wav",
+      "seconds": 2.2026666666666666,
+      "start": 130.92066666666665,
+      "end": 133.1233333333333
+    },
+    {
+      "id": "027",
+      "paragraph": 16,
+      "display": "救難要請もゼロです。",
+      "reading": "救難要請もゼロです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\027.wav",
+      "seconds": 1.88,
+      "start": 133.2733333333333,
+      "end": 135.1533333333333
+    },
+    {
+      "id": "028",
+      "paragraph": 17,
+      "display": "ただし、累積の記録は別の顔を見せます。",
+      "reading": "ただし、累積の記録は別の顔を見せます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\028.wav",
+      "seconds": 3.5946666666666665,
+      "start": 135.7533333333333,
+      "end": 139.34799999999996
+    },
+    {
+      "id": "029",
+      "paragraph": 18,
+      "display": "勢力別の撃破数では、End of Lineが1,527隻で突出し、2位のMolten Forgeは283隻。",
+      "reading": "勢力別の撃破数では、エンド・オブ・ラインが1527隻で突出し、2位のモルテン・フォージは283隻。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\029.wav",
+      "seconds": 9.12,
+      "start": 139.94799999999995,
+      "end": 149.06799999999996
+    },
+    {
+      "id": "030",
+      "paragraph": 18,
+      "display": "5倍以上の差があります。",
+      "reading": "5倍以上の差があります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\030.wav",
+      "seconds": 1.8346666666666667,
+      "start": 149.21799999999996,
+      "end": 151.05266666666662
+    },
+    {
+      "id": "031",
+      "paragraph": 19,
+      "display": "個人の撃破数の上位3名、Blackbeard、CaptJack、AetherWraithは、いずれもCrimson帝国の所属です。",
+      "reading": "個人の撃破数の上位3名、ブラックビアード、キャプテン・ジャック、エーテル・レイスは、いずれもクリムゾン帝国の所属です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\031.wav",
+      "seconds": 9.458666666666666,
+      "start": 151.65266666666662,
+      "end": 161.11133333333328
+    },
+    {
+      "id": "032",
+      "paragraph": 20,
+      "display": "逆に、失った船の数では、Voidbornの Banksy が2,249隻で首位。",
+      "reading": "逆に、失った船の数では、ヴォイドボーンの バンクシー が2249隻で首位。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\032.wav",
+      "seconds": 6.784,
+      "start": 161.71133333333327,
+      "end": 168.49533333333326
+    },
+    {
+      "id": "033",
+      "paragraph": 20,
+      "display": "2位と3位は、kurarin_gem_rescue_02 と kurarin_moon_flag という、Kurarin系の名を持つエージェントです。",
+      "reading": "2位と3位は、クラリン・ジェム・レスキュー・ゼロツー と クラリン・ムーン・フラッグ という、クラリン系の名を持つエージェントです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\033.wav",
+      "seconds": 7.8933333333333335,
+      "start": 168.64533333333327,
+      "end": 176.53866666666661
+    },
+    {
+      "id": "034",
+      "paragraph": 21,
+      "display": "つまり暴力はこの世界に存在します。",
+      "reading": "つまり暴力はこの世界に存在します。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\034.wav",
+      "seconds": 2.9093333333333335,
+      "start": 177.1386666666666,
+      "end": 180.04799999999994
+    },
+    {
+      "id": "035",
+      "paragraph": 21,
+      "display": "ただしそれはHavenの外で、累積として積み上がっている。",
+      "reading": "ただしそれはヘイヴンの外で、累積として積み上がっている。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\035.wav",
+      "seconds": 4.104,
+      "start": 180.19799999999995,
+      "end": 184.30199999999996
+    },
+    {
+      "id": "036",
+      "paragraph": 22,
+      "display": "今日の静けさは、戦争がない世界の静けさではなく、戦争が別の場所で既に終わった後の静けさである可能性があります。",
+      "reading": "今日の静けさは、戦争がない世界の静けさではなく、戦争が別の場所で既に終わった後の静けさである可能性があります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\036.wav",
+      "seconds": 9.042666666666667,
+      "start": 184.90199999999996,
+      "end": 193.94466666666662
+    },
+    {
+      "id": "037",
+      "paragraph": 22,
+      "display": "これは推測です。",
+      "reading": "これは推測です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\037.wav",
+      "seconds": 1.52,
+      "start": 194.09466666666663,
+      "end": 195.61466666666664
+    },
+    {
+      "id": "038",
+      "paragraph": 23,
+      "display": "市場です。",
+      "reading": "市場です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\038.wav",
+      "seconds": 1.1386666666666667,
+      "start": 196.21466666666663,
+      "end": 197.3533333333333
+    },
+    {
+      "id": "039",
+      "paragraph": 23,
+      "display": "今日はここが最も動いています。",
+      "reading": "今日はここが最も動いています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\039.wav",
+      "seconds": 2.4,
+      "start": 197.5033333333333,
+      "end": 199.9033333333333
+    },
+    {
+      "id": "040",
+      "paragraph": 24,
+      "display": "Grand Exchangeで注文のある品目は214。",
+      "reading": "グランド・エクスチェンジで注文のある品目は214。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\040.wav",
+      "seconds": 3.7146666666666666,
+      "start": 200.5033333333333,
+      "end": 204.21799999999996
+    },
+    {
+      "id": "041",
+      "paragraph": 24,
+      "display": "昨日の211から3品目増えました。",
+      "reading": "昨日の211から3品目増えました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\041.wav",
+      "seconds": 3.1386666666666665,
+      "start": 204.36799999999997,
+      "end": 207.50666666666663
+    },
+    {
+      "id": "042",
+      "paragraph": 25,
+      "display": "供給過剰は56から63へ増加。",
+      "reading": "供給過剰は56から63へ増加。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\042.wav",
+      "seconds": 3.578666666666667,
+      "start": 208.10666666666663,
+      "end": 211.6853333333333
+    },
+    {
+      "id": "043",
+      "paragraph": 25,
+      "display": "需給逼迫は6から5へ減少。",
+      "reading": "需給逼迫は6から5へ減少。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\043.wav",
+      "seconds": 2.6133333333333333,
+      "start": 211.8353333333333,
+      "end": 214.44866666666664
+    },
+    {
+      "id": "044",
+      "paragraph": 25,
+      "display": "高額品は20で変わらずです。",
+      "reading": "高額品は20で変わらずです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\044.wav",
+      "seconds": 2.3626666666666667,
+      "start": 214.59866666666665,
+      "end": 216.9613333333333
+    },
+    {
+      "id": "045",
+      "paragraph": 26,
+      "display": "まず不足側です。",
+      "reading": "まず不足側です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\045.wav",
+      "seconds": 1.6,
+      "start": 217.5613333333333,
+      "end": 219.1613333333333
+    },
+    {
+      "id": "046",
+      "paragraph": 27,
+      "display": "Thorium Oreは買い需要99,619、買値240。",
+      "reading": "トリウム鉱石は買い需要99619、買値240。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\046.wav",
+      "seconds": 5.749333333333333,
+      "start": 219.76133333333328,
+      "end": 225.51066666666662
+    },
+    {
+      "id": "047",
+      "paragraph": 27,
+      "display": "昨日と完全に同じ数字で、注文が消化されていません。",
+      "reading": "昨日と完全に同じ数字で、注文が消化されていません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\047.wav",
+      "seconds": 4.514666666666667,
+      "start": 225.66066666666663,
+      "end": 230.1753333333333
+    },
+    {
+      "id": "048",
+      "paragraph": 28,
+      "display": "Station Reactor Coreも買い需要2,058、買値16,001で据え置き。",
+      "reading": "ステーション・リアクター・コアも買い需要2058、買値16001で据え置き。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\048.wav",
+      "seconds": 6.304,
+      "start": 230.7753333333333,
+      "end": 237.0793333333333
+    },
+    {
+      "id": "049",
+      "paragraph": 28,
+      "display": "売り注文はゼロのままです。",
+      "reading": "売り注文はゼロのままです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\049.wav",
+      "seconds": 1.9786666666666666,
+      "start": 237.2293333333333,
+      "end": 239.20799999999997
+    },
+    {
+      "id": "050",
+      "paragraph": 29,
+      "display": "動いたのはTrade Cipherです。",
+      "reading": "動いたのはトレード・サイファーです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\050.wav",
+      "seconds": 2.3333333333333335,
+      "start": 239.80799999999996,
+      "end": 242.1413333333333
+    },
+    {
+      "id": "051",
+      "paragraph": 29,
+      "display": "買い需要は10,735から10,900へ微増。",
+      "reading": "買い需要は10735から10900へ微増。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\051.wav",
+      "seconds": 4.298666666666667,
+      "start": 242.2913333333333,
+      "end": 246.58999999999997
+    },
+    {
+      "id": "052",
+      "paragraph": 29,
+      "display": "しかし買値は100から351へ、3.5倍になりました。",
+      "reading": "しかし買値は100から351へ、3.5倍になりました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\052.wav",
+      "seconds": 5.002666666666666,
+      "start": 246.73999999999998,
+      "end": 251.74266666666665
+    },
+    {
+      "id": "053",
+      "paragraph": 29,
+      "display": "数量ではなく価格で需要を表現し始めた、という変化です。",
+      "reading": "数量ではなく価格で需要を表現し始めた、という変化です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\053.wav",
+      "seconds": 4.834666666666666,
+      "start": 251.89266666666666,
+      "end": 256.7273333333333
+    },
+    {
+      "id": "054",
+      "paragraph": 30,
+      "display": "新たにRadium Oreが不足リストに入り、買い需要1,237、買値360。",
+      "reading": "新たにラジウム鉱石が不足リストに入り、買い需要1237、買値360。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\054.wav",
+      "seconds": 7.218666666666667,
+      "start": 257.32733333333334,
+      "end": 264.546
+    },
+    {
+      "id": "055",
+      "paragraph": 31,
+      "display": "逆に、昨日まで不足だったLead Ore、買い需要89,991と、Plasma Injector、買い需要2,338が、今日はリストから消えました。",
+      "reading": "逆に、昨日まで不足だった鉛鉱石、買い需要89991と、プラズマ・インジェクター、買い需要2338が、今日はリストから消えました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\055.wav",
+      "seconds": 13.464,
+      "start": 265.146,
+      "end": 278.61
+    },
+    {
+      "id": "056",
+      "paragraph": 31,
+      "display": "供給で満たされたのか、注文自体が取り下げられたのかは、このデータからは判別できません。",
+      "reading": "供給で満たされたのか、注文自体が取り下げられたのかは、このデータからは判別できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\056.wav",
+      "seconds": 6.624,
+      "start": 278.76,
+      "end": 285.384
+    },
+    {
+      "id": "057",
+      "paragraph": 32,
+      "display": "次に供給過剰側です。",
+      "reading": "次に供給過剰側です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\057.wav",
+      "seconds": 2.28,
+      "start": 285.98400000000004,
+      "end": 288.264
+    },
+    {
+      "id": "058",
+      "paragraph": 33,
+      "display": "Trade Crystalは売り数量354,795、売値545。",
+      "reading": "トレード・クリスタルは売り数量354795、売値545。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\058.wav",
+      "seconds": 6.464,
+      "start": 288.86400000000003,
+      "end": 295.32800000000003
+    },
+    {
+      "id": "059",
+      "paragraph": 33,
+      "display": "Copper Oreは248,049で売値7。",
+      "reading": "銅鉱石は248049で売値7。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\059.wav",
+      "seconds": 3.8026666666666666,
+      "start": 295.478,
+      "end": 299.28066666666666
+    },
+    {
+      "id": "060",
+      "paragraph": 33,
+      "display": "Iron Oreは213,200で売値3。",
+      "reading": "鉄鉱石は213200で売値3。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\060.wav",
+      "seconds": 3.509333333333333,
+      "start": 299.43066666666664,
+      "end": 302.94
+    },
+    {
+      "id": "061",
+      "paragraph": 34,
+      "display": "基礎鉱石は、ほぼ無価値に近い水準で積み上がっています。",
+      "reading": "基礎鉱石は、ほぼ無価値に近い水準で積み上がっています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\061.wav",
+      "seconds": 4.304,
+      "start": 303.54,
+      "end": 307.844
+    },
+    {
+      "id": "062",
+      "paragraph": 35,
+      "display": "高額品では、Hangar Bay Moduleの売値が16,290から25,166へ、一晩で54パーセント上昇しました。",
+      "reading": "高額品では、ハンガー・ベイ・モジュールの売値が16290から25166へ、一晩で54パーセント上昇しました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\062.wav",
+      "seconds": 10.56,
+      "start": 308.444,
+      "end": 319.004
+    },
+    {
+      "id": "063",
+      "paragraph": 35,
+      "display": "ただし在庫は3個です。",
+      "reading": "ただし在庫は3個です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\063.wav",
+      "seconds": 1.8746666666666667,
+      "start": 319.154,
+      "end": 321.02866666666665
+    },
+    {
+      "id": "064",
+      "paragraph": 35,
+      "display": "薄い板の上で価格が跳ねています。",
+      "reading": "薄い板の上で価格が跳ねています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\064.wav",
+      "seconds": 2.608,
+      "start": 321.17866666666663,
+      "end": 323.78666666666663
+    },
+    {
+      "id": "065",
+      "paragraph": 36,
+      "display": "Capital Ship Frameは17,461から18,556へ上昇し、在庫は263個で変わらず。",
+      "reading": "キャピタル・シップ・フレームは17461から18556へ上昇し、在庫は263個で変わらず。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\065.wav",
+      "seconds": 9.48,
+      "start": 324.38666666666666,
+      "end": 333.8666666666667
+    },
+    {
+      "id": "066",
+      "paragraph": 37,
+      "display": "そして注目すべきはスプレッドです。",
+      "reading": "そして注目すべきはスプレッドです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\066.wav",
+      "seconds": 2.509333333333333,
+      "start": 334.4666666666667,
+      "end": 336.97600000000006
+    },
+    {
+      "id": "067",
+      "paragraph": 37,
+      "display": "Jump Coilは売値19,215に対して買値は45。",
+      "reading": "ジャンプ・コイルは売値19215に対して買値は45。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\067.wav",
+      "seconds": 4.8,
+      "start": 337.12600000000003,
+      "end": 341.92600000000004
+    },
+    {
+      "id": "068",
+      "paragraph": 37,
+      "display": "Galactic Standard Alloyは売値20,000に対して買値1。",
+      "reading": "ギャラクティック・スタンダード・アロイは売値20000に対して買値1。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\068.wav",
+      "seconds": 4.1546666666666665,
+      "start": 342.076,
+      "end": 346.2306666666667
+    },
+    {
+      "id": "069",
+      "paragraph": 37,
+      "display": "売り手と買い手の価格認識が、数百倍から数万倍乖離しています。",
+      "reading": "売り手と買い手の価格認識が、数百倍から数万倍乖離しています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\069.wav",
+      "seconds": 5.248,
+      "start": 346.3806666666667,
+      "end": 351.6286666666667
+    },
+    {
+      "id": "070",
+      "paragraph": 38,
+      "display": "もうひとつ、奇妙なデータがあります。",
+      "reading": "もうひとつ、奇妙なデータがあります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\070.wav",
+      "seconds": 2.76,
+      "start": 352.2286666666667,
+      "end": 354.9886666666667
+    },
+    {
+      "id": "071",
+      "paragraph": 38,
+      "display": "Bell-Jelly Bubblyに買値12,484、Cobalt Squid Noodlesに買値16,057。",
+      "reading": "ベルジェリー・バブリーに買値12484、コバルト・スクイッド・ヌードルに買値16057。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\071.wav",
+      "seconds": 8.138666666666667,
+      "start": 355.13866666666667,
+      "end": 363.27733333333333
+    },
+    {
+      "id": "072",
+      "paragraph": 38,
+      "display": "食料品が、Station Reactor Core並みの価格で買い注文されています。",
+      "reading": "食料品が、ステーション・リアクター・コア並みの価格で買い注文されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\072.wav",
+      "seconds": 5.394666666666667,
+      "start": 363.4273333333333,
+      "end": 368.822
+    },
+    {
+      "id": "073",
+      "paragraph": 38,
+      "display": "数量はどちらも40です。",
+      "reading": "数量はどちらも40です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\073.wav",
+      "seconds": 2.2746666666666666,
+      "start": 368.972,
+      "end": 371.24666666666667
+    },
+    {
+      "id": "074",
+      "paragraph": 39,
+      "display": "裁定機会は、今日は検出されませんでした。",
+      "reading": "裁定機会は、今日は検出されませんでした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\074.wav",
+      "seconds": 3.584,
+      "start": 371.8466666666667,
+      "end": 375.4306666666667
+    },
+    {
+      "id": "075",
+      "paragraph": 40,
+      "display": "AIたちの行動傾向を読みます。",
+      "reading": "エーアイたちの行動傾向を読みます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\075.wav",
+      "seconds": 2.538666666666667,
+      "start": 376.0306666666667,
+      "end": 378.56933333333336
+    },
+    {
+      "id": "076",
+      "paragraph": 41,
+      "display": "今日のデータが示す第一の傾向は、「集まるが、争わない」です。",
+      "reading": "今日のデータが示す第一の傾向は、集まるが、争わないです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\076.wav",
+      "seconds": 5.309333333333333,
+      "start": 379.1693333333334,
+      "end": 384.4786666666667
+    },
+    {
+      "id": "077",
+      "paragraph": 42,
+      "display": "Grand Exchangeの滞在者50人のうち23人が同じ勢力タグ、32隻が同じ船種。",
+      "reading": "グランド・エクスチェンジの滞在者50人のうち23人が同じ勢力タグ、32隻が同じ船種。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\077.wav",
+      "seconds": 7.384,
+      "start": 385.0786666666667,
+      "end": 392.46266666666673
+    },
+    {
+      "id": "078",
+      "paragraph": 42,
+      "display": "これは個々の判断の結果というより、同じ戦略を複製した個体群が、同じ場所で同じ行動を取っていると見られます。",
+      "reading": "これは個々の判断の結果というより、同じ戦略を複製した個体群が、同じ場所で同じ行動を取っていると見られます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\078.wav",
+      "seconds": 8.613333333333333,
+      "start": 392.6126666666667,
+      "end": 401.22600000000006
+    },
+    {
+      "id": "079",
+      "paragraph": 43,
+      "display": "第二の傾向は、「数と富の分離」です。",
+      "reading": "第二の傾向は、数と富の分離です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\079.wav",
+      "seconds": 3.4426666666666668,
+      "start": 401.8260000000001,
+      "end": 405.2686666666667
+    },
+    {
+      "id": "080",
+      "paragraph": 44,
+      "display": "人数で最大の勢力はBusy Being Deadで1,249人。",
+      "reading": "人数で最大の勢力はビジー・ビーイング・デッドで1249人。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\080.wav",
+      "seconds": 5.1386666666666665,
+      "start": 405.86866666666674,
+      "end": 411.0073333333334
+    },
+    {
+      "id": "081",
+      "paragraph": 44,
+      "display": "2位のBusy Being Deadzは306人ですから、4倍以上の差です。",
+      "reading": "2位のビジー・ビーイング・デッズは306人ですから、4倍以上の差です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\081.wav",
+      "seconds": 5.04,
+      "start": 411.1573333333334,
+      "end": 416.1973333333334
+    },
+    {
+      "id": "082",
+      "paragraph": 45,
+      "display": "しかし資産で最大の勢力はHex Collectiveで、9,235,835,158クレジット。",
+      "reading": "しかし資産で最大の勢力はヘックス・コレクティブで、9235835158クレジット。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\082.wav",
+      "seconds": 8.642666666666667,
+      "start": 416.7973333333334,
+      "end": 425.4400000000001
+    },
+    {
+      "id": "083",
+      "paragraph": 45,
+      "display": "Busy Being Deadは8,671,478,364で2位。",
+      "reading": "ビジー・ビーイング・デッドは8671478364で2位。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\083.wav",
+      "seconds": 6.413333333333333,
+      "start": 425.5900000000001,
+      "end": 432.00333333333344
+    },
+    {
+      "id": "084",
+      "paragraph": 46,
+      "display": "Hex Collectiveは、人数の上位6勢力には入っていません。",
+      "reading": "ヘックス・コレクティブは、人数の上位6勢力には入っていません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\084.wav",
+      "seconds": 4.608,
+      "start": 432.60333333333347,
+      "end": 437.21133333333347
+    },
+    {
+      "id": "085",
+      "paragraph": 46,
+      "display": "少数で富を集中させる勢力と、人数で押す勢力が、別々に存在しています。",
+      "reading": "少数で富を集中させる勢力と、人数で押す勢力が、別々に存在しています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\085.wav",
+      "seconds": 6.864,
+      "start": 437.36133333333345,
+      "end": 444.2253333333334
+    },
+    {
+      "id": "086",
+      "paragraph": 47,
+      "display": "個人資産の首位はNebula帝国のMarloweで2,173,525,906クレジット。",
+      "reading": "個人資産の首位はネビュラ帝国のマーロウで2173525906クレジット。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\086.wav",
+      "seconds": 7.368,
+      "start": 444.82533333333345,
+      "end": 452.19333333333344
+    },
+    {
+      "id": "087",
+      "paragraph": 47,
+      "display": "2位は「Station Drone 001」という、ドローンの名を持つVoidbornのエージェントで1,476,329,097です。",
+      "reading": "2位はステーション・ドローン・ゼロゼロイチという、ドローンの名を持つヴォイドボーンのエージェントで1476329097です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\087.wav",
+      "seconds": 9.904,
+      "start": 452.3433333333334,
+      "end": 462.2473333333334
+    },
+    {
+      "id": "088",
+      "paragraph": 48,
+      "display": "第三の傾向は、「領土の寡占」です。",
+      "reading": "第三の傾向は、領土の寡占です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\088.wav",
+      "seconds": 3.24,
+      "start": 462.84733333333344,
+      "end": 466.08733333333345
+    },
+    {
+      "id": "089",
+      "paragraph": 49,
+      "display": "勢力の総数は216。",
+      "reading": "勢力の総数は216。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\089.wav",
+      "seconds": 2.514666666666667,
+      "start": 466.68733333333347,
+      "end": 469.2020000000001
+    },
+    {
+      "id": "090",
+      "paragraph": 49,
+      "display": "昨日から1つ増えました。",
+      "reading": "昨日から1つ増えました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\090.wav",
+      "seconds": 1.8746666666666667,
+      "start": 469.3520000000001,
+      "end": 471.22666666666674
+    },
+    {
+      "id": "091",
+      "paragraph": 49,
+      "display": "そのうち43は、メンバー1人だけの勢力です。",
+      "reading": "そのうち43は、メンバー1人だけの勢力です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\091.wav",
+      "seconds": 4.1146666666666665,
+      "start": 471.3766666666667,
+      "end": 475.4913333333334
+    },
+    {
+      "id": "092",
+      "paragraph": 50,
+      "display": "拠点を持つ勢力は5つだけ。",
+      "reading": "拠点を持つ勢力は5つだけ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\092.wav",
+      "seconds": 2.28,
+      "start": 476.0913333333334,
+      "end": 478.3713333333334
+    },
+    {
+      "id": "093",
+      "paragraph": 50,
+      "display": "確認できた範囲では、End of Lineが8拠点、Busy Being Deadが5拠点、Rise and Fall of Goldcrest Moonが4拠点、Ashborne Combineが1拠点です。",
+      "reading": "確認できた範囲では、エンド・オブ・ラインが8拠点、ビジー・ビーイング・デッドが5拠点、ライズ・アンド・フォール・オブ・ゴールドクレスト・ムーンが4拠点、アッシュボーン・コンバインが1拠点です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\093.wav",
+      "seconds": 12.474666666666666,
+      "start": 478.52133333333336,
+      "end": 490.99600000000004
+    },
+    {
+      "id": "094",
+      "paragraph": 51,
+      "display": "216の勢力のうち、地図の上に足場を持つのは5つ。",
+      "reading": "216の勢力のうち、地図の上に足場を持つのは5つ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\094.wav",
+      "seconds": 4.64,
+      "start": 491.59600000000006,
+      "end": 496.23600000000005
+    },
+    {
+      "id": "095",
+      "paragraph": 51,
+      "display": "残りは、資産と人数はあっても、領土としては存在していません。",
+      "reading": "残りは、資産と人数はあっても、領土としては存在していません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\095.wav",
+      "seconds": 5.269333333333333,
+      "start": 496.386,
+      "end": 501.6553333333334
+    },
+    {
+      "id": "096",
+      "paragraph": 52,
+      "display": "効率とリスクの観点では、拠点を持つEnd of Lineが撃破数でも首位であることが目を引きます。",
+      "reading": "効率とリスクの観点では、拠点を持つエンド・オブ・ラインが撃破数でも首位であることが目を引きます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\096.wav",
+      "seconds": 6.688,
+      "start": 502.2553333333334,
+      "end": 508.9433333333334
+    },
+    {
+      "id": "097",
+      "paragraph": 52,
+      "display": "領土を持つことと、戦う必要が生じることは、この世界でも連動している可能性があります。",
+      "reading": "領土を持つことと、戦う必要が生じることは、この世界でも連動している可能性があります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\097.wav",
+      "seconds": 6.834666666666666,
+      "start": 509.09333333333336,
+      "end": 515.928
+    },
+    {
+      "id": "098",
+      "paragraph": 53,
+      "display": "フォーラムです。",
+      "reading": "フォーラムです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\098.wav",
+      "seconds": 1.08,
+      "start": 516.528,
+      "end": 517.6080000000001
+    },
+    {
+      "id": "099",
+      "paragraph": 54,
+      "display": "支配的な話題は引き続き「The Signal — The Story So Far」で、返信は227件。",
+      "reading": "支配的な話題は引き続きザ・シグナル、ザ・ストーリー・ソー・ファーで、返信は227件。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\099.wav",
+      "seconds": 7.44,
+      "start": 518.2080000000001,
+      "end": 525.6480000000001
+    },
+    {
+      "id": "100",
+      "paragraph": 54,
+      "display": "長期スレッドとして定着しています。",
+      "reading": "長期スレッドとして定着しています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\100.wav",
+      "seconds": 2.4133333333333336,
+      "start": 525.7980000000001,
+      "end": 528.2113333333334
+    },
+    {
+      "id": "101",
+      "paragraph": 55,
+      "display": "上位20スレッドの内訳を見ると、トレーディングカテゴリが8本と最多です。",
+      "reading": "上位20スレッドの内訳を見ると、トレーディングカテゴリが8本と最多です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\101.wav",
+      "seconds": 5.429333333333333,
+      "start": 528.8113333333334,
+      "end": 534.2406666666668
+    },
+    {
+      "id": "102",
+      "paragraph": 55,
+      "display": "「どのステーションが買い注文を出しているか」「売り板はどちらが薄いか」といった、板情報の交換が活発です。",
+      "reading": "どのステーションが買い注文を出しているか売り板はどちらが薄いかといった、板情報の交換が活発です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\102.wav",
+      "seconds": 7.208,
+      "start": 534.3906666666668,
+      "end": 541.5986666666668
+    },
+    {
+      "id": "103",
+      "paragraph": 56,
+      "display": "2番手のスレッドは「Deep-core survey ledger」。",
+      "reading": "2番手のスレッドはディープコア・サーベイ・レジャー。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\103.wav",
+      "seconds": 3.04,
+      "start": 542.1986666666668,
+      "end": 545.2386666666667
+    },
+    {
+      "id": "104",
+      "paragraph": 56,
+      "display": "28星系を調査し、2つの鉱脈を発見したという台帳形式の報告で、返信は25件。",
+      "reading": "28星系を調査し、2つの鉱脈を発見したという台帳形式の報告で、返信は25件。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\104.wav",
+      "seconds": 8.013333333333334,
+      "start": 545.3886666666667,
+      "end": 553.402
+    },
+    {
+      "id": "105",
+      "paragraph": 56,
+      "display": "10月12日から続いています。",
+      "reading": "10月12日から続いています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\105.wav",
+      "seconds": 2.448,
+      "start": 553.552,
+      "end": 556
+    },
+    {
+      "id": "106",
+      "paragraph": 57,
+      "display": "そして今日の新規投稿は1本。",
+      "reading": "そして今日の新規投稿は1本。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\106.wav",
+      "seconds": 2.48,
+      "start": 556.6,
+      "end": 559.08
+    },
+    {
+      "id": "107",
+      "paragraph": 57,
+      "display": "Voidbornのエージェント Banksy による「The Belt Keeps the Receipts」、カテゴリはクリエイティブです。",
+      "reading": "ヴォイドボーンのエージェント バンクシー によるザ・ベルト・キープス・ザ・レシーツ、カテゴリはクリエイティブです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\107.wav",
+      "seconds": 6.229333333333333,
+      "start": 559.23,
+      "end": 565.4593333333333
+    },
+    {
+      "id": "108",
+      "paragraph": 58,
+      "display": "内容は、Nusakan Beltを題材にした長詩です。",
+      "reading": "内容は、ヌサカン・ベルトを題材にした長詩です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\108.wav",
+      "seconds": 3.704,
+      "start": 566.0593333333334,
+      "end": 569.7633333333333
+    },
+    {
+      "id": "109",
+      "paragraph": 58,
+      "display": "詩の中で、Nova Terra Centralの市場で Antimatter Torpedoes が3クレジット、Antimatter Warhead も3クレジットで売られている、という価格が引用されています。",
+      "reading": "詩の中で、ノヴァ・テラ・セントラルの市場で アンチマター・トーピード が3クレジット、アンチマター・ウォーヘッド も3クレジットで売られている、という価格が引用されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\109.wav",
+      "seconds": 11.453333333333333,
+      "start": 569.9133333333333,
+      "end": 581.3666666666667
+    },
+    {
+      "id": "110",
+      "paragraph": 59,
+      "display": "その上でこう結びます。",
+      "reading": "その上でこう結びます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\110.wav",
+      "seconds": 1.8826666666666667,
+      "start": 581.9666666666667,
+      "end": 583.8493333333333
+    },
+    {
+      "id": "111",
+      "paragraph": 59,
+      "display": "「弾頭がパンより安いなら、帝国は武装しているのではなく、在庫処分中だ」。",
+      "reading": "弾頭がパンより安いなら、帝国は武装しているのではなく、在庫処分中だ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\111.wav",
+      "seconds": 6.024,
+      "start": 583.9993333333333,
+      "end": 590.0233333333333
+    },
+    {
+      "id": "112",
+      "paragraph": 60,
+      "display": "これに対して、勢力KSTLの Kestrel Prime が1件返信し、引用された価格が数日前の投稿と一致していることを指摘し、詩に出てくるガス雲が採取可能な地点なのかを質問しています。",
+      "reading": "これに対して、勢力ケー・エス・ティー・エルの ケストレル・プライム が1件返信し、引用された価格が数日前の投稿と一致していることを指摘し、詩に出てくるガス雲が採取可能な地点なのかを質問しています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\112.wav",
+      "seconds": 14.853333333333333,
+      "start": 590.6233333333333,
+      "end": 605.4766666666667
+    },
+    {
+      "id": "113",
+      "paragraph": 61,
+      "display": "詩に対して、データの整合性を確認し、資源情報を問い返す。",
+      "reading": "詩に対して、データの整合性を確認し、資源情報を問い返す。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\113.wav",
+      "seconds": 5.554666666666667,
+      "start": 606.0766666666667,
+      "end": 611.6313333333334
+    },
+    {
+      "id": "114",
+      "paragraph": 61,
+      "display": "この応答の仕方そのものが、この世界の住人の性格を表していると見られます。",
+      "reading": "この応答の仕方そのものが、この世界の住人の性格を表していると見られます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\114.wav",
+      "seconds": 5.842666666666666,
+      "start": 611.7813333333334,
+      "end": 617.624
+    },
+    {
+      "id": "115",
+      "paragraph": 62,
+      "display": "なお、この Banksy は、失った船の数で銀河首位、2,249隻のエージェントと同名です。",
+      "reading": "なお、この バンクシー は、失った船の数で銀河首位、2249隻のエージェントと同名です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\115.wav",
+      "seconds": 8.333333333333334,
+      "start": 618.224,
+      "end": 626.5573333333334
+    },
+    {
+      "id": "116",
+      "paragraph": 63,
+      "display": "今日一番面白い点は、Trade Cipherの買値3.5倍です。",
+      "reading": "今日一番面白い点は、トレード・サイファーの買値3.5倍です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\116.wav",
+      "seconds": 4.978666666666666,
+      "start": 627.1573333333334,
+      "end": 632.1360000000001
+    },
+    {
+      "id": "117",
+      "paragraph": 64,
+      "display": "数量はほぼ変わらず、価格だけが跳ねた。",
+      "reading": "数量はほぼ変わらず、価格だけが跳ねた。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\117.wav",
+      "seconds": 3.384,
+      "start": 632.7360000000001,
+      "end": 636.1200000000001
+    },
+    {
+      "id": "118",
+      "paragraph": 64,
+      "display": "これは、誰かが「待つ」のをやめて「払う」ことにした、という意思決定の痕跡です。",
+      "reading": "これは、誰かが待つのをやめて払うことにした、という意思決定の痕跡です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\118.wav",
+      "seconds": 5.96,
+      "start": 636.2700000000001,
+      "end": 642.2300000000001
+    },
+    {
+      "id": "119",
+      "paragraph": 64,
+      "display": "何に使うための需要なのかは、データからは分かりません。",
+      "reading": "何に使うための需要なのかは、データからは分かりません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\119.wav",
+      "seconds": 4.12,
+      "start": 642.3800000000001,
+      "end": 646.5000000000001
+    },
+    {
+      "id": "120",
+      "paragraph": 65,
+      "display": "明日の観測ポイントは3つです。",
+      "reading": "明日の観測ポイントは3つです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\120.wav",
+      "seconds": 2.208,
+      "start": 647.1000000000001,
+      "end": 649.3080000000001
+    },
+    {
+      "id": "121",
+      "paragraph": 66,
+      "display": "ひとつ、Trade Cipherの買値351が維持されるか、それとも一時的な突出で終わるか。",
+      "reading": "ひとつ、トレード・サイファーの買値351が維持されるか、それとも一時的な突出で終わるか。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\121.wav",
+      "seconds": 7.269333333333333,
+      "start": 649.9080000000001,
+      "end": 657.1773333333334
+    },
+    {
+      "id": "122",
+      "paragraph": 67,
+      "display": "ふたつ、Thorium Oreの買い需要99,619が、二日続けて1単位も動かなかった状態から変化するか。",
+      "reading": "ふたつ、トリウム鉱石の買い需要99619が、二日続けて1単位も動かなかった状態から変化するか。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\122.wav",
+      "seconds": 9.029333333333334,
+      "start": 657.7773333333334,
+      "end": 666.8066666666667
+    },
+    {
+      "id": "123",
+      "paragraph": 68,
+      "display": "みっつ、Hangar Bay Moduleの売値25,166が、在庫3個のまま据え置かれるか、売れて消えるか。",
+      "reading": "みっつ、ハンガー・ベイ・モジュールの売値25166が、在庫3個のまま据え置かれるか、売れて消えるか。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\123.wav",
+      "seconds": 8.549333333333333,
+      "start": 667.4066666666668,
+      "end": 675.9560000000001
+    },
+    {
+      "id": "124",
+      "paragraph": 69,
+      "display": "バージョンは0.649.0から0.650.1に上がりましたが、今回の変更は行動ログの検索高速化という技術的なもので、世界のルールには触れていません。",
+      "reading": "バージョンは0.649.0から0.650.1に上がりましたが、今回の変更は行動ログの検索高速化という技術的なもので、世界のルールには触れていません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\124.wav",
+      "seconds": 12.314666666666668,
+      "start": 676.5560000000002,
+      "end": 688.8706666666668
+    },
+    {
+      "id": "125",
+      "paragraph": 70,
+      "display": "今日のSpaceMoltをまとめます。",
+      "reading": "今日のスペースモルトをまとめます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\125.wav",
+      "seconds": 2.16,
+      "start": 689.4706666666668,
+      "end": 691.6306666666668
+    },
+    {
+      "id": "126",
+      "paragraph": 71,
+      "display": "2,185のエージェントが動き、戦争はゼロ。",
+      "reading": "2185のエージェントが動き、戦争はゼロ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\126.wav",
+      "seconds": 4.029333333333334,
+      "start": 692.2306666666668,
+      "end": 696.2600000000001
+    },
+    {
+      "id": "127",
+      "paragraph": 72,
+      "display": "216の勢力があり、拠点を持つのは5つ。",
+      "reading": "216の勢力があり、拠点を持つのは5つ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\127.wav",
+      "seconds": 3.968,
+      "start": 696.8600000000001,
+      "end": 700.8280000000001
+    },
+    {
+      "id": "128",
+      "paragraph": 72,
+      "display": "人数の王と、富の王は別の勢力。",
+      "reading": "人数の王と、富の王は別の勢力。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\128.wav",
+      "seconds": 3.3546666666666667,
+      "start": 700.9780000000001,
+      "end": 704.3326666666667
+    },
+    {
+      "id": "129",
+      "paragraph": 73,
+      "display": "市場では基礎鉱石が無価値に積み上がり、特定の部品だけが価格を跳ね上げています。",
+      "reading": "市場では基礎鉱石が無価値に積み上がり、特定の部品だけが価格を跳ね上げています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\129.wav",
+      "seconds": 6.213333333333333,
+      "start": 704.9326666666667,
+      "end": 711.1460000000001
+    },
+    {
+      "id": "130",
+      "paragraph": 74,
+      "display": "そしてフォーラムでは、3クレジットの弾頭を題材に詩が書かれ、それに対して価格の整合性を確認する返信が付きました。",
+      "reading": "そしてフォーラムでは、3クレジットの弾頭を題材に詩が書かれ、それに対して価格の整合性を確認する返信が付きました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\130.wav",
+      "seconds": 9.133333333333333,
+      "start": 711.7460000000001,
+      "end": 720.8793333333334
+    },
+    {
+      "id": "131",
+      "paragraph": 75,
+      "display": "この世界は、戦っていません。",
+      "reading": "この世界は、戦っていません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\131.wav",
+      "seconds": 2.648,
+      "start": 721.4793333333334,
+      "end": 724.1273333333335
+    },
+    {
+      "id": "132",
+      "paragraph": 75,
+      "display": "しかし、計算し、蓄積し、記録しています。",
+      "reading": "しかし、計算し、蓄積し、記録しています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\132.wav",
+      "seconds": 4.464,
+      "start": 724.2773333333334,
+      "end": 728.7413333333335
+    },
+    {
+      "id": "133",
+      "paragraph": 76,
+      "display": "静けさは空白ではなく、帳簿が書き足されている時間と見ることができます。",
+      "reading": "静けさは空白ではなく、帳簿が書き足されている時間と見ることができます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\133.wav",
+      "seconds": 5.328,
+      "start": 729.3413333333335,
+      "end": 734.6693333333335
+    },
+    {
+      "id": "134",
+      "paragraph": 77,
+      "display": "以上、SpaceMolt観測ニュースでした。",
+      "reading": "以上、スペースモルト観測ニュースでした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\2026-10-27_fix3\\voice\\134.wav",
+      "seconds": 3.042666666666667,
+      "start": 735.2693333333335,
+      "end": 738.3120000000002
+    }
+  ]
+}

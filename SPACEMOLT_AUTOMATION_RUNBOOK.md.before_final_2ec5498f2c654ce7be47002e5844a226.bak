@@ -1,0 +1,50 @@
+# SpaceMolt 制作・非公開投稿の再開手順
+
+2026-10-27。定期起動は親が1件だけ管理する。この文書や準備ツールはスケジュールを作らない。
+
+## 現状と起動条件
+
+既存 `.github/workflows/collect_spacemolt.yml` は毎日01:00 UTC / 10:00 JSTに収集・結合・Git pushのみを行う。リモートのリポジトリ名、有効状態、直近成功はこの担当では未確認（Git操作のアクセス拒否、迂回なし）。WindowsタスクもCIMアクセス失敗で未確認。取得済みローカルデータとGitHub成功を混同しない。
+
+当日 `output/YYYY-MM-DD/report.json` の meta.date と meta.generated_at、および data_system/market/forum/factions.json の collected_at を確認する。ファイル更新時刻だけでは鮮度を判定しない。generated_at は結合日時なので、それ単独では収集鮮度の証明にならない。収集予定時刻以降の当日データであること、欠落・異常・前日比較データを確認。古いデータを今日のニュースとして投稿しない。ローカル更新に失敗したら待機し、無断の認証・設定変更はしない。
+
+## 原本保全と準備
+
+元 run_pipeline/build_video/voicepeak_tts/generate_assets は削除・上書き経路を含むため、本運用から直接起動しない。APIアップロード経路、Notion、ElevenLabs、Whisperも起動しない。
+
+同期は既存start_day.mjsを使わず、`node scripts/sync_spacemolt_snapshot.mjs YYYY-MM-DD` を実行する。新規UUID領域でgit init/fetch/showだけを実行し、既存作業ツリー、workflow、スケジュールを変更しない。push/reset/stash/checkout/削除なし。既存認証のみ、対話認証は無効。取得失敗時はエラー終了し、制作・別経路取得へ進まない。リポジトリは https://github.com/mkryo59-afk/spacemolt-news.git に固定。
+
+成功時に表示されたverifiedフォルダーを渡して `node scripts/prepare_spacemolt_safe_run.mjs YYYY-MM-DD --verified-input "VERIFIED_FOLDER" --check` を実行する。この検証は読取りのみ。対象日は日本の当日、5ファイル必須、収集日時は当日10:00 JST以降かつ未来5分以内、取得は6時間以内、コミットID・取得完了マーカー・全SHA256一致が必須。収集に遅延があればデータが揃うまで保留する。日付指定を省略しない。
+
+同じ引数の末尾を `--prepare` に替えると制作領域を準備する。マーカーなしの元outputフォルダーでは準備できない。検証後に入力が変わった場合もハッシュ不一致で停止する。
+`--prepare` は新規UUIDの `output/automation_runs/日付_UUID/` に必要な入力と6本のスクリプトをコピーし、安全版を作るだけ。制作は開始しない。既存資料や.envはコピーしない。削除を禁止し、ファイル書込みは新規作成のみ、FFmpegは-n、WAV失敗時の同名自動再試行なし。背景と一時動画も実行フォルダー内に保持する。これは既存コード向けの防護で、任意コードを隔離するセキュリティサンドボックスではない。
+
+## 制作（定期実行時のみ）
+
+準備で表示された新規rootを作業ディレクトリにする。元リポジトリのスクリプトと取り違えない。
+
+1. コピーされた scripts/analyze_report.mjs に対象日を渡す。
+2. 担当エージェントがreportと前日値からnews_script.mdを新規作成。約10分の観測者視点、現実ニュースと誤認させない。CLAUDE.mdを優先し、ローカル自動台本ジェネレーターを無断使用しない。数値・比率・固有名を元データと照合する（例1,527/283は約5.4倍）。
+3. コピーされたmake_tts_text.mjs→voicepeak_tts.mjs→make_timeline.mjs→generate_assets.mjs→build_video.mjsを対象日付きで個別実行。VOICEPEAK小春六花、既存設定を維持。各段階の終了と成果物を確認してから次へ。
+4. SHA256と長さ、音声全文とSRT/manifestの対応、字幕の正の時間・重複なし・動画尺以内、冒中末と長い英語の折返しを検証。試聴できない場合は未確認と明記。数値誤りや出力不整合があれば投稿しない。
+
+再開は完了した成果物を検証して次の段階から。同じ生成段階を盲目的に再実行しない。部分失敗なら新しいUUID実行を準備して検証済み成果物だけ新規コピーし、旧実行は保持する。上書き拒否を解除しない。全工程の実制作検証はまだ未実施。
+
+## 投稿・重複防止
+
+親の単一定期実行が、MSI接続と他担当との非競合を確認してこの既存担当へ継続依頼する。公式Computer Useでログイン済みEdgeのYouTube Studioを使う。新規ログイン・CAPTCHA・権限・規約・永続アクセス変更は実行せず報告。API/OAuth/Cloudに切り替えない。
+
+日付ごとの記録は追記専用のイベントJSONとして新規ファイルに保存する。date、runId、report/MP4/SRTのSHA256、channelId、title、state、videoId、URL、確認日時を含める。stateはprepared/qa_passed/upload_started/video_id_assigned/private_saved/captions_published/verified/blocked。秘密は保存しない。
+
+Studioと記録を照合し、同日動画・同じ素材ハッシュ・アップロード進行中があれば新規アップロードしない。結果不明時は一覧で照合する。同日複数版も自動再投稿しない。
+既知の投稿済み: 2026-10-27 fix3、MP4 SHA256 7a9ec15d148f771402fbbaa9a76acd018486fe4d03e2c4f63f7a63919108aa21、videoId PltgsW-UOR8、https://youtu.be/PltgsW-UOR8 。再投稿禁止。
+
+直前にチャンネル名SpaceMoltニュースとID UCI9c3_9rpFKfxrdeigCMs7Aを完全一致で確認。MP4・承認範囲のタイトル説明・子ども向けではない・非公開を指定。説明にゲーム内の観測ニュース、観測日、VOICEPEAK小春六花、日本語字幕を明記。別作品画像は使わない。本人の2026-10-27承認に基づき、正式なAI/改変・合成コンテンツ開示を「あり」にする。ハッシュタグではない。
+
+発行された動画ID/URLをすぐ記録。全文SRTをタイミング付き日本語手動字幕として投入。下書きなら字幕だけ公開し、動画本体は非公開維持。再読込で字幕公開済みと非公開を確認。SD/HD、申し立て・警告、タイトル説明・サムネを確認。通常プレーヤーで「日本語（自動生成）」と区別して手動日本語を選び、冒中末の表示を確認。親にURLと未確認事項を返す。公開・限定公開・予約公開、既存作品編集・削除は行わない。
+
+## 定期タスクからの起動指示
+
+2026-10-27同期ゲート検証: 正常入力、古い対象日、欠損、10時前の収集、未来日時、取得失敗、6時間超の取得、ハッシュ不一致をテスト済み。実Git取得は終了コード128で停止し、verifiedマーカーは生成されなかった。認証・ネットワーク原因の内訳とGitHub workflow有効状態/直近成功は未確認。実制作・投稿の通し試験は未実施。この失敗を解消し同期成功を確認するまで無人制作可能と扱わない。
+
+「この既存SpaceMolt担当を継続。SPACEMOLT_AUTOMATION_RUNBOOK.mdと最新の本人指示を読み、対象日YYYY-MM-DDの当日データ鮮度・重複・PC接続・他担当競合を確認。親が管理する1件の実行として、原本保持の安全版経路で制作・QAし、正規Studioで指定IDへ非公開投稿と全文日本語字幕を完了。AI開示は本人承認済みの「あり」。認証/承認障害は保留報告。既存動画IDがあれば新規投稿せず状態を照合。削除なし、APIなし、スケジュール追加なし。URLと結果を親へ返す。」

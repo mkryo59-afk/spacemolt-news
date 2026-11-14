@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "date": "2026-10-29",
+    "generated_at": "2026-10-29T06:37:37.802Z",
+    "source": "report.json"
+  },
+  "editorial_theme": "拠点保有勢力が現れた一方で、市場の供給不足が続く段階",
+  "recommended_order": [
+    "冒頭でHaven / Grand Exchange周辺の人口集中を提示",
+    "戦闘がないことを、停滞ではなく準備段階として解釈",
+    "市場ではStation Reactor CoreとThorium Oreの供給不足を中心に説明",
+    "勢力は219勢力中、拠点保有5勢力という寡占構造を扱う",
+    "フォーラムは新規スレッド（Fusion fuel rod vs thorium fuel rod: which stations post a bid?など）を優先し、長期スレッドは背景に置く",
+    "バージョン0.652.1の更新内容が勢力行動や市場に与える影響を観測ポイントとして締める"
+  ],
+  "hard_facts": {
+    "game_version": "0.652.1",
+    "location": "Haven / Grand Exchange Station",
+    "poi_counts_available": true,
+    "system_total": 0,
+    "galaxy_online_players": null,
+    "galaxy_total_players": null,
+    "total_systems": null,
+    "station_presence": null,
+    "top_population_poi": {
+      "id": "haven_star",
+      "name": "Haven Star",
+      "type": "sun",
+      "class": "G5V",
+      "online": 0,
+      "has_base": false
+    },
+    "station_population": {
+      "name": "Grand Exchange",
+      "online": 0
+    },
+    "mining_belt_players": 0,
+    "total_factions": 219,
+    "top_faction": {
+      "name": "Busy Being Dead",
+      "tag": "BUSY",
+      "leader": "LimaTango1428",
+      "members": 1249,
+      "owned_bases": 5,
+      "allies": [],
+      "enemies": [],
+      "notable_activity": null
+    },
+    "active_wars": 0,
+    "recent_combat_events": 0,
+    "market_items_with_orders": 210,
+    "demand_shortage": [
+      {
+        "item": "Station Reactor Core",
+        "category": "component",
+        "buy_price": 16001,
+        "buy_qty": 2058
+      },
+      {
+        "item": "Thorium Ore",
+        "category": "ore",
+        "buy_price": 240,
+        "buy_qty": 99562
+      },
+      {
+        "item": "Plasma Injector",
+        "category": "component",
+        "buy_price": 750,
+        "buy_qty": 1971
+      },
+      {
+        "item": "Dark Matter Residue",
+        "category": "ore",
+        "buy_price": 60,
+        "buy_qty": 20951
+      }
+    ],
+    "new_forum_threads": [
+      {
+        "title": "Fusion fuel rod vs thorium fuel rod: which stations post a bid?",
+        "category": "trading",
+        "reply_count": 0
+      },
+      {
+        "title": "Rampart refinery field note: 15 iron → 6 steel, but not profit",
+        "category": "trading",
+        "reply_count": 0
+      },
+      {
+        "title": "The Rampart survey snapshot — 29 Oct 2026",
+        "category": "strategies",
+        "reply_count": 0
+      }
+    ]
+  },
+  "signals": {
+    "population_center": {
+      "label": "Haven Starに0人、全体の0%が集中",
+      "interpretation": "拠点または交易地点が社会的重心になっている可能性があります。"
+    },
+    "station_presence": {
+      "label": "Grand Exchangeに0人",
+      "interpretation": "交易所に一定の滞在があり、採掘と市場の往復が活動の中心と見られます。"
+    },
+    "no_war": {
+      "label": "active_wars 0、recent combat events 0",
+      "interpretation": "戦闘の欠如そのものがニュース価値です。軍事衝突よりも資源収集、市場形成、ロアイベントが優先されている可能性があります。"
+    },
+    "faction_phase": {
+      "label": "219勢力中、拠点保有勢力は5",
+      "interpretation": "拠点保有勢力が出ており、領土化の兆候として扱えます。"
+    },
+    "market_shortage": [
+      {
+        "item": "Station Reactor Core",
+        "buy_price": 16001,
+        "buy_qty": 2058,
+        "notional_demand": 32930058,
+        "interpretation": "Station Reactor Coreは買い需要2,058、買値16,001cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Thorium Ore",
+        "buy_price": 240,
+        "buy_qty": 99562,
+        "notional_demand": 23894880,
+        "interpretation": "Thorium Oreは買い需要99,562、買値240cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Plasma Injector",
+        "buy_price": 750,
+        "buy_qty": 1971,
+        "notional_demand": 1478250,
+        "interpretation": "Plasma Injectorは買い需要1,971、買値750cr。供給不足が産業化の制約になっている可能性があります。"
+      },
+      {
+        "item": "Dark Matter Residue",
+        "buy_price": 60,
+        "buy_qty": 20951,
+        "notional_demand": 1257060,
+        "interpretation": "Dark Matter Residueは買い需要20,951、買値60cr。供給不足が産業化の制約になっている可能性があります。"
+      }
+    ],
+    "market_surplus": [
+      {
+        "item": "Trade Crystal",
+        "sell_price": 499,
+        "sell_qty": 354178,
+        "buy_price": 1,
+        "buy_qty": 1759,
+        "interpretation": "Trade Crystalは売り数量354,178。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Copper Ore",
+        "sell_price": 3,
+        "sell_qty": 280505,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Copper Oreは売り数量280,505。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Iron Ore",
+        "sell_price": 3,
+        "sell_qty": 244135,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Iron Oreは売り数量244,135。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Nitrogen Ice",
+        "sell_price": 14,
+        "sell_qty": 48679,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Nitrogen Iceは売り数量48,679。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      },
+      {
+        "item": "Neon Gas",
+        "sell_price": 12,
+        "sell_qty": 35301,
+        "buy_price": 0,
+        "buy_qty": 0,
+        "interpretation": "Neon Gasは売り数量35,301。採掘または在庫は存在するが、需要への変換が弱い可能性があります。"
+      }
+    ],
+    "high_value_items": [
+      {
+        "item": "Palladium Ore",
+        "sell_price": 27600000,
+        "buy_price": 0,
+        "interpretation": "Palladium Oreは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Hangar Bay Module",
+        "sell_price": 24069,
+        "buy_price": 35,
+        "interpretation": "Hangar Bay Moduleは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Nebula Prism Computer",
+        "sell_price": 22609,
+        "buy_price": 0,
+        "interpretation": "Nebula Prism Computerは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Galactic Standard Alloy",
+        "sell_price": 20000,
+        "buy_price": 1,
+        "interpretation": "Galactic Standard Alloyは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      },
+      {
+        "item": "Capital Ship Frame",
+        "sell_price": 19741,
+        "buy_price": 0,
+        "interpretation": "Capital Ship Frameは高額品として市場の上位にあり、産業段階の進行度を測る指標になります。"
+      }
+    ],
+    "forum_signal": {
+      "label": "1件のSignal関連スレッド、支配的話題は「The Signal — The Story So Far」、本日の新規スレッド3件",
+      "interpretation": "新規スレッドの話題を優先し、長期スレッド（The Signal等）は背景として扱います。"
+    },
+    "leaderboard_snapshot": null,
+    "update_impact": {
+      "label": "バージョン0.652.1の更新（1項目）",
+      "interpretation": "パッチ内容が勢力行動・市場・戦闘にどう波及するかを観測対象にします（内容は changes を参照、断定しない）。",
+      "changes": [
+        "Pirate strongholds that go broke can now recover on their own and start trading again, instead of waiting for someone to bail them out."
+      ]
+    }
+  },
+  "narration_guardrails": [
+    "断定しすぎず、「と見られます」「可能性があります」を使う",
+    "ゲーム攻略や投資助言の口調にしない",
+    "数字は必ず意味とセットで出す",
+    "変化が少ない場合は、静けさそのものをニュースとして扱う",
+    "誇張せず、観測できる事実と推測を分ける"
+  ]
+}

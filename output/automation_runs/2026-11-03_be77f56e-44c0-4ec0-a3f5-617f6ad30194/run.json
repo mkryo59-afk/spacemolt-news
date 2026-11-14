@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-03",
+  "runId": "2026-11-03_be77f56e-44c0-4ec0-a3f5-617f6ad30194",
+  "root": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-03_be77f56e-44c0-4ec0-a3f5-617f6ad30194",
+  "acquisition": {
+    "state": "verified",
+    "date": "2026-11-03",
+    "remote": "https://github.com/mkryo59-afk/spacemolt-news.git",
+    "commit": "3e8be6c13783362a45995fb347044f1a689d7259",
+    "fetchedAt": "2026-11-03T07:25:56.736Z",
+    "inputs": {
+      "report.json": {
+        "sha256": "097ad481739cf29aed6719b45f62f8d23445ecbb563ee1eef35c040b403b4747",
+        "timestamp": "2026-11-03T07:18:07.109Z",
+        "bytes": 42552
+      },
+      "data_system.json": {
+        "sha256": "a7747c8407798359f1519050417899cd2b3d2ac4b9bb1d4bbe508572de89dff0",
+        "timestamp": "2026-11-03T07:18:06.070Z",
+        "bytes": 2082
+      },
+      "data_market.json": {
+        "sha256": "cb79334092d8c2d7125320147f1874277ca6c125cd34273486bd0ab99b8edea1",
+        "timestamp": "2026-11-03T07:18:06.217Z",
+        "bytes": 14949
+      },
+      "data_forum.json": {
+        "sha256": "b774be51d6f635030eb410531fa21201c49d77b4fcac16258e17cc2dc52c7ecb",
+        "timestamp": "2026-11-03T07:18:06.580Z",
+        "bytes": 17099
+      },
+      "data_factions.json": {
+        "sha256": "fa611c3ff015210d28afdb16cda1e04e224804d0bc6aebdb5ce7e4e002a5e35d",
+        "timestamp": "2026-11-03T07:18:07.057Z",
+        "bytes": 5758
+      }
+    }
+  },
+  "channelId": "UCI9c3_9rpFKfxrdeigCMs7A",
+  "privacy": "private",
+  "aiDisclosure": true,
+  "state": "prepared_only",
+  "inputs": {
+    "report.json": {
+      "sha256": "097ad481739cf29aed6719b45f62f8d23445ecbb563ee1eef35c040b403b4747",
+      "timestamp": "2026-11-03T07:18:07.109Z"
+    },
+    "data_system.json": {
+      "sha256": "a7747c8407798359f1519050417899cd2b3d2ac4b9bb1d4bbe508572de89dff0",
+      "timestamp": "2026-11-03T07:18:06.070Z"
+    },
+    "data_market.json": {
+      "sha256": "cb79334092d8c2d7125320147f1874277ca6c125cd34273486bd0ab99b8edea1",
+      "timestamp": "2026-11-03T07:18:06.217Z"
+    },
+    "data_forum.json": {
+      "sha256": "b774be51d6f635030eb410531fa21201c49d77b4fcac16258e17cc2dc52c7ecb",
+      "timestamp": "2026-11-03T07:18:06.580Z"
+    },
+    "data_factions.json": {
+      "sha256": "fa611c3ff015210d28afdb16cda1e04e224804d0bc6aebdb5ce7e4e002a5e35d",
+      "timestamp": "2026-11-03T07:18:07.057Z"
+    }
+  },
+  "sourceHashes": {
+    "analyze_report.mjs": "0353544cca37d518c4f75b2525ee9e2154cdbadf4635d34c508a52a4d40bce57",
+    "make_tts_text.mjs": "9942dea1e652b7305408fcaf815eb4c0d969679d48ddd0a540a8f45b45a2e2b0",
+    "voicepeak_tts.mjs": "c61091e8522012e9e289b44a02e7cc9684231748237ced1aabf8f211931f0b40",
+    "make_timeline.mjs": "0519e4e563e808de124a760e621559dc07fef673b28abc6e3123bc7c3e00e580",
+    "generate_assets.mjs": "50f3d23aab61a5ee96d4d5a16e56b59fd6dda54546cad5f40c31ac90960f3fa5",
+    "build_video.mjs": "69bda81e3f9d1505584bcca50fec407e7276a84c8ffacecfc712b931afdcd2c2"
+  }
+}

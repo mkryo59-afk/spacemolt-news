@@ -1,0 +1,62 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+export const REMOTE='https://github.com/mkryo59-afk/spacemolt-news.git';
+export const REQUIRED=['report.json','data_system.json','data_market.json','data_forum.json','data_factions.json'];
+export const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+export function validateDate(date,now=new Date()) {
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(date||'') || !Number.isFinite(Date.parse(date)) || new Date(date).toISOString().slice(0,10)!==date) throw Error('Invalid explicit date');
+  if(date!==new Date(now.getTime()+9*3600000).toISOString().slice(0,10)) throw Error('HOLD: target must be today in Japan');
+}
+export function validateInputs(files,date,now=new Date()) {
+  validateDate(date,now); const earliest=Date.parse(date+'T01:00:00Z'); const result={};
+  for(const name of REQUIRED) {
+    if(!files[name]) throw Error('HOLD: missing '+name);
+    let j; try{j=JSON.parse(files[name]);}catch{throw Error('HOLD: invalid JSON '+name);}
+    if(name==='report.json' && j.meta?.date!==date) throw Error('HOLD: report date mismatch');
+    const timestamp=name==='report.json'?j.meta?.generated_at:j.collected_at; const t=Date.parse(timestamp);
+    if(typeof timestamp!=='string'||!Number.isFinite(t)||t<earliest||t>now.getTime()+300000) throw Error('HOLD: stale/future timestamp '+name);
+    result[name]={sha256:hash(files[name]),timestamp,bytes:Buffer.byteLength(files[name])};
+  }
+  return result;
+}
+function git(args,cwd) {
+  const r=spawnSync('git',['-c','core.hooksPath=NUL',...args],{cwd,encoding:'utf8',timeout:120000,maxBuffer:32*1024*1024,env:{...process.env,GIT_TERMINAL_PROMPT:'0',GCM_INTERACTIVE:'Never'}});
+  if(r.error||r.status!==0) throw Error('HOLD: git '+args[0]+' failed (exit '+r.status+'); no fallback or authentication prompt');
+  return r.stdout;
+}
+export function acquire({date,base,now=new Date(),runGit=git}) {
+  validateDate(date,now); const root=path.join(base,date+'_'+crypto.randomUUID());
+  fs.mkdirSync(root,{recursive:true}); const gitdir=path.join(root,'fetch'); fs.mkdirSync(gitdir);
+  runGit(['init','--quiet'],gitdir);
+  runGit(['fetch','--quiet','--depth=1',REMOTE,'HEAD'],gitdir);
+  const commit=runGit(['rev-parse','FETCH_HEAD'],gitdir).trim();
+  if(!/^[0-9a-f]{40,64}$/.test(commit)) throw Error('HOLD: invalid commit');
+  const files={}; for(const n of REQUIRED) files[n]=runGit(['show',commit+':output/'+date+'/'+n],gitdir);
+  const inputs=validateInputs(files,date,now);
+  const output=path.join(root,'verified');fs.mkdirSync(output);
+  for(const n of REQUIRED) fs.writeFileSync(path.join(output,n),files[n],{flag:'wx',encoding:'utf8'});
+  // Marker is written last: missing marker means production is forbidden.
+  const manifest={state:'verified',date,remote:REMOTE,commit,fetchedAt:now.toISOString(),inputs};
+  fs.writeFileSync(path.join(output,'verified_snapshot.json'),JSON.stringify(manifest,null,2),{flag:'wx'});
+  return output;
+}
+export function verifySnapshot(input,date,now=new Date()) {
+  const marker=JSON.parse(fs.readFileSync(path.join(input,'verified_snapshot.json'),'utf8'));
+  if(marker.state!=='verified'||marker.date!==date||marker.remote!==REMOTE||!/^[0-9a-f]{40,64}$/.test(marker.commit||'')) throw Error('HOLD: missing verified acquisition');
+  const fetched=Date.parse(marker.fetchedAt);
+  if(!Number.isFinite(fetched)||fetched<Date.parse(date+'T01:00:00Z')||fetched>now.getTime()+300000||now.getTime()-fetched>6*3600000) throw Error('HOLD: acquisition expired; fetch anew');
+  const files=Object.fromEntries(REQUIRED.map(n=>[n,fs.readFileSync(path.join(input,n))]));
+  const checks=validateInputs(files,date,now);
+  for(const n of REQUIRED) if(checks[n].sha256!==marker.inputs?.[n]?.sha256) throw Error('HOLD: snapshot hash mismatch '+n);
+  return marker;
+}
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
+  try {
+    const repo=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'); const i=process.argv.indexOf('--destination');
+    const base=i<0?path.join(repo,'output','sync_snapshots'):path.resolve(process.argv[i+1]);
+    console.log(acquire({date:process.argv[2],base}));
+  } catch(e) {console.error(e.message);process.exitCode=1;}
+}

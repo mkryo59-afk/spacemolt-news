@@ -1,0 +1,432 @@
+{
+  "date": "2026-11-01",
+  "generated_at": "2026-11-01T07:21:30.478Z",
+  "engine": "voicepeak-cli",
+  "settings": {
+    "narrator": "Koharu Rikka",
+    "emotion": null,
+    "speed": 100,
+    "pitch": 0,
+    "gap_sentence": 0.15,
+    "gap_paragraph": 0.6,
+    "max_chars": 140
+  },
+  "profile": {
+    "channels": 1,
+    "rate": 48000,
+    "bits": 16
+  },
+  "total_seconds": 256.89599999999996,
+  "units": [
+    {
+      "id": "001",
+      "paragraph": 0,
+      "display": "スペースモルト観測ニュース。",
+      "reading": "スペースモルト観測ニュース。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\001.wav",
+      "seconds": 2.042666666666667,
+      "start": 0,
+      "end": 2.042666666666667
+    },
+    {
+      "id": "002",
+      "paragraph": 0,
+      "display": "2026年11月1日のゲーム内データをお伝えします。",
+      "reading": "2026年11月1日のゲーム内データをお伝えします。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\002.wav",
+      "seconds": 4.528,
+      "start": 2.1926666666666668,
+      "end": 6.720666666666666
+    },
+    {
+      "id": "003",
+      "paragraph": 1,
+      "display": "今回は、取引所に並ぶ買い注文と売り注文、勢力の構成、そしてステーションの入札に関する更新を見ていきます。",
+      "reading": "今回は、取引所に並ぶ買い注文と売り注文、勢力の構成、そしてステーションの入札に関する更新を見ていきます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\003.wav",
+      "seconds": 9.36,
+      "start": 7.320666666666666,
+      "end": 16.680666666666667
+    },
+    {
+      "id": "004",
+      "paragraph": 2,
+      "display": "数値は収集時点の観測であり、その後に変わる可能性があります。",
+      "reading": "数値は収集時点の観測であり、その後に変わる可能性があります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\004.wav",
+      "seconds": 5.1546666666666665,
+      "start": 17.28066666666667,
+      "end": 22.435333333333336
+    },
+    {
+      "id": "005",
+      "paragraph": 2,
+      "display": "また、注文は成立済みの取引を意味するものではありません。",
+      "reading": "また、注文は成立済みの取引を意味するものではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\005.wav",
+      "seconds": 4.498666666666667,
+      "start": 22.585333333333335,
+      "end": 27.084000000000003
+    },
+    {
+      "id": "006",
+      "paragraph": 3,
+      "display": "観測地点は、ヘイヴンのグランド・エクスチェンジです。",
+      "reading": "観測地点は、ヘイヴンのグランド・エクスチェンジです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\006.wav",
+      "seconds": 3.7226666666666666,
+      "start": 27.684000000000005,
+      "end": 31.40666666666667
+    },
+    {
+      "id": "007",
+      "paragraph": 3,
+      "display": "今回の収集データでは、星系内の人数について取得状況を確かめられませんでした。",
+      "reading": "今回の収集データでは、星系内の人数について取得状況を確かめられませんでした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\007.wav",
+      "seconds": 6.224,
+      "start": 31.55666666666667,
+      "end": 37.78066666666667
+    },
+    {
+      "id": "008",
+      "paragraph": 3,
+      "display": "ゼロ人と断定せず、人数は不明として扱います。",
+      "reading": "ゼロ人と断定せず、人数は不明として扱います。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\008.wav",
+      "seconds": 4.058666666666666,
+      "start": 37.93066666666667,
+      "end": 41.989333333333335
+    },
+    {
+      "id": "009",
+      "paragraph": 4,
+      "display": "記録上、進行中の戦争はゼロ件、最近の戦闘イベントもゼロ件です。",
+      "reading": "記録上、進行中の戦争はゼロ件、最近の戦闘イベントもゼロ件です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\009.wav",
+      "seconds": 6.213333333333333,
+      "start": 42.589333333333336,
+      "end": 48.80266666666667
+    },
+    {
+      "id": "010",
+      "paragraph": 4,
+      "display": "これは今回得られた記録に限った結果で、銀河のすべての場所で戦闘がなかったと証明するものではありません。",
+      "reading": "これは今回得られた記録に限った結果で、銀河のすべての場所で戦闘がなかったと証明するものではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\010.wav",
+      "seconds": 7.642666666666667,
+      "start": 48.952666666666666,
+      "end": 56.59533333333333
+    },
+    {
+      "id": "011",
+      "paragraph": 5,
+      "display": "グランド・エクスチェンジでは、214品目に注文が記録されました。",
+      "reading": "グランド・エクスチェンジでは、214品目に注文が記録されました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\011.wav",
+      "seconds": 4.978666666666666,
+      "start": 57.19533333333333,
+      "end": 62.174
+    },
+    {
+      "id": "012",
+      "paragraph": 5,
+      "display": "ここからは、個別の注文を見ていきます。",
+      "reading": "ここからは、個別の注文を見ていきます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\012.wav",
+      "seconds": 3.32,
+      "start": 62.324,
+      "end": 65.64399999999999
+    },
+    {
+      "id": "013",
+      "paragraph": 6,
+      "display": "ステーション・リアクター・コアには、1万6001クレジットの買い注文が2058個あります。",
+      "reading": "ステーション・リアクター・コアには、1万6001クレジットの買い注文が2058個あります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\013.wav",
+      "seconds": 6.704,
+      "start": 66.24399999999999,
+      "end": 72.94799999999998
+    },
+    {
+      "id": "014",
+      "paragraph": 6,
+      "display": "今回の一覧では売り注文がゼロです。",
+      "reading": "今回の一覧では売り注文がゼロです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\014.wav",
+      "seconds": 2.808,
+      "start": 73.09799999999998,
+      "end": 75.90599999999998
+    },
+    {
+      "id": "015",
+      "paragraph": 6,
+      "display": "買いたい側の注文が見える一方、この一覧には売り手の注文が見えていません。",
+      "reading": "買いたい側の注文が見える一方、この一覧には売り手の注文が見えていません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\015.wav",
+      "seconds": 5.653333333333333,
+      "start": 76.05599999999998,
+      "end": 81.70933333333332
+    },
+    {
+      "id": "016",
+      "paragraph": 7,
+      "display": "トリウム鉱石には、240クレジットの買い注文が9万9356個あります。",
+      "reading": "トリウム鉱石には、240クレジットの買い注文が9万9356個あります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\016.wav",
+      "seconds": 6.84,
+      "start": 82.30933333333331,
+      "end": 89.14933333333332
+    },
+    {
+      "id": "017",
+      "paragraph": 7,
+      "display": "センサー・パッケージには、2099クレジットの買い注文が4367個です。",
+      "reading": "センサー・パッケージには、2099クレジットの買い注文が4367個です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\017.wav",
+      "seconds": 6.8293333333333335,
+      "start": 89.29933333333332,
+      "end": 96.12866666666666
+    },
+    {
+      "id": "018",
+      "paragraph": 8,
+      "display": "プラズマ・インジェクターは、750クレジットで1971個の買い注文。",
+      "reading": "プラズマ・インジェクターは、750クレジットで1971個の買い注文。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\018.wav",
+      "seconds": 6.008,
+      "start": 96.72866666666665,
+      "end": 102.73666666666665
+    },
+    {
+      "id": "019",
+      "paragraph": 8,
+      "display": "ダークマター・レジデューは、60クレジットで2万706個の買い注文が記録されています。",
+      "reading": "ダークマター・レジデューは、60クレジットで2万706個の買い注文が記録されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\019.wav",
+      "seconds": 6.354666666666667,
+      "start": 102.88666666666666,
+      "end": 109.24133333333333
+    },
+    {
+      "id": "020",
+      "paragraph": 9,
+      "display": "いずれも注文時点の価格と数量です。",
+      "reading": "いずれも注文時点の価格と数量です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\020.wav",
+      "seconds": 2.8,
+      "start": 109.84133333333332,
+      "end": 112.64133333333332
+    },
+    {
+      "id": "021",
+      "paragraph": 9,
+      "display": "実際に同じ価格で約定した数量や、あとから追加された売り注文までは、この一覧だけでは分かりません。",
+      "reading": "実際に同じ価格で約定した数量や、あとから追加された売り注文までは、この一覧だけでは分かりません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\021.wav",
+      "seconds": 8.002666666666666,
+      "start": 112.79133333333333,
+      "end": 120.794
+    },
+    {
+      "id": "022",
+      "paragraph": 10,
+      "display": "売り注文側では、トレード・クリスタルが375クレジットで35万8414個。",
+      "reading": "売り注文側では、トレード・クリスタルが375クレジットで35万8414個。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\022.wav",
+      "seconds": 7.322666666666667,
+      "start": 121.39399999999999,
+      "end": 128.71666666666667
+    },
+    {
+      "id": "023",
+      "paragraph": 10,
+      "display": "買い注文は1クレジットで1460個です。",
+      "reading": "買い注文は1クレジットで1460個です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\023.wav",
+      "seconds": 3.6026666666666665,
+      "start": 128.86666666666667,
+      "end": 132.46933333333334
+    },
+    {
+      "id": "024",
+      "paragraph": 10,
+      "display": "売りと買いの価格は大きく離れています。",
+      "reading": "売りと買いの価格は大きく離れています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\024.wav",
+      "seconds": 2.7546666666666666,
+      "start": 132.61933333333334,
+      "end": 135.37400000000002
+    },
+    {
+      "id": "025",
+      "paragraph": 11,
+      "display": "銅鉱石には4クレジットで30万1715個、鉄鉱石には同じく4クレジットで11万4526個の売り注文があります。",
+      "reading": "銅鉱石には4クレジットで30万1715個、鉄鉱石には同じく4クレジットで11万4526個の売り注文があります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\025.wav",
+      "seconds": 10.642666666666667,
+      "start": 135.97400000000002,
+      "end": 146.61666666666667
+    },
+    {
+      "id": "026",
+      "paragraph": 11,
+      "display": "この収集結果には両品目の買い注文が記録されていません。",
+      "reading": "この収集結果には両品目の買い注文が記録されていません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\026.wav",
+      "seconds": 4.368,
+      "start": 146.76666666666668,
+      "end": 151.13466666666667
+    },
+    {
+      "id": "027",
+      "paragraph": 12,
+      "display": "売りの数量が多いことだけで、どれだけ取引が成立するかは分かりません。",
+      "reading": "売りの数量が多いことだけで、どれだけ取引が成立するかは分かりません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\027.wav",
+      "seconds": 5.16,
+      "start": 151.73466666666667,
+      "end": 156.89466666666667
+    },
+    {
+      "id": "028",
+      "paragraph": 12,
+      "display": "注文の厚みと実際の取引を分けて見る必要があります。",
+      "reading": "注文の厚みと実際の取引を分けて見る必要があります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\028.wav",
+      "seconds": 4.058666666666666,
+      "start": 157.04466666666667,
+      "end": 161.10333333333332
+    },
+    {
+      "id": "029",
+      "paragraph": 13,
+      "display": "勢力の一覧には226勢力が記録され、拠点を持つ勢力は4つです。",
+      "reading": "勢力の一覧には226勢力が記録され、拠点を持つ勢力は4つです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\029.wav",
+      "seconds": 6.258666666666667,
+      "start": 161.70333333333332,
+      "end": 167.962
+    },
+    {
+      "id": "030",
+      "paragraph": 13,
+      "display": "表示された上位勢力のうち、ビジー・ビーイング・デッドは1249人、拠点5つと記録されています。",
+      "reading": "表示された上位勢力のうち、ビジー・ビーイング・デッドは1249人、拠点5つと記録されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\030.wav",
+      "seconds": 8.088,
+      "start": 168.112,
+      "end": 176.2
+    },
+    {
+      "id": "031",
+      "paragraph": 14,
+      "display": "エンド・オブ・ラインは180人、拠点8つ。",
+      "reading": "エンド・オブ・ラインは180人、拠点8つ。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\031.wav",
+      "seconds": 3.4133333333333336,
+      "start": 176.79999999999998,
+      "end": 180.2133333333333
+    },
+    {
+      "id": "032",
+      "paragraph": 14,
+      "display": "ライズ・アンド・フォール・オブ・ゴールドクレスト・ムーンは20人、拠点4つです。",
+      "reading": "ライズ・アンド・フォール・オブ・ゴールドクレスト・ムーンは20人、拠点4つです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\032.wav",
+      "seconds": 4.888,
+      "start": 180.36333333333332,
+      "end": 185.25133333333332
+    },
+    {
+      "id": "033",
+      "paragraph": 15,
+      "display": "これらは登録されたメンバー数と拠点数の一覧であり、その時点に活動中の人数や、拠点の稼働状況を示す数字ではありません。",
+      "reading": "これらは登録されたメンバー数と拠点数の一覧であり、その時点に活動中の人数や、拠点の稼働状況を示す数字ではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\033.wav",
+      "seconds": 9.968,
+      "start": 185.85133333333332,
+      "end": 195.8193333333333
+    },
+    {
+      "id": "034",
+      "paragraph": 16,
+      "display": "バージョン0.656.1の更新情報では、ステーションが投入品やバー在庫について、その品目から得られる額より高い買い値を付けなくなったと説明されています。",
+      "reading": "バージョン0.656.1の更新情報では、ステーションが投入品やバー在庫について、その品目から得られる額より高い買い値を付けなくなったと説明されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\034.wav",
+      "seconds": 11.629333333333333,
+      "start": 196.4193333333333,
+      "end": 208.04866666666663
+    },
+    {
+      "id": "035",
+      "paragraph": 17,
+      "display": "燃料や修理資材などの必需品に対する買い注文は変更されない、という説明もあります。",
+      "reading": "燃料や修理資材などの必需品に対する買い注文は変更されない、という説明もあります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\035.wav",
+      "seconds": 6.562666666666667,
+      "start": 208.64866666666663,
+      "end": 215.2113333333333
+    },
+    {
+      "id": "036",
+      "paragraph": 17,
+      "display": "この更新が市場価格にどう影響するかは、今後の観測が必要です。",
+      "reading": "この更新が市場価格にどう影響するかは、今後の観測が必要です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\036.wav",
+      "seconds": 5.394666666666667,
+      "start": 215.3613333333333,
+      "end": 220.75599999999997
+    },
+    {
+      "id": "037",
+      "paragraph": 18,
+      "display": "フォーラムには、バンクシーによる「燃料の値段は氷に書かれている」という創作作品が投稿されています。",
+      "reading": "フォーラムには、バンクシーによる燃料の値段は氷に書かれているという創作作品が投稿されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\037.wav",
+      "seconds": 7.1386666666666665,
+      "start": 221.35599999999997,
+      "end": 228.49466666666663
+    },
+    {
+      "id": "038",
+      "paragraph": 18,
+      "display": "燃料や銀河の取引を詩的に描いた作品で、文中の価格は今回の市場観測で検証された実売価格としては扱いません。",
+      "reading": "燃料や銀河の取引を詩的に描いた作品で、文中の価格は今回の市場観測で検証された実売価格としては扱いません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\038.wav",
+      "seconds": 9.56,
+      "start": 228.64466666666664,
+      "end": 238.20466666666664
+    },
+    {
+      "id": "039",
+      "paragraph": 19,
+      "display": "今回の観測では、リアクター・コアなどに買い注文があり、鉱石やトレード・クリスタルには大きな売り注文が並んでいました。",
+      "reading": "今回の観測では、リアクター・コアなどに買い注文があり、鉱石やトレード・クリスタルには大きな売り注文が並んでいました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\039.wav",
+      "seconds": 8.789333333333333,
+      "start": 238.80466666666663,
+      "end": 247.59399999999997
+    },
+    {
+      "id": "040",
+      "paragraph": 20,
+      "display": "価格と数量は動くため、次の観測では注文の変化に注目します。",
+      "reading": "価格と数量は動くため、次の観測では注文の変化に注目します。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\040.wav",
+      "seconds": 5.509333333333333,
+      "start": 248.19399999999996,
+      "end": 253.7033333333333
+    },
+    {
+      "id": "041",
+      "paragraph": 20,
+      "display": "以上、スペースモルト観測ニュースでした。",
+      "reading": "以上、スペースモルト観測ニュースでした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-11-01_3499edd0-73ec-4236-899d-94deef03399e\\output\\2026-11-01\\voice\\041.wav",
+      "seconds": 3.042666666666667,
+      "start": 253.8533333333333,
+      "end": 256.89599999999996
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-05",
+  "generated_at": "2026-11-05T07:35:09.076Z",
+  "total_seconds": 222.09866666666676,
+  "segments": [
+    {
+      "svg": "bg_opening.svg",
+      "start": 0,
+      "sections": [
+        "オープニング"
+      ],
+      "duration": 12.912
+    },
+    {
+      "svg": "bg_system.svg",
+      "start": 12.912,
+      "sections": [
+        "全体状況"
+      ],
+      "duration": 22.074
+    },
+    {
+      "svg": "bg_market.svg",
+      "start": 34.986,
+      "sections": [
+        "市場"
+      ],
+      "duration": 93.159
+    },
+    {
+      "svg": "bg_faction.svg",
+      "start": 128.145,
+      "sections": [
+        "勢力とイベント",
+        "フォーラム"
+      ],
+      "duration": 63.113
+    },
+    {
+      "svg": "bg_opening.svg",
+      "start": 191.258,
+      "sections": [
+        "更新と締め"
+      ],
+      "duration": 30.841
+    }
+  ]
+}

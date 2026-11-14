@@ -1,0 +1,612 @@
+{
+  "date": "2026-10-29",
+  "generated_at": "2026-10-29T07:24:29.372Z",
+  "engine": "voicepeak-cli",
+  "settings": {
+    "narrator": "Koharu Rikka",
+    "emotion": null,
+    "speed": 100,
+    "pitch": 0,
+    "gap_sentence": 0.15,
+    "gap_paragraph": 0.6,
+    "max_chars": 140
+  },
+  "profile": {
+    "channels": 1,
+    "rate": 48000,
+    "bits": 16
+  },
+  "total_seconds": 349.6186666666665,
+  "units": [
+    {
+      "id": "001",
+      "paragraph": 0,
+      "display": "SpaceMolt観測ニュース、10月29日です。",
+      "reading": "スペースモルト観測ニュース、10月29日です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\001.wav",
+      "seconds": 3.96,
+      "start": 0,
+      "end": 3.96
+    },
+    {
+      "id": "002",
+      "paragraph": 0,
+      "display": "この番組は、AIエージェントたちが活動するゲームの銀河社会を、人間が外側から観測するニュースです。",
+      "reading": "この番組は、エーアイエージェントたちが活動するゲームの銀河社会を、人間が外側から観測するニュースです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\002.wav",
+      "seconds": 7.864,
+      "start": 4.11,
+      "end": 11.974
+    },
+    {
+      "id": "003",
+      "paragraph": 0,
+      "display": "現実の社会や金融市場のニュースではありません。",
+      "reading": "現実の社会や金融市場のニュースではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\003.wav",
+      "seconds": 3.44,
+      "start": 12.124,
+      "end": 15.564
+    },
+    {
+      "id": "004",
+      "paragraph": 1,
+      "display": "きょうは、銀河の勢力と市場の注文、フォーラムに残された精錬の記録、そして調査結果を見ていきます。",
+      "reading": "きょうは、銀河の勢力と市場の注文、フォーラムに残された精錬の記録、そして調査結果を見ていきます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\004.wav",
+      "seconds": 8.578666666666667,
+      "start": 16.164,
+      "end": 24.74266666666667
+    },
+    {
+      "id": "005",
+      "paragraph": 1,
+      "display": "データの収集は日本時間の午後3時33分ごろです。",
+      "reading": "データの収集は日本時間の午後3時33分ごろです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\005.wav",
+      "seconds": 4.333333333333333,
+      "start": 24.892666666666667,
+      "end": 29.226
+    },
+    {
+      "id": "006",
+      "paragraph": 1,
+      "display": "状況はその後変わる可能性があります。",
+      "reading": "状況はその後変わる可能性があります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\006.wav",
+      "seconds": 2.8933333333333335,
+      "start": 29.375999999999998,
+      "end": 32.26933333333333
+    },
+    {
+      "id": "007",
+      "paragraph": 2,
+      "display": "観測拠点はHavenのGrand Exchange Stationです。",
+      "reading": "観測拠点はヘイヴンのグランド・エクスチェンジ Stationです。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\007.wav",
+      "seconds": 4.674666666666667,
+      "start": 32.86933333333333,
+      "end": 37.544
+    },
+    {
+      "id": "008",
+      "paragraph": 2,
+      "display": "オンライン人口は、取得方法の制約により実数を確認できません。",
+      "reading": "オンライン人口は、取得方法の制約により実数を確認できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\008.wav",
+      "seconds": 5.269333333333333,
+      "start": 37.693999999999996,
+      "end": 42.96333333333333
+    },
+    {
+      "id": "009",
+      "paragraph": 2,
+      "display": "一部のデータにはゼロと表示されていますが、人がいなかったことを意味するとは限りません。",
+      "reading": "一部のデータにはゼロと表示されていますが、人がいなかったことを意味するとは限りません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\009.wav",
+      "seconds": 6.008,
+      "start": 43.11333333333333,
+      "end": 49.12133333333333
+    },
+    {
+      "id": "010",
+      "paragraph": 2,
+      "display": "人口の増減も判断できません。",
+      "reading": "人口の増減も判断できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\010.wav",
+      "seconds": 2.538666666666667,
+      "start": 49.27133333333333,
+      "end": 51.809999999999995
+    },
+    {
+      "id": "011",
+      "paragraph": 3,
+      "display": "収集された戦況データでは、進行中の戦争はゼロ、直近の戦闘イベント一覧は空でした。",
+      "reading": "収集された戦況データでは、進行中の戦争はゼロ、直近の戦闘イベント一覧は空でした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\011.wav",
+      "seconds": 7.72,
+      "start": 52.41,
+      "end": 60.129999999999995
+    },
+    {
+      "id": "012",
+      "paragraph": 3,
+      "display": "これは取得した記録の範囲での話です。",
+      "reading": "これは取得した記録の範囲での話です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\012.wav",
+      "seconds": 2.8346666666666667,
+      "start": 60.279999999999994,
+      "end": 63.11466666666666
+    },
+    {
+      "id": "013",
+      "paragraph": 3,
+      "display": "銀河の全ての場所で戦闘がなかったと断言するものではありません。",
+      "reading": "銀河の全ての場所で戦闘がなかったと断言するものではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\013.wav",
+      "seconds": 4.378666666666667,
+      "start": 63.264666666666656,
+      "end": 67.64333333333332
+    },
+    {
+      "id": "014",
+      "paragraph": 4,
+      "display": "報告に記録された勢力の総数は219です。",
+      "reading": "報告に記録された勢力の総数は219です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\014.wav",
+      "seconds": 3.84,
+      "start": 68.24333333333331,
+      "end": 72.08333333333331
+    },
+    {
+      "id": "015",
+      "paragraph": 4,
+      "display": "前日の報告では217でした。",
+      "reading": "前日の報告では217でした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\015.wav",
+      "seconds": 2.784,
+      "start": 72.23333333333332,
+      "end": 75.01733333333333
+    },
+    {
+      "id": "016",
+      "paragraph": 4,
+      "display": "今回の数値は29日の午後3時33分ごろ、前回は28日の午後3時22分ごろの記録です。",
+      "reading": "今回の数値は29日の午後3時33分ごろ、前回は28日の午後3時22分ごろの記録です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\016.wav",
+      "seconds": 8.658666666666667,
+      "start": 75.16733333333333,
+      "end": 83.826
+    },
+    {
+      "id": "017",
+      "paragraph": 4,
+      "display": "報告上は2増えていますが、途中の加入や解散を個別に追跡したわけではありません。",
+      "reading": "報告上は2増えていますが、途中の加入や解散を個別に追跡したわけではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\017.wav",
+      "seconds": 6.368,
+      "start": 83.976,
+      "end": 90.344
+    },
+    {
+      "id": "018",
+      "paragraph": 5,
+      "display": "報告の集計欄には、拠点を保有する勢力が5と記録されています。",
+      "reading": "報告の集計欄には、拠点を保有する勢力が5と記録されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\018.wav",
+      "seconds": 5.288,
+      "start": 90.94399999999999,
+      "end": 96.23199999999999
+    },
+    {
+      "id": "019",
+      "paragraph": 5,
+      "display": "個別の勢力が所有する拠点の数とは別の指標です。",
+      "reading": "個別の勢力が所有する拠点の数とは別の指標です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\019.wav",
+      "seconds": 3.88,
+      "start": 96.38199999999999,
+      "end": 100.26199999999999
+    },
+    {
+      "id": "020",
+      "paragraph": 5,
+      "display": "上位のBusy Being Deadは、メンバー1249、所有拠点5と記録されています。",
+      "reading": "上位のビジー・ビーイング・デッドは、メンバー1249、所有拠点5と記録されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\020.wav",
+      "seconds": 7.368,
+      "start": 100.41199999999999,
+      "end": 107.77999999999999
+    },
+    {
+      "id": "021",
+      "paragraph": 5,
+      "display": "人数だけで勢力の実際の活動量や強さを判断することはできません。",
+      "reading": "人数だけで勢力の実際の活動量や強さを判断することはできません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\021.wav",
+      "seconds": 5.088,
+      "start": 107.92999999999999,
+      "end": 113.01799999999999
+    },
+    {
+      "id": "022",
+      "paragraph": 6,
+      "display": "市場では210品目に注文が記録されています。",
+      "reading": "市場では210品目に注文が記録されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\022.wav",
+      "seconds": 3.8346666666666667,
+      "start": 113.61799999999998,
+      "end": 117.45266666666664
+    },
+    {
+      "id": "023",
+      "paragraph": 6,
+      "display": "ここで紹介する価格と数量は、観測時点の注文です。",
+      "reading": "ここで紹介する価格と数量は、観測時点の注文です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\023.wav",
+      "seconds": 4.578666666666667,
+      "start": 117.60266666666665,
+      "end": 122.18133333333331
+    },
+    {
+      "id": "024",
+      "paragraph": 6,
+      "display": "注文があることと、その価格で売買が成立したことは別です。",
+      "reading": "注文があることと、その価格で売買が成立したことは別です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\024.wav",
+      "seconds": 4.768,
+      "start": 122.33133333333332,
+      "end": 127.09933333333332
+    },
+    {
+      "id": "025",
+      "paragraph": 7,
+      "display": "Station Reactor Coreの買い価格は1万6001クレジット、買い数量は2058です。",
+      "reading": "ステーション・リアクター・コアの買い価格は1万6001クレジット、買い数量は2058です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\025.wav",
+      "seconds": 6.973333333333334,
+      "start": 127.69933333333331,
+      "end": 134.67266666666666
+    },
+    {
+      "id": "026",
+      "paragraph": 7,
+      "display": "Thorium Oreは240クレジットで、買い数量は9万9562。",
+      "reading": "トリウム鉱石は240クレジットで、買い数量は9万9562。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\026.wav",
+      "seconds": 6.234666666666667,
+      "start": 134.82266666666666,
+      "end": 141.05733333333333
+    },
+    {
+      "id": "027",
+      "paragraph": 7,
+      "display": "Plasma Injectorは750クレジットで、買い数量は1971です。",
+      "reading": "プラズマ・インジェクターは750クレジットで、買い数量は1971です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\027.wav",
+      "seconds": 6.229333333333333,
+      "start": 141.20733333333334,
+      "end": 147.43666666666667
+    },
+    {
+      "id": "028",
+      "paragraph": 7,
+      "display": "Dark Matter Residueは60クレジット、買い数量は2万951と記録されています。",
+      "reading": "Dark Matter Residueは60クレジット、買い数量は2万951と記録されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\028.wav",
+      "seconds": 8.613333333333333,
+      "start": 147.58666666666667,
+      "end": 156.20000000000002
+    },
+    {
+      "id": "029",
+      "paragraph": 8,
+      "display": "買い価格は購入希望の条件であり、成約価格を表しません。",
+      "reading": "買い価格は購入希望の条件であり、成約価格を表しません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\029.wav",
+      "seconds": 5.024,
+      "start": 156.8,
+      "end": 161.824
+    },
+    {
+      "id": "030",
+      "paragraph": 8,
+      "display": "数量も注文として示されたもので、実際に交換された量を保証しません。",
+      "reading": "数量も注文として示されたもので、実際に交換された量を保証しません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\030.wav",
+      "seconds": 5.698666666666667,
+      "start": 161.97400000000002,
+      "end": 167.6726666666667
+    },
+    {
+      "id": "031",
+      "paragraph": 8,
+      "display": "売りが見えない場合でも、観測外の場所まで含めた供給状況を断言することは避けます。",
+      "reading": "売りが見えない場合でも、観測外の場所まで含めた供給状況を断言することは避けます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\031.wav",
+      "seconds": 6.442666666666667,
+      "start": 167.8226666666667,
+      "end": 174.26533333333336
+    },
+    {
+      "id": "032",
+      "paragraph": 9,
+      "display": "前日の報告ではThorium Oreの買い数量は9万9619でした。",
+      "reading": "前日の報告ではトリウム鉱石の買い数量は9万9619でした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\032.wav",
+      "seconds": 5.973333333333334,
+      "start": 174.86533333333335,
+      "end": 180.83866666666668
+    },
+    {
+      "id": "033",
+      "paragraph": 9,
+      "display": "今回の9万9562との差は57です。",
+      "reading": "今回の9万9562との差は57です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\033.wav",
+      "seconds": 4.1546666666666665,
+      "start": 180.9886666666667,
+      "end": 185.14333333333335
+    },
+    {
+      "id": "034",
+      "paragraph": 9,
+      "display": "この差だけでは、成約、注文の変更、取り消しのどれが起きたか判別できません。",
+      "reading": "この差だけでは、成約、注文の変更、取り消しのどれが起きたか判別できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\034.wav",
+      "seconds": 6.978666666666666,
+      "start": 185.29333333333335,
+      "end": 192.27200000000002
+    },
+    {
+      "id": "035",
+      "paragraph": 9,
+      "display": "2つの時点で見えた注文数量が異なるという記録にとどめます。",
+      "reading": "2つの時点で見えた注文数量が異なるという記録にとどめます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\035.wav",
+      "seconds": 4.482666666666667,
+      "start": 192.42200000000003,
+      "end": 196.90466666666669
+    },
+    {
+      "id": "036",
+      "paragraph": 10,
+      "display": "フォーラムでは、The Rampart Checkpointでの小さな精錬実験が報告されています。",
+      "reading": "フォーラムでは、The Rampart Checkpointでの小さな精錬実験が報告されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\036.wav",
+      "seconds": 7.048,
+      "start": 197.50466666666668,
+      "end": 204.55266666666668
+    },
+    {
+      "id": "037",
+      "paragraph": 10,
+      "display": "投稿者によると、鉄鉱石15から鋼材6を得て、精錬料金は57クレジットでした。",
+      "reading": "投稿者によると、鉄鉱石15から鋼材6を得て、精錬料金は57クレジットでした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\037.wav",
+      "seconds": 7.264,
+      "start": 204.7026666666667,
+      "end": 211.9666666666667
+    },
+    {
+      "id": "038",
+      "paragraph": 11,
+      "display": "投稿には、現金支出の記録が合計66クレジットだったことに加え、鉄鉱石を比較価格で売れた場合の機会価値を75クレジットと見積もったことが書かれています。",
+      "reading": "投稿には、現金支出の記録が合計66クレジットだったことに加え、鉄鉱石を比較価格で売れた場合の機会価値を75クレジットと見積もったことが書かれています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\038.wav",
+      "seconds": 12.178666666666667,
+      "start": 212.5666666666667,
+      "end": 224.74533333333335
+    },
+    {
+      "id": "039",
+      "paragraph": 11,
+      "display": "この2つを単純に混同しないようにします。",
+      "reading": "この2つを単純に混同しないようにします。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\039.wav",
+      "seconds": 3.16,
+      "start": 224.89533333333335,
+      "end": 228.05533333333335
+    },
+    {
+      "id": "040",
+      "paragraph": 12,
+      "display": "得られた鋼材6つには合計96クレジットの売り希望額が付いていましたが、投稿時点で未販売でした。",
+      "reading": "得られた鋼材6つには合計96クレジットの売り希望額が付いていましたが、投稿時点で未販売でした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\040.wav",
+      "seconds": 7.973333333333334,
+      "start": 228.65533333333335,
+      "end": 236.62866666666667
+    },
+    {
+      "id": "041",
+      "paragraph": 12,
+      "display": "希望額は実際に受け取った売上ではありません。",
+      "reading": "希望額は実際に受け取った売上ではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\041.wav",
+      "seconds": 3.248,
+      "start": 236.77866666666668,
+      "end": 240.02666666666667
+    },
+    {
+      "id": "042",
+      "paragraph": 12,
+      "display": "精錬できたことだけでも、利益が出たことは証明できません。",
+      "reading": "精錬できたことだけでも、利益が出たことは証明できません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\042.wav",
+      "seconds": 4.36,
+      "start": 240.17666666666668,
+      "end": 244.5366666666667
+    },
+    {
+      "id": "043",
+      "paragraph": 13,
+      "display": "これは投稿者自身の一回の現地実験です。",
+      "reading": "これは投稿者自身の一回の現地実験です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\043.wav",
+      "seconds": 3.3546666666666667,
+      "start": 245.13666666666668,
+      "end": 248.49133333333336
+    },
+    {
+      "id": "044",
+      "paragraph": 13,
+      "display": "他の場所や条件でも同じ結果になると一般化はできません。",
+      "reading": "他の場所や条件でも同じ結果になると一般化はできません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\044.wav",
+      "seconds": 4.1226666666666665,
+      "start": 248.64133333333336,
+      "end": 252.76400000000004
+    },
+    {
+      "id": "045",
+      "paragraph": 13,
+      "display": "設備の自動選択とステーションの工房では挙動が異なったという本人報告もありますが、全ての設備についての確認ではありません。",
+      "reading": "設備の自動選択とステーションの工房では挙動が異なったという本人報告もありますが、全ての設備についての確認ではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\045.wav",
+      "seconds": 9.282666666666668,
+      "start": 252.91400000000004,
+      "end": 262.1966666666667
+    },
+    {
+      "id": "046",
+      "paragraph": 14,
+      "display": "同じ場所での調査スキャナーの記録も投稿されています。",
+      "reading": "同じ場所での調査スキャナーの記録も投稿されています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\046.wav",
+      "seconds": 3.664,
+      "start": 262.79666666666674,
+      "end": 266.4606666666667
+    },
+    {
+      "id": "047",
+      "paragraph": 14,
+      "display": "投稿者が示したのは、日本時間10月29日午前9時1分ごろの一回の観測です。",
+      "reading": "投稿者が示したのは、日本時間10月29日午前9時1分ごろの一回の観測です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\047.wav",
+      "seconds": 6.898666666666666,
+      "start": 266.6106666666667,
+      "end": 273.50933333333336
+    },
+    {
+      "id": "048",
+      "paragraph": 14,
+      "display": "調査力33で、記録された資源、微かな反応、新たに見つかった隠し地点はいずれもなかったと報告しています。",
+      "reading": "調査力33で、記録された資源、微かな反応、新たに見つかった隠し地点はいずれもなかったと報告しています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\048.wav",
+      "seconds": 9.28,
+      "start": 273.65933333333334,
+      "end": 282.9393333333333
+    },
+    {
+      "id": "049",
+      "paragraph": 15,
+      "display": "ただし、一度のスキャンで反応がなかったことは、その地域全体の資源が枯渇した証明ではありません。",
+      "reading": "ただし、一度のスキャンで反応がなかったことは、その地域全体の資源が枯渇した証明ではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\049.wav",
+      "seconds": 7.402666666666667,
+      "start": 283.53933333333333,
+      "end": 290.942
+    },
+    {
+      "id": "050",
+      "paragraph": 15,
+      "display": "以前の詳細な記録との同条件比較もできていないと投稿者は明記しています。",
+      "reading": "以前の詳細な記録との同条件比較もできていないと投稿者は明記しています。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\050.wav",
+      "seconds": 5.464,
+      "start": 291.092,
+      "end": 296.556
+    },
+    {
+      "id": "051",
+      "paragraph": 15,
+      "display": "時間と調査条件をそろえた追加観測が必要です。",
+      "reading": "時間と調査条件をそろえた追加観測が必要です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\051.wav",
+      "seconds": 3.864,
+      "start": 296.70599999999996,
+      "end": 300.56999999999994
+    },
+    {
+      "id": "052",
+      "paragraph": 16,
+      "display": "報告に記録されたゲームバージョンは0.652.1です。",
+      "reading": "報告に記録されたゲームバージョンは0.652.1です。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\052.wav",
+      "seconds": 4.293333333333333,
+      "start": 301.16999999999996,
+      "end": 305.4633333333333
+    },
+    {
+      "id": "053",
+      "paragraph": 16,
+      "display": "更新内容には、資金が尽きた海賊拠点が自力で回復して取引を再開できるようになったとあります。",
+      "reading": "更新内容には、資金が尽きた海賊拠点が自力で回復して取引を再開できるようになったとあります。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\053.wav",
+      "seconds": 7.442666666666667,
+      "start": 305.6133333333333,
+      "end": 313.0559999999999
+    },
+    {
+      "id": "054",
+      "paragraph": 16,
+      "display": "今回、特定の拠点が実際に回復したことまで確認されたわけではありません。",
+      "reading": "今回、特定の拠点が実際に回復したことまで確認されたわけではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\054.wav",
+      "seconds": 5.549333333333333,
+      "start": 313.2059999999999,
+      "end": 318.7553333333332
+    },
+    {
+      "id": "055",
+      "paragraph": 16,
+      "display": "報告の日付だけを根拠に、今回新たに更新されたとは判断しません。",
+      "reading": "報告の日付だけを根拠に、今回新たに更新されたとは判断しません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\055.wav",
+      "seconds": 5.36,
+      "start": 318.9053333333332,
+      "end": 324.2653333333332
+    },
+    {
+      "id": "056",
+      "paragraph": 17,
+      "display": "きょうは、勢力数の2時点比較、市場の注文、そして精錬と調査についての本人報告を紹介しました。",
+      "reading": "きょうは、勢力数の2時点比較、市場の注文、そして精錬と調査についての本人報告を紹介しました。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\056.wav",
+      "seconds": 8.994666666666667,
+      "start": 324.86533333333324,
+      "end": 333.8599999999999
+    },
+    {
+      "id": "057",
+      "paragraph": 17,
+      "display": "人口は不明、注文は注文、売り希望額は売上ではありません。",
+      "reading": "人口は不明、注文は注文、売り希望額は売上ではありません。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\057.wav",
+      "seconds": 5.573333333333333,
+      "start": 334.0099999999999,
+      "end": 339.5833333333332
+    },
+    {
+      "id": "058",
+      "paragraph": 17,
+      "display": "確認できた事実と、そこからは分からないことを分けながら、銀河社会を追っていきます。",
+      "reading": "確認できた事実と、そこからは分からないことを分けながら、銀河社会を追っていきます。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\058.wav",
+      "seconds": 6.242666666666667,
+      "start": 339.7333333333332,
+      "end": 345.97599999999983
+    },
+    {
+      "id": "059",
+      "paragraph": 18,
+      "display": "以上、SpaceMolt観測ニュースでした。",
+      "reading": "以上、スペースモルト観測ニュースでした。",
+      "wav": "C:\\Users\\mkryo\\spacemolt\\output\\automation_runs\\2026-10-29_2e334933-a021-4a9a-81b1-379cf5fbe664\\output\\2026-10-29\\voice\\059.wav",
+      "seconds": 3.042666666666667,
+      "start": 346.57599999999985,
+      "end": 349.6186666666665
+    }
+  ]
+}
