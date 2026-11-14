@@ -34,15 +34,16 @@ def kanji_int(n: int) -> str:
             d, q = divmod(q, u)
             if not d: continue
             s += (("" if d == 1 and u > 1 else DIG[d]) + nm)
-        out += s + name
+        out += s + name + ("、" if name and n else "")   # 「九万、六千…」と区切る（続けて読ませると万と千が潰れて聞こえた）
     return out
 
 
 def read_numbers(s: str) -> str:
     s = re.sub(r"(\d),(?=\d{3})", r"\1", s)                                   # 桁区切りのカンマ
-    s = re.sub(r"\d+(?:\.\d+){2,}", lambda m: "てん".join("、".join(KANA_DIG[int(c)] for c in p) for p in m.group().split(".")), s)   # 版番号 0.714.0
+    s = re.sub(r"\d+(?:\.\d+){2,}", lambda m: "てん".join(kanji_int(int(p)) for p in m.group().split(".")), s)   # 版番号 0.714.0
     s = re.sub(r"(\d+)\.(\d+)", lambda m: kanji_int(int(m.group(1))) + "てん" + "".join(KANA_DIG[int(c)] for c in m.group(2)), s)      # 小数
     s = re.sub(r"\d+", lambda m: kanji_int(int(m.group())), s)
+    s = re.sub(r"([万億])(?=[一二三四五六七八九十百千])", lambda m: m.group(1) + "、", s)   # 台本に「9万6496」と書いた時も「九万、六千…」と区切る
     return s.replace("%", "パーセント").replace("％", "パーセント")
 
 

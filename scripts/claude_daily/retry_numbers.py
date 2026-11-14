@@ -2,8 +2,8 @@
 使い方: voice_lab/Irodori-TTS フォルダで
   uv run --no-sync python <このファイル> <output/DATE> [試す回数=6]
 前提: <output/DATE>/voice/units.json（表示文・読み）と voice/irodori_ref/（irodori_full.py の出力: parts・chunks.tsv・manifest.json）
-判定: 表示文の数字の並び（桁区切りを除き、「10万3770」は 103770 として読む。版番号のような点つきの数は対象外）と、
-      文字起こしの数字の並びが同じなら合格。
+判定: 表示文と文字起こしで、数字だけを順に並べたものが同じ（「10万3770」は 103770、区切り方の違いは無視）で、
+      かつ数字以外の言葉のかなの一致度が 0.72 以上なら合格。全部のまとまりを調べる。
 結果: voice/number_check.json（合格・作り直して合格・直らなかったまとまり）。直らなかったものは台本の言い方を変える。
 """
 import json, re, sys
@@ -34,15 +34,30 @@ def kanji_to_digits(s):
     return re.sub(r"[〇一二三四五六七八九零]*[十百千][〇一二三四五六七八九零十百千]*", conv, s)
 
 
-def numbers(s):
-    s = re.sub(r"(\d),(?=\d{3})", r"\1", s)
-    s = re.sub(r"\d+(?:\.\d+)+", " ", s)                      # 版番号・小数は対象外
+def digits(s):
+    """数字だけを順に並べた文字列にする（「10万3770」→103770、「ゼロ」→0、「一つ」→1。区切り方の違いは無視する）。"""
+    s = re.sub(r"(?<=\d),(?=\d{3})", "", s).replace("ゼロ", "0").replace("零", "0")
     s = kanji_to_digits(s)
-    out = []
-    for m in re.finditer(r"(?:(\d+)億)?(?:(\d+)万)?(\d+)?", s):
-        if not any(m.groups()): continue
-        out.append(int(m.group(1) or 0) * 10 ** 8 + int(m.group(2) or 0) * 10 ** 4 + int(m.group(3) or 0))
-    return out
+    s = re.sub(r"[一二三四五六七八九](?=[つ個件人日品枚本回倍割])", lambda m: str(KD[m.group()]), s)
+    s = re.sub(r"(\d+)億(?:(\d+)万)?(\d+)?", lambda m: str(int(m.group(1)) * 10 ** 8 + int(m.group(2) or 0) * 10 ** 4 + int(m.group(3) or 0)), s)
+    s = re.sub(r"(\d+)万(\d+)?", lambda m: str(int(m.group(1)) * 10 ** 4 + int(m.group(2) or 0)), s)
+    return re.sub(r"\D", "", s)
+
+
+import difflib, pykakasi
+_kks = pykakasi.kakasi()
+def kana(t):
+    t = re.sub(r"[\d万億]|ゼロ", "", t)
+    t = "".join(x["hira"] for x in _kks.convert(t)); return re.sub(r"(.)\1+", lambda m: m.group(1), re.sub(r"[^ぁ-ゖ]", "", t).replace("っ", ""))
+READ = json.loads((Path(__file__).resolve().parent / "readings.json").read_text(encoding="utf-8"))
+def words_ok(display, hyp):
+    """数字以外の言葉がだいたい合っているか（かなにして比べる）。英語名は読み辞書でカナにしてから。"""
+    d = display
+    for k in sorted(READ, key=len, reverse=True): d = d.replace(k, READ[k])
+    return difflib.SequenceMatcher(None, kana(d), kana(hyp), autojunk=False).ratio()
+TH = 0.72
+def good(u, hyp):
+    return digits(hyp) == digits(u["display"]) and words_ok(u["display"], hyp) >= TH
 
 
 proc = WhisperProcessor.from_pretrained("kotoba-tech/kotoba-whisper-v2.0")
@@ -55,22 +70,24 @@ def asr(p):
 
 v = man["voice"]["サナ"]; res = dict(ok=[], fixed={}, failed={})
 for u in units:
-    i = u["id"]; want = numbers(u["display"])
-    if not want: continue
+    i = u["id"]
     part = REF / "parts" / f"{i:03d}.wav"; hyp = asr(part)
-    if numbers(hyp) == want: res["ok"].append(i); continue
-    print("NG", i, u["display"], "=>", hyp, flush=True)
-    for seed in range(9000 + i * 20, 9000 + i * 20 + N):
+    if good(u, hyp): res["ok"].append(i); continue
+    print("NG", i, f"{words_ok(u['display'], hyp):.2f}", digits(u["display"]), digits(hyp), u["display"], "=>", hyp, flush=True)
+    # まず同じ読みで N 回。だめなら、数字の位ごとに「、」で区切った読み（七百、十四／八万、七千、四十六）でもう N 回
+    alt = re.sub(r"([千百])(?=[一二三四五六七八九十])", lambda m: m.group(1) + "、", u["reading"])
+    tries = [(9000 + i * 20 + k, u["reading"]) for k in range(N)] + ([(9500 + i * 20 + k, alt) for k in range(N)] if alt != u["reading"] else [])
+    for seed, text in tries:
         tmp = REF / "parts" / f"{i:03d}_try.wav"
-        sys.argv = ["infer.py", "--hf-checkpoint", man["checkpoint"], "--text", u["reading"], "--seed", str(seed), "--output-wav", str(tmp), "--ref-wavs", *v["refs"], "--caption", v["caption"]]
+        sys.argv = ["infer.py", "--hf-checkpoint", man["checkpoint"], "--text", text, "--seed", str(seed), "--output-wav", str(tmp), "--ref-wavs", *v["refs"], "--caption", v["caption"]]
         try: infer.main()
         except SystemExit as e:
             if e.code not in (0, None): raise
         h2 = asr(tmp)
-        if numbers(h2) == want:
-            tmp.replace(part); res["fixed"][i] = dict(seed=seed, hyp=h2); print("  FIXED", seed, h2, flush=True); break
+        if good(u, h2):
+            tmp.replace(part); res["fixed"][i] = dict(seed=seed, hyp=h2, text=text); print("  FIXED", seed, "(位ごとに区切った読み)" if text != u["reading"] else "", h2, flush=True); break
         print("  try", seed, h2, flush=True)
     else:
         tmp.unlink(missing_ok=True); res["failed"][i] = dict(display=u["display"], reading=u["reading"], hyp=hyp)
 (OUT / "voice" / "number_check.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-print("RESULT 数字のあるまとまり", len(res["ok"]) + len(res["fixed"]) + len(res["failed"]), "最初から合格", len(res["ok"]), "作り直して合格", len(res["fixed"]), "直らず", sorted(res["failed"]))
+print("RESULT まとまり", len(res["ok"]) + len(res["fixed"]) + len(res["failed"]), "最初から合格", len(res["ok"]), "作り直して合格", len(res["fixed"]), "直らず", sorted(res["failed"]))

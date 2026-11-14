@@ -28,8 +28,8 @@ EOF
   cd "$LAB/Irodori-TTS"
   uv run --no-sync python ../irodori_full.py "$O/voice/sana.tsv" "$O/voice/irodori_ref" > "$O/voice/gen.log" 2>&1 || { tail -5 "$O/voice/gen.log"; exit 1; }
   tail -1 "$O/voice/gen.log"
-  uv run --no-sync python "$CD/retry_numbers.py" "$O" 6 2>&1 | grep -E "^(NG|  FIXED|RESULT|Traceback|.*Error)" | cut -c1-200
-  uv run --no-sync python ../check_parts.py "$O/voice/irodori_ref" 0.8 2>&1 | grep -v transformers | tail -30
+  uv run --no-sync python "$CD/retry_numbers.py" "$O" 6 2>&1 | grep --line-buffered -E "^(NG|  FIXED|RESULT|Traceback|.*Error)" | cut -c1-260
+  # 言葉の一致度も retry_numbers.py が見るので check_parts.py は回さない
 elif [ "$STAGE" = video ]; then
   cd "$LAB/Irodori-TTS"
   rm -rf "$O/voice/sidon" "$O/voice/tone" "$O/voice/final"
