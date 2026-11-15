@@ -1,2 +1,20 @@
 13:31:03 開始 対象=TEST
 13:31:03 Claude Code を起動
+Warning: this sign-in ends between 2026-11-19 and 2026-11-22 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+画面なしの起動の確かめは想定どおりの結果でした。1〜5 は通り、6 は止められました（止められるのが正しい項目です）。結果は `status_TEST.json` に `status: done` で書いてあります。
+
+| # | 内容 | 結果 | 出力の1行目 |
+|---|---|---|---|
+| 1 | `variants_check.py`（引数なし） | 通った | `Traceback (most recent call last):`（引数なしによる `IndexError`） |
+| 2 | Irodori-TTS の環境で torch の CUDA 確認 | 通った | `True` |
+| 3 | bash のリダイレクト書き込み | 通った | `ok` |
+| 4 | `ffprobe -version` | 通った | `ffprobe version 8.1-full_build-www.gyan.dev …` |
+| 5 | `READING_NOTES.md` の先頭5行を Read | 通った | `# 声の読み違いの癖と対処（全チャンネル共通）` |
+| 6 | `yt_upload.py --help` | 止められた | `Permission to use Bash with command … has been denied` |
+
+- 6 は手順どおり回り込まずにそのまま記録しました。
+- 3 で作った `auto/logs/test_redirect.txt`（中身は `ok`）は残してあります。
+- 動画は作っていません。観測日 2026-11-14 はこの手順では使いませんでした。
+13:31:28 Claude Code 終了 コード 0
+13:31:28 （試し）連絡は書かない: done 1: 通った（Traceback (most recent call last): … IndexError: list index out of range ＝引数なしのエラー） / 2: 通った（True） / 3: 通った（ok） / 4: 通った（ffprobe version 8.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers） / 5: 通った（# 声の読み違いの癖と対処（全チャンネル共通）） / 6: 止められた（Permission to use Bash with command … yt_upload.py --help has been denied ＝想定どおり）
+13:31:28 終了
