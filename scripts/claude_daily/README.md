@@ -22,6 +22,7 @@
 4. `bash …/run_day.sh DATE video` → Sidon・スカスカ直し・1.1倍 → `news_audio.*`・`news_subtitles.srt` → 背景 → `spacemolt_news.mp4`。長さ・音量が出る。数か所の画面を抜き出して目で確かめる。
 5. `python …/finish.py <output/claude_runs/DATE> DATE "<題名の後半>" "<説明文の2文目>"` → `final/` に mp4・上側表示の字幕（.vtt）・概要欄。
    - 題名の型: `SpaceMolt観測ニュース 2026/11/14｜<その日の話題>`（公開済みの号と同じ）。
+   - 題名の話題は、その日の台本で実際に扱った物だけにする（動画に無い内容を思わせる題名・サムネはガイドライン違反で削除・警告の対象。2026-11-16、TO_APPLY A025）。
 6. アップロード（公開）:
    `C:/Users/mkryo/.venvs/youtube_upload/Scripts/python C:/Users/mkryo/ai_anxiety_youtube_materials/scripts_history/youtube_upload/yt_upload.py --channel spacemolt upload <output/claude_runs/DATE> spacemolt_news_DATE.mp4 --srt spacemolt_DATE_top.vtt`
    - `--channel spacemolt` だけが公開で上がる（チャンネルID を照合してから送る。許可は 2026-11-15 に本人が実施済み）。合成コンテンツの申告つき、子ども向けではない、カテゴリはゲーム。サムネは YouTube の自動（これまでと同じ）。
