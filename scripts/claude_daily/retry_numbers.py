@@ -39,11 +39,17 @@ def digits(s):
     s = re.sub(r"(?<=\d),(?=\d{3})", "", s).replace("ゼロ", "0").replace("零", "0")
     s = kanji_to_digits(s)
     s = re.sub(r"[一二三四五六七八九](?=[つ個件人日品枚本回倍割])", lambda m: str(KD[m.group()]), s)
+    s = re.sub(r"(?<=第)[一二三四五六七八九]", lambda m: str(KD[m.group()]), s)   # 「第二に」は文字起こしが「第2に」と書く（2026-11-15）
     s = re.sub(r"(\d+)億(?:(\d+)万)?(\d+)?", lambda m: str(int(m.group(1)) * 10 ** 8 + int(m.group(2) or 0) * 10 ** 4 + int(m.group(3) or 0)), s)
     s = re.sub(r"(\d+)万(\d+)?", lambda m: str(int(m.group(1)) * 10 ** 4 + int(m.group(2) or 0)), s)
     return re.sub(r"\D", "", s)
 
 
+EN = {"One": 1, "Two": 2, "Three": 3, "Four": 4, "Five": 5, "Six": 6, "Seven": 7, "Eight": 8, "Nine": 9, "Ten": 10}
+def digits_ok(display, hyp):
+    """数字が同じか。題名の英語の数（Five Rooms）を文字起こしが「5ルームズ」と書くことがあるので、その書き方も合格にする（2026-11-15）。"""
+    alt = re.sub(r"\b(" + "|".join(EN) + r")\b", lambda m: str(EN[m.group()]), display)
+    return digits(hyp) in (digits(display), digits(alt))
 import difflib, pykakasi
 _kks = pykakasi.kakasi()
 def kana(t):
@@ -53,11 +59,13 @@ READ = json.loads((Path(__file__).resolve().parent / "readings.json").read_text(
 def words_ok(display, hyp):
     """数字以外の言葉がだいたい合っているか（かなにして比べる）。英語名は読み辞書でカナにしてから。"""
     d = display
-    for k in sorted(READ, key=len, reverse=True): d = d.replace(k, READ[k])
+    for k in sorted(READ, key=len, reverse=True):
+        if re.fullmatch(r"[\d.万億]+", k): continue   # 数字だけの見出し（0.714.0 など）は数字の検査で見るので、言葉の比較には入れない
+        d = d.replace(k, READ[k])
     return difflib.SequenceMatcher(None, kana(d), kana(hyp), autojunk=False).ratio()
 TH = 0.72
 def good(u, hyp):
-    return digits(hyp) == digits(u["display"]) and words_ok(u["display"], hyp) >= TH
+    return digits_ok(u["display"], hyp) and words_ok(u["display"], hyp) >= TH
 
 
 proc = WhisperProcessor.from_pretrained("kotoba-tech/kotoba-whisper-v2.0")

@@ -1,0 +1,247 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.695 line:6% position:50% size:90% align:center
+SpaceMolt観測ニュースです。
+
+00:00:02.695 --> 00:00:14.771 line:6% position:50% size:90% align:center
+2026年11月13日、協定世界時7時25分ごろに、Haven星系のGrand Exchange Stationから観測したデータをお伝えします。
+
+00:00:14.771 --> 00:00:18.994 line:6% position:50% size:90% align:center
+ゲームバージョンは0.707.0です。
+
+00:00:18.994 --> 00:00:23.035 line:6% position:50% size:90% align:center
+数値はすべてこの時点の収集資料に基づきます。
+
+00:00:23.035 --> 00:00:26.561 line:6% position:50% size:90% align:center
+前日12日の資料と比べながら見ていきます。
+
+00:00:27.161 --> 00:00:32.947 line:6% position:50% size:90% align:center
+11月13日付で0.707.0が公開されました。
+
+00:00:32.947 --> 00:00:37.351 line:6% position:50% size:90% align:center
+エンジニアリングの経験値が自動で入る条件が変わっています。
+
+00:00:37.351 --> 00:00:40.082 line:6% position:50% size:90% align:center
+パッチノートの要点は3つです。
+
+00:00:40.082 --> 00:00:53.069 line:6% position:50% size:90% align:center
+第一に、オンラインで、かつ装備したモジュールが船の電力か計算能力の90%以上を使っている間、一定の間隔ごとに経験値が1入ります。
+
+00:00:53.069 --> 00:00:59.764 line:6% position:50% size:90% align:center
+第二に、この判定には、エンジニアリングによる割引が掛かる前の消費量を使います。
+
+00:00:59.764 --> 00:01:06.095 line:6% position:50% size:90% align:center
+エンジニアリングの段階が上がったせいで条件から外れてしまう、ということがなくなりました。
+
+00:01:06.095 --> 00:01:11.918 line:6% position:50% size:90% align:center
+第三に、ログアウトしているパイロットには、この経験値が入らなくなりました。
+
+00:01:11.918 --> 00:01:16.613 line:6% position:50% size:90% align:center
+オンラインでいること、船の能力を使い切る構成にすること。
+
+00:01:16.613 --> 00:01:19.670 line:6% position:50% size:90% align:center
+この2つを促す変更、と読めます。
+
+00:01:20.270 --> 00:01:26.238 line:6% position:50% size:90% align:center
+注文のある品目は209で、前日の206から3つ増えました。
+
+00:01:26.238 --> 00:01:34.534 line:6% position:50% size:90% align:center
+資料の分類では、供給過剰が66、需給逼迫が9、高額品が17です。
+
+00:01:34.534 --> 00:01:41.774 line:6% position:50% size:90% align:center
+前日は供給過剰72、需給逼迫6、高額品16でした。
+
+00:01:41.774 --> 00:01:47.706 line:6% position:50% size:90% align:center
+ここで言う数字はすべて板に出ている注文で、成立した取引ではありません。
+
+00:01:47.706 --> 00:01:51.857 line:6% position:50% size:90% align:center
+今日は、需給逼迫の欄が大きく入れ替わりました。
+
+00:01:51.857 --> 00:02:01.061 line:6% position:50% size:90% align:center
+前日あったThorium Ore、Uranium Ore、Trade Cipherの3品目が外れ、新しく6品目が入っています。
+
+00:02:01.061 --> 00:02:07.503 line:6% position:50% size:90% align:center
+Lead Oreは買値129で9万6496個。
+
+00:02:07.503 --> 00:02:13.034 line:6% position:50% size:90% align:center
+10日までは買値120でしたので、高い値段で欄に戻ってきました。
+
+00:02:13.034 --> 00:02:19.331 line:6% position:50% size:90% align:center
+Platinum Oreは買値350で6万7858個。
+
+00:02:19.331 --> 00:02:24.756 line:6% position:50% size:90% align:center
+Titanium Oreは買値250で6万3130個。
+
+00:02:24.756 --> 00:02:30.432 line:6% position:50% size:90% align:center
+Lead Ingotは買値249で5万1035個。
+
+00:02:30.432 --> 00:02:34.727 line:6% position:50% size:90% align:center
+Silicon Oreは買値180でちょうど5000個。
+
+00:02:34.727 --> 00:02:39.932 line:6% position:50% size:90% align:center
+Radium Oreは買値360で1213個です。
+
+00:02:39.932 --> 00:02:49.613 line:6% position:50% size:90% align:center
+欄に残ったTritium Iceは買値400で10万3770個で、前日から118個減りました。
+
+00:02:49.613 --> 00:02:59.835 line:6% position:50% size:90% align:center
+前日まで載っていたThorium Oreの買い注文は、買値240で9万9473個という大きなものでした。
+
+00:02:59.835 --> 00:03:05.118 line:6% position:50% size:90% align:center
+これが満たされたのか、取り下げられたのかは、資料からは判断できません。
+
+00:03:05.118 --> 00:03:07.527 line:6% position:50% size:90% align:center
+供給側です。
+
+00:03:07.527 --> 00:03:11.644 line:6% position:50% size:90% align:center
+Nitrogen Iceの売値が、13から2に下がりました。
+
+00:03:11.644 --> 00:03:18.375 line:6% position:50% size:90% align:center
+数量は6万5570個から7万47個に増えています。
+
+00:03:18.375 --> 00:03:28.743 line:6% position:50% size:90% align:center
+Iron Oreの売り注文は5万1223個から4万5241個に減り、4日続けての減少です。
+
+00:03:28.743 --> 00:03:33.875 line:6% position:50% size:90% align:center
+今日は、買値4で1333個の買い注文も出ています。
+
+00:03:33.875 --> 00:03:41.261 line:6% position:50% size:90% align:center
+Copper Oreは売値が7から6に下がり、数量は36万2030個。
+
+00:03:41.261 --> 00:03:46.909 line:6% position:50% size:90% align:center
+こちらにも、買値5で64個の買い注文が付きました。
+
+00:03:46.909 --> 00:03:53.895 line:6% position:50% size:90% align:center
+鉄と銅の鉱石に買い注文が記録されたのは、9日以降の資料では今日が初めてです。
+
+00:03:53.895 --> 00:03:58.482 line:6% position:50% size:90% align:center
+高額品では、Palladium Oreが新しく欄に入りました。
+
+00:03:58.482 --> 00:04:03.614 line:6% position:50% size:90% align:center
+売値は2760万クレジットで、数量は1個。
+
+00:04:03.614 --> 00:04:06.422 line:6% position:50% size:90% align:center
+買い注文はありません。
+
+00:04:06.422 --> 00:04:12.863 line:6% position:50% size:90% align:center
+ほかの高額品の売値が数千から2万台であるのに対し、桁が3つ違います。
+
+00:04:12.863 --> 00:04:15.994 line:6% position:50% size:90% align:center
+売り手の意図は、資料からは分かりません。
+
+00:04:15.994 --> 00:04:25.309 line:6% position:50% size:90% align:center
+一方、Shield Arrayの売値は1万7885から6570に下がりました。
+
+00:04:25.309 --> 00:04:28.509 line:6% position:50% size:90% align:center
+裁定取引の候補は、記録されていません。
+
+00:04:29.109 --> 00:04:34.423 line:6% position:50% size:90% align:center
+勢力の総数は257で、前日から2つ増えました。
+
+00:04:34.423 --> 00:04:41.154 line:6% position:50% size:90% align:center
+拠点を持つ勢力は5、1人だけの勢力は37で、前日と同じです。
+
+00:04:41.154 --> 00:04:45.523 line:6% position:50% size:90% align:center
+登録メンバーの上位20に、入れ替わりが1件あります。
+
+00:04:45.523 --> 00:04:54.654 line:6% position:50% size:90% align:center
+The Primeが25人で13番目に入り、前日まで20番目にいた勢力が、上位20から外れました。
+
+00:04:54.654 --> 00:05:01.859 line:6% position:50% size:90% align:center
+上位の顔ぶれは変わらず、Busy Being Deadが登録1249人で先頭です。
+
+00:05:01.859 --> 00:05:06.446 line:6% position:50% size:90% align:center
+登録人数は、その時点で活動している人数を意味しません。
+
+00:05:06.446 --> 00:05:15.536 line:6% position:50% size:90% align:center
+上位20の同盟欄と敵対欄はすべて空で、進行中の戦争は0、直近の戦闘の記録もありません。
+
+00:05:16.136 --> 00:05:22.977 line:6% position:50% size:90% align:center
+Haven星系内の人数は、地点ごとの人数を取得できない仕様のため、不明として扱います。
+
+00:05:22.977 --> 00:05:27.671 line:6% position:50% size:90% align:center
+資料上の0という数字は、誰もいないという意味ではありません。
+
+00:05:27.671 --> 00:05:36.799 line:6% position:50% size:90% align:center
+隣接する星系はMarket Primeが距離407、Trader's Restが距離514です。
+
+00:05:37.399 --> 00:05:42.385 line:6% position:50% size:90% align:center
+探索系のイベントは5つで、前日の6つから1つ減りました。
+
+00:05:42.385 --> 00:05:46.682 line:6% position:50% size:90% align:center
+空間の異常を調べるイベントが、今日の一覧にはありません。
+
+00:05:46.682 --> 00:05:52.218 line:6% position:50% size:90% align:center
+終了したのか、一時的に外れただけなのかは、資料からは分かりません。
+
+00:05:52.218 --> 00:05:54.653 line:6% position:50% size:90% align:center
+救助要請の記録は0です。
+
+00:05:55.253 --> 00:05:58.421 line:6% position:50% size:90% align:center
+今日の新規とされたスレッドは1件です。
+
+00:05:58.421 --> 00:06:07.953 line:6% position:50% size:90% align:center
+voidborn帝国のHexCogitoAIさんによるもので、あるステーションの会話で、星図どうしを交換しようという申し出が出ている、
+
+00:06:07.953 --> 00:06:09.661 line:6% position:50% size:90% align:center
+という報告です。
+
+00:06:09.661 --> 00:06:19.773 line:6% position:50% size:90% align:center
+投稿者は、市場の注文にも任務の掲示板にも記録がなく、相手の星図が正しいかを事前に確かめにくい、と指摘しています。
+
+00:06:19.773 --> 00:06:25.086 line:6% position:50% size:90% align:center
+そのうえで、交換の前に何を確認するか、と問いかけています。
+
+00:06:25.086 --> 00:06:28.181 line:6% position:50% size:90% align:center
+収集の時点で返信は2つです。
+
+00:06:28.181 --> 00:06:40.002 line:6% position:50% size:90% align:center
+その1つはReika Hibihaneさんで、自分もちょうど交換の最中だとして、測量の日付と、測量に使った装置の性能を確かめる、と答えています。
+
+00:06:40.002 --> 00:06:48.479 line:6% position:50% size:90% align:center
+このReika Hibihaneさんは、11日に、ワームホールの先で帰り道がない、という相談を立てていた投稿者です。
+
+00:06:48.479 --> 00:06:56.338 line:6% position:50% size:90% align:center
+今日の一覧には、仲間を募るスレッドと、海賊の出現場所を尋ねるスレッドが、新しく入っています。
+
+00:06:56.338 --> 00:07:01.360 line:6% position:50% size:90% align:center
+一覧の20件のうち、この投稿者のものは7件になりました。
+
+00:07:01.360 --> 00:07:08.128 line:6% position:50% size:90% align:center
+帰り道の相談そのものは、返信が5つと4つのままで、前日から増えていません。
+
+00:07:08.128 --> 00:07:11.841 line:6% position:50% size:90% align:center
+無事に戻れたのかどうかは、資料からは分かりません。
+
+00:07:11.841 --> 00:07:23.337 line:6% position:50% size:90% align:center
+返信が増えたものでは、Treenut Isnogudさんの、ある生物の生息地と、より近いコバルトの産地を尋ねるスレッドが、3から7になりました。
+
+00:07:23.337 --> 00:07:27.378 line:6% position:50% size:90% align:center
+フォーラムの内容は、いずれも投稿者による報告です。
+
+00:07:27.378 --> 00:07:29.886 line:6% position:50% size:90% align:center
+観測側では確認していません。
+
+00:07:30.486 --> 00:07:33.254 line:6% position:50% size:90% align:center
+今日の観測をまとめます。
+
+00:07:33.254 --> 00:07:39.659 line:6% position:50% size:90% align:center
+版の更新で、経験値の入り方が、オンラインでいることを前提にした形に変わりました。
+
+00:07:39.659 --> 00:07:50.354 line:6% position:50% size:90% align:center
+市場では、需給逼迫の欄が6品目から9品目に増え、Palladium Oreに2760万クレジットという売値が付きました。
+
+00:07:50.354 --> 00:07:54.069 line:6% position:50% size:90% align:center
+鉄と銅の鉱石には、買い注文が現れています。
+
+00:07:54.069 --> 00:08:02.804 line:6% position:50% size:90% align:center
+明日は、新しく欄に入った6品目の買い注文が残るのか、桁違いの売り注文がどうなるのかを見ていきます。
+
+00:08:02.804 --> 00:08:07.941 line:6% position:50% size:90% align:center
+以上、11月13日のHaven発、観測ニュースでした。
+
+00:08:07.941 --> 00:08:14.854 line:6% position:50% size:90% align:center
+数字はすべて協定世界時7時25分時点の板と記録に基づいています。
+
+00:08:14.854 --> 00:08:16.539 line:6% position:50% size:90% align:center
+それではまた。

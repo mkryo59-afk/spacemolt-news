@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python C:/Users/mkryo/spacemolt/scripts/claude_daily/*)",
+      "Bash(bash C:/Users/mkryo/spacemolt/scripts/claude_daily/run_day.sh *)",
+      "Bash(uv run --no-sync python *)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)"
+    ],
+    "deny": [
+      "Bash(*yt_upload*)",
+      "PowerShell(*yt_upload*)",
+      "Bash(*youtube_upload*)",
+      "PowerShell(*youtube_upload*)",
+      "Bash(*git push*)",
+      "PowerShell(*git push*)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}

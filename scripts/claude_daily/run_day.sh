@@ -33,6 +33,7 @@ EOF
 elif [ "$STAGE" = video ]; then
   cd "$LAB/Irodori-TTS"
   rm -rf "$O/voice/sidon" "$O/voice/tone" "$O/voice/final"
+  python "$LAB/enhance/trim_tail.py" "$O/voice/irodori_ref/parts" | tail -12   # 文の後、ファイルの終わりぎわに入る異音を切る（文字起こしの検査では拾えない）
   uv run --no-sync python ../enhance/sidon_run.py "$O/voice/irodori_ref/parts" "$O/voice/sidon" 2>&1 | tail -1
   uv run --no-sync python ../enhance/tone_fix.py "$O/voice/sidon" "$O/voice/tone" 2>&1 | tail -1
   uv run --no-sync python ../enhance/speed_fix.py "$O/voice/tone" "$O/voice/final" 2>&1 | tail -1
