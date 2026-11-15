@@ -10,7 +10,7 @@
 2. 台本を手で書く: `output/claude_runs/DATE/output/DATE/news_script.md`。
    - 型は 11/10〜11/14 の台本（オープニング／1.版の更新／2.市場／3.勢力／4.Haven星系／5.イベント／6.フォーラム／クロージング。見出しは `## ■ …`）。2,400〜3,000字。
    - 数字は summary.txt と report.json に照らす。前日比は「前日は〜」と書く。固有名詞は元の英語表記のまま（言い換えない）。フォーラムは題名を日本語で要約し、「投稿者による報告。観測側では確認していない」と断る。
-   - 人数（オンライン数）は、収集が古い仕組みのままで取れていないので「不明」と言う（`online_players.system_total` の 0 は未観測）。
+   - 人数（オンライン数）: 11/14 観測分までは収集が古い仕組みで取れていないので「不明」と言う（`online_players.system_total` の 0 は未観測）。2026-11-15 に直した収集スクリプトを origin/main へ反映した（8e16ede）ので、それ以降の観測分は `world_state.galaxy_online_players`（銀河全体）と `online_players.station_presence`（交易所で見える滞在者）を使う。星系内の地点別人数は取れない（`system_total` は null）。新しい形で届いた最初の日に、report.json の中身を確かめる。
    - 数字の書き方: 「10万3770個」「買値4で1333個」（数字を読点だけで並べない）。
 3. `bash C:/Users/mkryo/spacemolt/scripts/claude_daily/run_day.sh DATE voice`
    - 読み上げ文（英語名→カナ、数字→漢数字。辞書は `readings.json`。辞書に無い英字があると止まるので足す）→ サナの音声 → 数字と言葉の検査と作り直し（`retry_numbers.py`）。
