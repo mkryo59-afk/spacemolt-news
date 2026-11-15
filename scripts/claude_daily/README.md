@@ -49,12 +49,13 @@
 
 ## まだ決めていないこと・気づいたこと
 - **毎日の自動起動は 2026-11-15 13:35 に登録済み**（本人の「登録して」）。タスク名 `SpaceMolt Nightly News`、毎日 2:00、スリープ解除つき（電源につないでいる時だけ解除される。バッテリー時の解除タイマーは Windows の設定で無効）。
-  - 中身は `auto/nightly.ps1`（前日の観測分。データ未着・作成済み・公開済みなら Claude を起動しない）→ `claude -p`（自動モード、MCP なし、`auto/nightly_settings.json`）→ 指示は `auto/nightly_prompt.md`。記録は `auto/logs/`。
+  - 入口は `auto/nightly_all.ps1`。動画（`nightly.ps1`）の後に、ジャンル別の知見集めの調査（`knowledge/auto/research.ps1`。決まりは `knowledge/README.md`）を続けて動かす。
+  - 動画の中身は `auto/nightly.ps1`（前日の観測分。データ未着・作成済み・公開済みなら Claude を起動しない）→ `claude -p`（自動モード、MCP なし、`auto/nightly_settings.json`）→ 指示は `auto/nightly_prompt.md`。記録は `auto/logs/`。
   - **いまは動画の完成で止まる**。アップロードのコマンドは `nightly_settings.json` の deny で止めてある。本人が「自動公開にして」と言ったら、deny から yt_upload の2行を外し、`nightly_prompt.md` の「アップロードはしない」を公開までの手順に書き換える。
   - 連絡は `nightly.ps1` が Drive の `claude_bridge/result.json`（request_id = `spacemolt-nightly-<DATE>`）と `log/` に書く。Claude 側は `auto/logs/status_<DATE>.json` に書くだけ。
   - 試し方: `pwsh -File auto/nightly.ps1 -Test`（動画は作らず、コマンドが通るか・アップロードが止まるかだけ見る。2026-11-15 に確認済み）。手で1日分を回す時は `-Date 2026-11-15`。
   - 2:00 に PC が電源オフ・ログオフだった日は動かない（後から自動で追いかけない。昼の作業と GPU が重ならないように）。その日は手で `-Date` を付けて回す。
-  - **Claude Code のサインインは 2026-11-19〜22 に切れる**（試し起動の警告）。切れると夜の起動が失敗する。本人が `claude auth login` をやり直す（無人用には `claude setup-token`）。
+  - **Claude Code のサインインの期限は 2026-12-14 3:30（日本時間）**（2026-11-15 に本人が `claude auth login` をやり直した。`claude auth status` の `loginExpiresAt` で分かる）。切れると夜の起動が失敗するので、12/10 ごろまでに本人へ更新を頼む（約4週間ごと。無人用には `claude setup-token`）。
   - 止める: `Disable-ScheduledTask -TaskName 'SpaceMolt Nightly News'`。
 - 登録前に決めた形（2026-11-15）:
   - Windows のタスクスケジューラで、毎日 2:00 に Claude Code を画面なしで起動する（スリープ解除つき。本人は 2 時以降ほぼ PC を使わない）。前日の観測分を作る。
