@@ -41,5 +41,6 @@
 
 ## まだ決めていないこと・気づいたこと
 - 毎日の自動起動の方法（Windows のタスクで Claude を起動する案など）。1本できてから本人と決める。
-- 毎日のデータ収集（GitHub Actions）は古い仕組みのままで、銀河全体のオンライン人数が取れていない。2026-10-27 に直した版が手元にあるが、未反映（push していない）。反映するかは本人と相談。
+- 毎日のデータ収集（GitHub Actions）: 2026-11-15 本人指示で、オンライン人数が取れる版（collect_spacemolt.mjs・merge_data.mjs の2本だけ）を origin/main に反映済み（8e16ede）。手元の main は origin と枝分かれしたまま（自動バックアップのコミットが多数）なので、手元の main をそのまま push しない。origin に載せる時は origin/main から作った一時の作業ツリーで行う。
+- **アップロードと公開は古い日付から順番に**（2026-11-15 本人指示）。11/14 が先にできても、11/10〜11/13 を上げ終わるまで上げない。
 - これまでの制作ルール（`SPACEMOLT_AUTOMATION_RUNBOOK.md`、`production_rules/series/spacemolt.md`）は VOICEPEAK・Codex・Studio 操作が前提。今日の決定（サナの声、Claude Code、API で公開）をそちらへ反映するのは未実施。
