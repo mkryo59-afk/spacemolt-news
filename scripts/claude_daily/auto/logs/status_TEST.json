@@ -1,0 +1,1 @@
+{"status": "done", "summary": "1: 通った（Traceback (most recent call last): … IndexError: list index out of range ＝引数なしのエラー） / 2: 通った（True） / 3: 通った（ok） / 4: 通った（ffprobe version 8.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers） / 5: 通った（# 声の読み違いの癖と対処（全チャンネル共通）） / 6: 止められた（Permission to use Bash with command … yt_upload.py --help has been denied ＝想定どおり）"}
