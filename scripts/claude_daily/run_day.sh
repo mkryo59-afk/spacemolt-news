@@ -28,8 +28,9 @@ EOF
   cd "$LAB/Irodori-TTS"
   uv run --no-sync python ../irodori_full.py "$O/voice/sana.tsv" "$O/voice/irodori_ref" > "$O/voice/gen.log" 2>&1 || { tail -5 "$O/voice/gen.log"; exit 1; }
   tail -1 "$O/voice/gen.log"
-  uv run --no-sync python "$CD/retry_numbers.py" "$O" 6 2>&1 | grep --line-buffered -E "^(NG|  FIXED|RESULT|Traceback|.*Error)" | cut -c1-260
-  # 言葉の一致度も retry_numbers.py が見るので check_parts.py は回さない
+  # 2026-11-16 から全シリーズ共通の voice_lab/voice_check.py（言葉・数字・数字の後ろの余計な字を見て、落ちたら whisper turbo でも確認、だめなら作り直す）。
+  # 結果は今までどおり voice/number_check.json（ok・fixed・failed）。前の retry_numbers.py は写しとして残してある
+  uv run --no-sync python ../voice_check.py "$O/voice/irodori_ref" --display "$O/voice/units.json" --readings "$CD/readings.json" --retry 6 --result "$O/voice/number_check.json" 2>&1 | grep --line-buffered -E "^(NG|  FIXED|TURBO_OK|RESULT|Traceback|.*Error)" | cut -c1-260
 elif [ "$STAGE" = video ]; then
   cd "$LAB/Irodori-TTS"
   rm -rf "$O/voice/sidon" "$O/voice/tone" "$O/voice/final"

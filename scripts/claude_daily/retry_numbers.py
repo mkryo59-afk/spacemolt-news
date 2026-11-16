@@ -1,4 +1,5 @@
-"""SpaceMolt 観測ニュース: 音声の数字が台本どおりかを文字起こしで確かめ、違うまとまりは seed を変えて作り直す。
+"""【2026-11-16 から使っていない】voice_lab/voice_check.py に1つにまとめた（run_day.sh はそちらを呼ぶ）。比べるための写しとして残す。
+SpaceMolt 観測ニュース: 音声の数字が台本どおりかを文字起こしで確かめ、違うまとまりは seed を変えて作り直す。
 使い方: voice_lab/Irodori-TTS フォルダで
   uv run --no-sync python <このファイル> <output/DATE> [試す回数=6]
 前提: <output/DATE>/voice/units.json（表示文・読み）と voice/irodori_ref/（irodori_full.py の出力: parts・chunks.tsv・manifest.json）
