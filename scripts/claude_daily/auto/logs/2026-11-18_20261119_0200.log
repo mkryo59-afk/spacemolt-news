@@ -1,3 +1,34 @@
 02:00:02 開始 対象=2026-11-18
 02:00:04 prep_run 終了コード 0
 02:00:04 Claude Code を起動
+Voice generation is running (about 20–25 min). The background task will notify me when it's done.
+
+11/18 観測分の動画ができました。結果のファイルは `status: "ready"` にしたので、このあと `nightly.ps1` が公開でアップロードします。私はアップロードしていません。
+
+- **題名**: SpaceMolt観測ニュース 2026/11/18｜Station Reactor Coreの買値が約42倍、オンライン人数は3日続けて減少
+- **動画**: `spacemolt/output/claude_runs/2026-11-18/final/spacemolt_news_2026-11-18.mp4`（字幕の .vtt と概要欄も同じフォルダ）
+- **長さと音量**: 9分33秒、平均 -18.3dB、最大 -0.5dB。止まる条件には当たりません。
+- **台本**: 3052字、92まとまり。オンライン人数は銀河全体 2864人で、値が入っていることを確かめました。
+- **音声の検査**: 最後は「直らず」が0です。
+  - 4:06 と 4:38 の数字は作り直しで合いました。4:38 は位ごとに区切った読みです。
+  - 7つは、最初の文字起こしでは落ちましたが、もう1つの文字起こし（turbo）では合っていました。
+  - 1:36「ENDLとIRLC」は、最初の文字起こしが IRLC を「IRRC」と書きました。turbo で確かめると合っていたので、いまの音を使っています（11/17 と同じ癖）。理由は `number_check.json` に書きました。
+- **画面**: 3か所を抜き出して、字幕が出ているのを確かめました。
+- **記録**: README の進み具合に 11/18 の行（公開は「自動公開待ち」）、READING_NOTES に今回の読みの癖を足しました。読み辞書には Sol Central、DustMoth_447 など9件を足しました。
+
+**後で耳と目で確かめるとよい所:**
+- **3:03〜3:12**: Station Reactor Core の買値が 1万6001 から 67万1171 に跳ね、約42倍です。資料のとおりですが急な値なので、台本では「入力の誤りという可能性も含めて、推測の域を出ません」と断りました。
+- **1:36**: 勢力の印「ENDL」「IRLC」の読み。
+- **4:38**: 「1万8919」の聞こえ方。
+02:16:57 Claude Code 終了 コード 0
+02:16:57 公開のアップロード: 2026-11-18
+チャンネル: SpaceMoltニュース UCI9c3_9rpFKfxrdeigCMs7A
+動画ID: G7TQIwQoKQo 公開範囲: public 合成コンテンツの申告: True
+字幕登録済み
+再生リストが見つからないので追加しません
+https://studio.youtube.com/video/G7TQIwQoKQo/edit
+
+02:17:27 読み戻し: チャンネル: SpaceMoltニュース UCI9c3_9rpFKfxrdeigCMs7A
+{"video_id": "G7TQIwQoKQo", "title": "SpaceMolt観測ニュース 2026/11/18｜Station Reactor Coreの買値が約42倍、オンライン人数は3日続けて減少", "channel": "UCI9c3_9rpFKfxrdeigCMs7A", "privacy": "public", "upload_status": "uploaded"}
+02:17:27 連絡を書いた: done
+02:17:27 終了

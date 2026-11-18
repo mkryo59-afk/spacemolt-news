@@ -1,0 +1,4 @@
+{
+ "status": "ready",
+ "summary": "SpaceMolt 観測ニュース 2026-11-18：動画ができました。題名「SpaceMolt観測ニュース 2026/11/18｜Station Reactor Coreの買値が約42倍、オンライン人数は3日続けて減少」。長さ 9分33秒（平均 -18.3dB、最大 -0.5dB）。場所 spacemolt/output/claude_runs/2026-11-18/final/spacemolt_news_2026-11-18.mp4（字幕 .vtt・概要欄も同じフォルダ）。台本 3052字・92まとまり。音声の検査は全部合格：作り直しで2つ（4:06 Copper Ore の数量、4:38 Nitrogen Ice の「1万8919」は位ごとの読み）、turbo で7つ合格、1:36「ENDLとIRLC」は kotoba が IRRC と書くが turbo で合っており今の音を採用（11/17 と同じ癖）。readings.json に読みを9件追加（Sol Central、Mera Sanctum、DustMoth_447 など）。末尾の異音1件を自動で切った。画面3か所で字幕を目で確認。本人が後で確かめるとよい所：3:03〜3:12 Station Reactor Core の買値（1万6001→67万1171、約42倍。資料どおりだが急な値なので台本では『入力の誤りの可能性も含め推測の域を出ない』と断った）、1:36 の印の読み、4:38 の数字の聞こえ方。"
+}
