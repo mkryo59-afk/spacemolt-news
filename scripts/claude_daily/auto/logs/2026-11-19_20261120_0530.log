@@ -1,3 +1,47 @@
 05:30:51 開始 対象=2026-11-19
 05:30:54 prep_run 終了コード 0
 05:30:54 Claude Code を起動
+音声の完了を待っています。
+
+Waiting for the check results.
+
+Re-running the voice step for chunks 56 and 65. Waiting for it to finish.
+
+Waiting for the video build.
+
+Video build still running; waiting for its completion notice.
+
+2026-11-19分の動画ができました。結果ファイルには `status: "ready"` を書いたので、`nightly.ps1` がこのあと公開でアップロードし、読み戻して確かめます。私自身はアップロードしていません。
+
+- **題名**: SpaceMolt観測ニュース 2026/11/19｜版0.725.0で同盟向けの建設設定、オンライン人数は4日続けて減少
+- **長さと音量**: 9分42秒、平均 -18.0dB、最大 -0.5dB。どちらも止まる条件には当たりません。
+- **動画の場所**: `spacemolt/output/claude_runs/2026-11-19/final/spacemolt_news_2026-11-19.mp4`。上側表示の字幕（.vtt）と概要欄も同じ `final/` にあります。
+- **台本**: 3239字。主な話題は次の3つです。
+  - 版0.725.0で、勢力のステーションに同盟向けの建設の設定が加わった。
+  - 銀河全体のオンライン人数は2784人で、4日続けて減った。
+  - Station Reactor Core の高い買値（67万1263）が今日も板に残った。
+- **音声の検査**: 100まとまりのうち95が最初から合格し、45・47の2つは作り直しで合いました。残りの3つは次のように直しました。
+  - まとまり56「6299」は、何度作り直しても「6290」と書かれました。位ごとのひらがなの読みを `readings.json` に入れて作り直し、合格しました。
+  - まとまり65「End of Lineの8です」は、「8」が「ハチ」「鉢」と書かれ、数字として拾われませんでした。台本を「8か所です」に言い換えました。
+  - まとまり18「IRLC」と65「8カ所」は、kotoba の書き方の違いで落ちただけでした。turbo では合っていたので今の音を使い、理由を `number_check.json` の manual_ok に書きました。
+- **画面**: 0:20・4:10・7:50 の3か所を抜き出し、字幕が出ていることを目で確かめました。
+
+後で耳で確かめるとよい所は、1:39「IRLCで5」、1:57「0.725.0に上がりました」、5:18「Dark Matter Cell…6299」、6:12「End of Lineで、8か所」の4つです。
+
+あわせて次を更新しました。
+- `readings.json` に新しい読みを10件足しました（0.725.0、Methane Ice、「6299」など）。元の版は `readings_backup_20261120.json` に残してあります。
+- README の進み具合の表に 11/19 の行を足しました（公開の欄は「自動公開待ち」）。
+- `voice_lab/READING_NOTES.md` に今回の読みの癖を足しました。「九十九」「八十」で終わる数が崩れやすいこと、数字を文の終わりにそのまま置かないこと、の2点です。
+05:55:10 Claude Code 終了 コード 0
+05:55:10 公開のアップロード: 2026-11-19
+チャンネル: SpaceMoltニュース UCI9c3_9rpFKfxrdeigCMs7A
+有料プロダクト プレースメント（読み戻し）: False
+動画ID: U-RkQkgwakc 公開範囲: public 合成コンテンツの申告: True
+字幕登録済み
+再生リストが見つからないので追加しません
+https://studio.youtube.com/video/U-RkQkgwakc/edit
+
+05:55:53 読み戻し: チャンネル: SpaceMoltニュース UCI9c3_9rpFKfxrdeigCMs7A
+{"video_id": "U-RkQkgwakc", "title": "SpaceMolt観測ニュース 2026/11/19｜版0.725.0で同盟向けの建設設定、オンライン人数は4日続けて減少", "channel": "UCI9c3_9rpFKfxrdeigCMs7A", "privacy": "public", "upload_status": "uploaded"}
+05:55:53 連絡を書いた: done
+05:55:53 終了
