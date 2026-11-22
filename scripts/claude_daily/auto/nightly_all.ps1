@@ -5,5 +5,6 @@
 #   3. Git に変更を記録し GitHub（非公開）へ送る               knowledge\auto\git_record_all.ps1（2026-11-19・11-20 本人決定）
 # 続けて動かすので重ならない（2026-11-15 本人決定：調査は毎日・動画の直後）。
 & pwsh -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'nightly.ps1')
+& pwsh -NoProfile -ExecutionPolicy Bypass -File 'C:\Users\mkryo\ai_anxiety_youtube_materials\scripts_history\youtube_upload\comments_check.ps1'
 & pwsh -NoProfile -ExecutionPolicy Bypass -File 'C:\Users\mkryo\knowledge\auto\research.ps1'
 & pwsh -NoProfile -ExecutionPolicy Bypass -File 'C:\Users\mkryo\knowledge\auto\git_record_all.ps1'
