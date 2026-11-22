@@ -1,6 +1,7 @@
 # 毎日 2:00 にタスクスケジューラ（SpaceMolt Nightly News）から呼ばれる入口。
 #   1. SpaceMolt 観測ニュース（前日の観測分を動画の完成まで）  nightly.ps1
 #   1.5 ママトーク・週刊就活ニュースのコメント確認（読むだけ） youtube_upload\comments_check.ps1（2026-11-22 本人決定）
+#   1.6 ミオ・サナが動画で言ったことの自動プール（変わった台本だけ） mio_live\tools\update_pool.py（2026-11-22 本人依頼）
 #   2. ジャンル別の知見集めの調査（動画が止まった日も回す）    knowledge\auto\research.ps1
 #   3. Git に変更を記録し GitHub（非公開）へ送る               knowledge\auto\git_record_all.ps1（2026-11-19・11-20 本人決定）
 # 続けて動かすので重ならない（2026-11-15 本人決定：調査は毎日・動画の直後）。
