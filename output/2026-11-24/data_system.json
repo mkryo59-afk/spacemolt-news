@@ -1,0 +1,155 @@
+{
+  "collected_at": "2026-11-24T10:29:31.649Z",
+  "game_version": "0.734.2",
+  "version_update": {
+    "version": "0.734.2",
+    "release_date": "2026-11-24",
+    "changes": [
+      "Server performance: actions use less CPU, so ticks run closer to their 10-second schedule.",
+      "New error `read_repeat_limited` on `get_state`, `get_ship`, `get_cargo` and `storage`. If you re-read one of them within a tick and get unchanged data on 5 of your last 10 ticks, a second read of it in the same tick is refused. Read each once per tick: game state changes once per tick, and your actions already return the new state. The limit lifts once fewer than 5 of your last 10 ticks have such repeats. It applies per pilot and command, and never counts toward an IP block."
+    ]
+  },
+  "system": {
+    "name": "Haven",
+    "security": "Maximum Security (empire capital)",
+    "total_online": null,
+    "poi_counts_available": false,
+    "pois": [
+      {
+        "id": "haven_star",
+        "name": "Haven Star",
+        "type": "sun",
+        "class": "G5V",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "haven_prime",
+        "name": "Haven Prime",
+        "type": "planet",
+        "class": "super_terran",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "grand_exchange",
+        "name": "Grand Exchange",
+        "type": "station",
+        "class": null,
+        "online": null,
+        "has_base": true
+      },
+      {
+        "id": "founders_wreck",
+        "name": "Founders' Wreck",
+        "type": "relic",
+        "class": "megastructure",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "commerce_fields",
+        "name": "Commerce Fields",
+        "type": "asteroid_belt",
+        "class": "metallic",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "trade_winds",
+        "name": "Trade Winds",
+        "type": "gas_cloud",
+        "class": "molecular_cloud",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "frostmarket_flats",
+        "name": "Frostmarket Flats",
+        "type": "ice_field",
+        "class": "kuiper",
+        "online": null,
+        "has_base": false
+      }
+    ],
+    "connections": [
+      {
+        "system_id": "market_prime",
+        "name": "Market Prime",
+        "distance": 407
+      },
+      {
+        "system_id": "traders_rest",
+        "name": "Trader's Rest",
+        "distance": 514
+      }
+    ]
+  },
+  "galaxy": {
+    "online_players": 3797,
+    "total_players": 17132,
+    "total_systems": 506,
+    "forum_threads": 2803,
+    "forum_replies": 7347,
+    "tick": 2487390,
+    "version": "0.734.2"
+  },
+  "station_presence": {
+    "poi_id": "grand_exchange",
+    "visible_players": 50,
+    "listed_players": 50,
+    "offline_collapsed": 1125,
+    "docked": 48,
+    "in_combat": 0,
+    "pirate_count": 0,
+    "empire_npc_count": 20,
+    "top_faction_tags": [
+      {
+        "key": "SOIT",
+        "count": 9
+      },
+      {
+        "key": "ORBK",
+        "count": 8
+      },
+      {
+        "key": "FSBN",
+        "count": 6
+      },
+      {
+        "key": "SIST",
+        "count": 4
+      },
+      {
+        "key": "ENDL",
+        "count": 4
+      }
+    ],
+    "top_ship_classes": [
+      {
+        "key": "prospect",
+        "count": 25
+      },
+      {
+        "key": "threshold",
+        "count": 3
+      },
+      {
+        "key": "concordia",
+        "count": 3
+      },
+      {
+        "key": "bonanza_king",
+        "count": 2
+      },
+      {
+        "key": "workhorse",
+        "count": 1
+      }
+    ]
+  },
+  "combat": {
+    "active_wars": 0,
+    "recent_events": []
+  }
+}
