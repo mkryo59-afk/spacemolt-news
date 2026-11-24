@@ -1,0 +1,24 @@
+末尾の異音 0 件
+done 110 43.5s 1560 MiB
+done 110 頭打ちを避けて下げたまとまり 3
+done 110 倍率 1.1 合計 691.4s → 628.6s（実際の比 1.100）
+総尺 648.081 秒 字幕 110
+✓ video_timeline.json（7区間 / 総尺 648.1秒）
+      0.0s +  40.4s  bg_opening.svg   オープニング
+     40.4s + 190.6s  bg_system.svg    1. 銀河全体とHaven星系 / 2. バージョン0.734.2
+    231.0s + 164.3s  bg_market.svg    3. 市場：Grand Exchange Station
+    395.3s +  71.1s  bg_faction.svg   4. 勢力
+    466.3s +  36.0s  bg_system.svg    5. イベント
+    502.3s +  86.0s  bg_faction.svg   6. フォーラム
+    588.3s +  59.8s  bg_system.svg    クロージング
+  C:\Users\mkryo\spacemolt\output\claude_runs\2026-11-24\assets/bg_system.svg   (星系レポート)
+  C:\Users\mkryo\spacemolt\output\claude_runs\2026-11-24\assets/bg_faction.svg  (勢力インテル)
+  C:\Users\mkryo\spacemolt\output\claude_runs\2026-11-24\assets/bg_market.svg   (マーケット)
+✓ 完成: C:\Users\mkryo\spacemolt\output\claude_runs\2026-11-24\output\2026-11-24\spacemolt_news.mp4
+  サイズ: 22.4 MB
+  解像度: 1920x1080 / H.264 / AAC 192kbps
+  YouTube推奨フォーマット: ✓
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+648.081000,23436392
+[Parsed_volumedetect_0 @ 0000021dcf926540] mean_volume: -18.2 dB
+[Parsed_volumedetect_0 @ 0000021dcf926540] max_volume: -0.5 dB

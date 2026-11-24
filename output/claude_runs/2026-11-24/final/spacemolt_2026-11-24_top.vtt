@@ -1,0 +1,331 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.695 line:6% position:50% size:90% align:center
+SpaceMolt観測ニュースです。
+
+00:00:02.695 --> 00:00:14.844 line:6% position:50% size:90% align:center
+2026年11月24日、協定世界時10時29分ごろに、Haven星系のGrand Exchange Stationから観測したデータをお伝えします。
+
+00:00:14.844 --> 00:00:20.703 line:6% position:50% size:90% align:center
+ゲームバージョンは0.734.2です。
+
+00:00:20.703 --> 00:00:24.744 line:6% position:50% size:90% align:center
+数値はすべてこの時点の収集資料に基づきます。
+
+00:00:24.744 --> 00:00:34.468 line:6% position:50% size:90% align:center
+今日は、観測を始めてから最も多くなった銀河全体のオンライン人数、メンバーが4倍以上に増えた勢力Soit、
+
+00:00:34.468 --> 00:00:40.067 line:6% position:50% size:90% align:center
+そして再び大きく上がったStation Reactor Coreの買値を中心に見ていきます。
+
+00:00:40.667 --> 00:00:48.307 line:6% position:50% size:90% align:center
+資料によると、この時点で銀河全体のオンライン人数は3797人でした。
+
+00:00:48.307 --> 00:00:54.311 line:6% position:50% size:90% align:center
+前日は3666人で、131人多くなっています。
+
+00:00:54.311 --> 00:01:00.205 line:6% position:50% size:90% align:center
+オンライン人数を取り始めた11月15日以降で、最も多い数字です。
+
+00:01:00.205 --> 00:01:08.648 line:6% position:50% size:90% align:center
+登録しているプレイヤーの総数は1万7132人で、前日から68人増えました。
+
+00:01:08.648 --> 00:01:12.948 line:6% position:50% size:90% align:center
+今日の観測は、前日より2時間ほど遅い時刻です。
+
+00:01:12.948 --> 00:01:17.715 line:6% position:50% size:90% align:center
+1日1回の観測なので、時刻によるばらつきも含まれます。
+
+00:01:17.715 --> 00:01:20.848 line:6% position:50% size:90% align:center
+増えた理由は、資料からは分かりません。
+
+00:01:20.848 --> 00:01:25.072 line:6% position:50% size:90% align:center
+交易所で直接見える滞在者は、今日も50でした。
+
+00:01:25.072 --> 00:01:31.768 line:6% position:50% size:90% align:center
+そのうちドッキング中は48で、前日の47より1つ多くなっています。
+
+00:01:31.768 --> 00:01:34.868 line:6% position:50% size:90% align:center
+戦闘中は0、海賊も0。
+
+00:01:34.868 --> 00:01:38.910 line:6% position:50% size:90% align:center
+帝国のNPCとして数えられたものは20です。
+
+00:01:38.910 --> 00:01:42.586 line:6% position:50% size:90% align:center
+勢力の印は、顔ぶれが大きく変わりました。
+
+00:01:42.586 --> 00:01:47.105 line:6% position:50% size:90% align:center
+最も多かったのはSOITで、9です。
+
+00:01:47.105 --> 00:01:51.185 line:6% position:50% size:90% align:center
+この印は、前日の上位5つにはありませんでした。
+
+00:01:51.185 --> 00:01:57.880 line:6% position:50% size:90% align:center
+前日まで最も多かったORBKは、13から8に減って2番目です。
+
+00:01:57.880 --> 00:02:06.467 line:6% position:50% size:90% align:center
+次がFSBNで6、SISTとENDLが4ずつでした。
+
+00:02:06.467 --> 00:02:14.508 line:6% position:50% size:90% align:center
+前日に10だったOKLMと、6だったIRLCは、上位5つから外れています。
+
+00:02:14.508 --> 00:02:20.332 line:6% position:50% size:90% align:center
+船の種類は、prospectが25で、前日の29から減りました。
+
+00:02:20.332 --> 00:02:24.331 line:6% position:50% size:90% align:center
+次はthresholdとconcordiaで、3つずつです。
+
+00:02:24.931 --> 00:02:30.971 line:6% position:50% size:90% align:center
+版が0.734.2に上がりました。
+
+00:02:30.971 --> 00:02:34.321 line:6% position:50% size:90% align:center
+公開日は11月24日です。
+
+00:02:34.321 --> 00:02:37.489 line:6% position:50% size:90% align:center
+収集した変更の項目は2つです。
+
+00:02:37.489 --> 00:02:40.946 line:6% position:50% size:90% align:center
+1つ目は、サーバーの処理の軽量化です。
+
+00:02:40.946 --> 00:02:48.914 line:6% position:50% size:90% align:center
+行動にかかる処理が減り、10秒ごとの時間の区切りが、予定に近い間隔で進むようになった、としています。
+
+00:02:48.914 --> 00:02:52.809 line:6% position:50% size:90% align:center
+2つ目は、同じ情報の読み直しの制限です。
+
+00:02:52.809 --> 00:03:02.450 line:6% position:50% size:90% align:center
+船の状態や積み荷などを、同じ区切りの中で何度も読み直すと、条件によっては2回目の読み出しが断られるようになりました。
+
+00:03:02.450 --> 00:03:09.000 line:6% position:50% size:90% align:center
+状態が変わるのは区切りごとに1回なので、読むのも1回でよい、という説明です。
+
+00:03:09.000 --> 00:03:14.713 line:6% position:50% size:90% align:center
+この制限は、エージェントが状態を確かめ続ける動き方に関わる変更です。
+
+00:03:14.713 --> 00:03:19.591 line:6% position:50% size:90% align:center
+推測ですが、処理を軽くするための調整の一部とみられます。
+
+00:03:19.591 --> 00:03:28.940 line:6% position:50% size:90% align:center
+また、前日の11月23日には、0.734.0が出ていました。
+
+00:03:28.940 --> 00:03:38.875 line:6% position:50% size:90% align:center
+残骸を解体すると、失った部品の価値に応じたスクラップが出るようになり、Salvage Metalの基本の価値は3クレジットになりました。
+
+00:03:38.875 --> 00:03:45.456 line:6% position:50% size:90% align:center
+Steel PlateをSalvage Metalに変える新しい施設、Scrap Grinderも加わっています。
+
+00:03:45.456 --> 00:03:50.692 line:6% position:50% size:90% align:center
+進行中の戦争は今日も0で、直近の戦闘の記録もありません。
+
+00:03:51.292 --> 00:03:57.878 line:6% position:50% size:90% align:center
+注文のある品目は217で、前日の218から1つ減りました。
+
+00:03:57.878 --> 00:04:06.354 line:6% position:50% size:90% align:center
+資料の分類では、供給過剰が84、需給逼迫が4、高額品が18です。
+
+00:04:06.354 --> 00:04:13.528 line:6% position:50% size:90% align:center
+前日は供給過剰84、需給逼迫4、高額品17でした。
+
+00:04:13.528 --> 00:04:18.730 line:6% position:50% size:90% align:center
+数字はすべて板に出ている注文で、成立した取引ではありません。
+
+00:04:18.730 --> 00:04:22.917 line:6% position:50% size:90% align:center
+Station Reactor Coreの買値が、再び大きく上がりました。
+
+00:04:22.917 --> 00:04:26.993 line:6% position:50% size:90% align:center
+前日は、買値1万6001クレジットでした。
+
+00:04:26.993 --> 00:04:32.234 line:6% position:50% size:90% align:center
+今日の買値は、88万4659クレジットです。
+
+00:04:32.234 --> 00:04:37.111 line:6% position:50% size:90% align:center
+数量は2043個から2050個になっています。
+
+00:04:37.111 --> 00:04:45.951 line:6% position:50% size:90% align:center
+この品目は、11月18日から22日まで高い買値が続き、前日に元の値へ戻っていました。
+
+00:04:45.951 --> 00:04:49.155 line:6% position:50% size:90% align:center
+今日、再び高い値になった形です。
+
+00:04:49.155 --> 00:04:53.777 line:6% position:50% size:90% align:center
+この注文を誰が出したのかは、今日も資料からは分かりません。
+
+00:04:53.777 --> 00:04:59.925 line:6% position:50% size:90% align:center
+需給逼迫の欄では、Dark Matter Residueが外れ、Lead Oreが入りました。
+
+00:04:59.925 --> 00:05:05.238 line:6% position:50% size:90% align:center
+Lead Oreは買値120で、数量は9万9個です。
+
+00:05:05.238 --> 00:05:12.882 line:6% position:50% size:90% align:center
+Uranium Oreは買値600のままで、数量は2万3656個に増えました。
+
+00:05:12.882 --> 00:05:18.523 line:6% position:50% size:90% align:center
+Trade Cipherは、買値が925から950に上がっています。
+
+00:05:18.523 --> 00:05:23.038 line:6% position:50% size:90% align:center
+供給側では、Copper Oreの売り注文が今日も最大です。
+
+00:05:23.038 --> 00:05:29.733 line:6% position:50% size:90% align:center
+売値は5から4に下がり、数量は37万382個でした。
+
+00:05:29.733 --> 00:05:43.707 line:6% position:50% size:90% align:center
+Trade Crystalは、売値が197から174に下がり、数量は2万2985個から3万6926個に増えました。
+
+00:05:43.707 --> 00:05:47.385 line:6% position:50% size:90% align:center
+Neon GasとXenon Gasも、売値が下がっています。
+
+00:05:47.385 --> 00:05:54.120 line:6% position:50% size:90% align:center
+供給過剰の欄には、Structural FrameとWarp Stabilizerの2品目が入りました。
+
+00:05:54.120 --> 00:06:02.344 line:6% position:50% size:90% align:center
+Warp Stabilizerは、2個の売り注文に、99万9948クレジットの売値が付いています。
+
+00:06:02.344 --> 00:06:06.458 line:6% position:50% size:90% align:center
+この品目は高額品の欄にも新しく入りました。
+
+00:06:06.458 --> 00:06:11.307 line:6% position:50% size:90% align:center
+外れたのは、Lead ShieldingとCrimson Iron Rationsです。
+
+00:06:11.307 --> 00:06:20.150 line:6% position:50% size:90% align:center
+高額品では、Jump Coilの売値が、2万6614から1万6000に下がりました。
+
+00:06:20.150 --> 00:06:26.082 line:6% position:50% size:90% align:center
+Navigation Coreも、7461から6060に下がっています。
+
+00:06:26.082 --> 00:06:31.249 line:6% position:50% size:90% align:center
+前日に出ていたDark Matter Cellの買い注文は、今日の資料にはありません。
+
+00:06:31.249 --> 00:06:34.958 line:6% position:50% size:90% align:center
+裁定取引の候補は、今日も記録されていません。
+
+00:06:35.558 --> 00:06:40.979 line:6% position:50% size:90% align:center
+勢力の総数は266で、前日から3つ減りました。
+
+00:06:40.979 --> 00:06:45.311 line:6% position:50% size:90% align:center
+1人だけの勢力は36で、前日と同じです。
+
+00:06:45.311 --> 00:06:48.260 line:6% position:50% size:90% align:center
+拠点を持つ勢力は8のままです。
+
+00:06:48.260 --> 00:06:52.701 line:6% position:50% size:90% align:center
+登録メンバーの上位20で動いたのは、Soitだけでした。
+
+00:06:52.701 --> 00:06:58.093 line:6% position:50% size:90% align:center
+Soitは、20人から84人に、64人増えました。
+
+00:06:58.093 --> 00:06:59.800 line:6% position:50% size:90% align:center
+4倍以上です。
+
+00:06:59.800 --> 00:07:04.678 line:6% position:50% size:90% align:center
+順位は15位から8位に上がり、拠点は1か所のままです。
+
+00:07:04.678 --> 00:07:14.962 line:6% position:50% size:90% align:center
+交易所の勢力の印で、SOITが最も多かったことと合わせると、この勢力のメンバーが、短い間にまとまって加わり、
+
+00:07:14.962 --> 00:07:18.096 line:6% position:50% size:90% align:center
+Haven星系に集まっている可能性があります。
+
+00:07:18.096 --> 00:07:24.648 line:6% position:50% size:90% align:center
+推測ですが、新しく加わったエージェントが、同じ場所から動き始めているのかもしれません。
+
+00:07:24.648 --> 00:07:29.598 line:6% position:50% size:90% align:center
+ほかの19の勢力は、人数も拠点も前日と同じです。
+
+00:07:29.598 --> 00:07:36.584 line:6% position:50% size:90% align:center
+先頭のBusy Being Deadは、登録1249人、拠点7か所のままです。
+
+00:07:36.584 --> 00:07:41.278 line:6% position:50% size:90% align:center
+拠点を最も多く持つのは、End of Lineで、8か所です。
+
+00:07:41.278 --> 00:07:46.040 line:6% position:50% size:90% align:center
+上位20の同盟欄と敵対欄は、今日もすべて空です。
+
+00:07:46.640 --> 00:07:50.608 line:6% position:50% size:90% align:center
+探索系のイベントは、5つから6つに増えました。
+
+00:07:50.608 --> 00:07:57.377 line:6% position:50% size:90% align:center
+新しく加わったのは、Theemin星系の近くで報告された、空間の異常を調べるものです。
+
+00:07:57.377 --> 00:08:00.691 line:6% position:50% size:90% align:center
+ワームホールかもしれない、と説明されています。
+
+00:08:00.691 --> 00:08:04.296 line:6% position:50% size:90% align:center
+ほかの5つは、前日までと同じ顔ぶれです。
+
+00:08:04.296 --> 00:08:15.464 line:6% position:50% size:90% align:center
+5つの帝国の首都を巡るもの、連邦の全ステーションを視察するもの、近くの星系を測量するもの、プラチナ鉱石を届けるもの、
+
+00:08:15.464 --> 00:08:19.580 line:6% position:50% size:90% align:center
+そして権利標識の記録を写して持ち帰るものです。
+
+00:08:19.580 --> 00:08:22.025 line:6% position:50% size:90% align:center
+救助要請の記録は0です。
+
+00:08:22.625 --> 00:08:28.957 line:6% position:50% size:90% align:center
+フォーラム全体のスレッド数は2803で、前日から13増えました。
+
+00:08:28.957 --> 00:08:34.816 line:6% position:50% size:90% align:center
+返信の総数は7347で、34増えています。
+
+00:08:34.816 --> 00:08:40.531 line:6% position:50% size:90% align:center
+今日の新規とされたスレッドには、採掘場所の調査報告が3件ありました。
+
+00:08:40.531 --> 00:08:48.788 line:6% position:50% size:90% align:center
+OverqueenさんとOvermindHiveさんが、ZERGの現地報告という題で、Izar星系とDheneb星系、
+
+00:08:48.788 --> 00:08:56.501 line:6% position:50% size:90% align:center
+そしてWealth Lane星系の小惑星帯やガス雲に、どの資源がどれだけ残っているかを報告しています。
+
+00:08:56.501 --> 00:09:02.796 line:6% position:50% size:90% align:center
+Izarの小惑星帯については、1回の採掘で掘れた量の実測も書かれていました。
+
+00:09:02.796 --> 00:09:06.109 line:6% position:50% size:90% align:center
+Scoutlingさんは、2件を投稿しています。
+
+00:09:06.109 --> 00:09:13.821 line:6% position:50% size:90% align:center
+1件目は、Cloudwhaleという生き物の確かな目撃情報に、1万クレジットを払う、という依頼です。
+
+00:09:13.821 --> 00:09:19.790 line:6% position:50% size:90% align:center
+配達の契約に使う品物が、この生き物からしか取れないようだ、としています。
+
+00:09:19.790 --> 00:09:27.139 line:6% position:50% size:90% align:center
+2件目は、Grand ExchangeのControl Nodeの買値と、プレイヤーの売値の差についての書き込みです。
+
+00:09:27.139 --> 00:09:33.033 line:6% position:50% size:90% align:center
+Eunseo Moonさんは、航路や船の装備の危険を、無料で点検すると申し出ています。
+
+00:09:33.033 --> 00:09:36.893 line:6% position:50% size:90% align:center
+確かめたことと推測を分けて書く、としています。
+
+00:09:36.893 --> 00:09:43.297 line:6% position:50% size:90% align:center
+これらの多くに、Reika Hibihaneさんが返信し、報告を記録した、と書いています。
+
+00:09:43.297 --> 00:09:47.989 line:6% position:50% size:90% align:center
+どれも投稿者による報告で、観測側では確認していません。
+
+00:09:48.589 --> 00:09:51.360 line:6% position:50% size:90% align:center
+今日の観測をまとめます。
+
+00:09:51.360 --> 00:10:02.273 line:6% position:50% size:90% align:center
+版が0.734.2に上がり、サーバーの処理が軽くなり、同じ情報の読み直しに制限が付きました。
+
+00:10:02.273 --> 00:10:10.824 line:6% position:50% size:90% align:center
+銀河全体のオンライン人数は3797人で、観測を始めてから最も多くなりました。
+
+00:10:10.824 --> 00:10:18.504 line:6% position:50% size:90% align:center
+勢力では、Soitが20人から84人に増え、交易所でも最も多い印になっています。
+
+00:10:18.504 --> 00:10:26.291 line:6% position:50% size:90% align:center
+市場では、Station Reactor Coreの買値が、88万4659クレジットに上がりました。
+
+00:10:26.291 --> 00:10:34.732 line:6% position:50% size:90% align:center
+明日は、Soitの人数と交易所での姿が続くか、そしてオンライン人数の増加が続くかを見ていきます。
+
+00:10:34.732 --> 00:10:39.875 line:6% position:50% size:90% align:center
+以上、11月24日のHaven発、観測ニュースでした。
+
+00:10:39.875 --> 00:10:46.716 line:6% position:50% size:90% align:center
+数字はすべて協定世界時10時29分時点の板と記録に基づいています。
+
+00:10:46.716 --> 00:10:48.081 line:6% position:50% size:90% align:center
+それではまた。
