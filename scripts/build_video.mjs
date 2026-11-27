@@ -125,7 +125,51 @@ if (!fs.existsSync(srtFile)) {
   process.exit(1);
 }
 
-const subtitleFilter = `subtitles='${srtFile.replace(/\\/g, '/').replace(/:/g, '\\:')}':force_style='FontName=Arial,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=2,Shadow=1,Alignment=2,MarginV=40'`;
+// 2026-11-28 字幕の折り返しをこちらで決める（焼き込みの自動折り返しは英語名・数字の途中で切れた: 11/13「4／万5241個」、11/22「Sol Centra／l」）。
+// 焼き込み用の写し news_subtitles_burn.srt だけに改行を入れ、WrapStyle=2（自動折り返しなし）で焼く。元の SRT（YouTube 用の字幕・vtt の元）はそのまま。
+const LINE_EM = 21; // 1行の幅（全角1字=1）。11/22 の 9:20 で全角10字＋半角24字（約22）で折り返されたので少し短めに
+const charW = c => (/[\x20-\x7e]/.test(c) ? (/[A-Z0-9MW]/.test(c) ? 0.65 : 0.55) : 1);
+const NO_START = /[、。，．,.!?！？ー）」』〉》】ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮ々…・:：%％]/;
+const canBreak = (a, b) => {
+  if (!a || !b || NO_START.test(b) || /[（「『〈《【]/.test(a)) return false;
+  if (/[A-Za-z0-9.,'&+\-]/.test(a) && /[A-Za-z0-9.,'&+\-]/.test(b)) return false; // 英語名・数字の途中
+  if (/[0-9]/.test(a) || /[0-9]/.test(b)) return false;                          // 数字の前後（「4／万」「8／です」）
+  if (/[万億兆]/.test(b) || (/[万億兆]/.test(a) && /[0-9０-９]/.test(b))) return false;
+  if (a === ' ' && /[A-Za-z]/.test(b)) return true;
+  if (b === ' ') return false;
+  if (/[A-Za-z]/.test(a) && b !== ' ' && /[A-Za-z]/.test(b)) return false;
+  return true;
+};
+function wrapLine(text) {
+  const t = text.replace(/\s*\n\s*/g, ' ').trim();
+  const chars = [...t]; const W = chars.reduce((s, c) => s + charW(c), 0);
+  if (W <= LINE_EM) return t;
+  const n = Math.ceil(W / LINE_EM); const target = W / n; const lines = []; let i = 0;
+  while (i < chars.length) {
+    let w = 0, best = -1, bestScore = Infinity, rest = 0;
+    for (let k = i; k < chars.length; k++) rest += charW(chars[k]);
+    if (rest <= LINE_EM) { lines.push(chars.slice(i).join('').trim()); break; }
+    for (let j = i; j < chars.length; j++) {
+      w += charW(chars[j]);
+      if (w > LINE_EM) break;
+      if (!canBreak(chars[j], chars[j + 1])) continue;
+      const score = Math.abs(w - target) + (/[、。，！？]/.test(chars[j]) ? 0 : chars[j] === ' ' ? 0.5 : 1.5);
+      if (score < bestScore) { bestScore = score; best = j; }
+    }
+    if (best < 0) { // 切れる所がない時は幅いっぱいで切る
+      w = 0; best = i; for (let j = i; j < chars.length && w + charW(chars[j]) <= LINE_EM; j++) { w += charW(chars[j]); best = j; }
+    }
+    lines.push(chars.slice(i, best + 1).join('').trim()); i = best + 1;
+  }
+  return lines.filter(Boolean).join('\n');
+}
+const burnSrt = path.join(OUTPUT_DIR, 'news_subtitles_burn.srt');
+const srtBlocks = fs.readFileSync(srtFile, 'utf8').replace(/^﻿/, '').replace(/\r/g, '').trim().split(/\n\n+/);
+fs.writeFileSync(burnSrt, srtBlocks.map(b => {
+  const ls = b.split('\n'); return [ls[0], ls[1], wrapLine(ls.slice(2).join('\n'))].join('\n');
+}).join('\n\n') + '\n', 'utf8');
+
+const subtitleFilter = `subtitles='${burnSrt.replace(/\\/g, '/').replace(/:/g, '\\:')}':force_style='FontName=Arial,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=2,Shadow=1,Alignment=2,MarginV=40,WrapStyle=2'`;
 
 const finalCmd = `"${FFMPEG}" -y -i "${videoOnly}" -i "${audioFile}" -c:v libx264 -preset fast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -vf "${subtitleFilter}" -movflags +faststart "${finalVideo}"`;
 execSync(finalCmd, { stdio: 'pipe' });
