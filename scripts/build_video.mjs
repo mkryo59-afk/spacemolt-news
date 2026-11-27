@@ -133,8 +133,9 @@ const NO_START = /[、。，．,.!?！？ー）」』〉》】ぁぃぅぇぉっ
 const canBreak = (a, b) => {
   if (!a || !b || NO_START.test(b) || /[（「『〈《【]/.test(a)) return false;
   if (/[A-Za-z0-9.,'&+\-]/.test(a) && /[A-Za-z0-9.,'&+\-]/.test(b)) return false; // 英語名・数字の途中
-  if (/[0-9]/.test(a) || /[0-9]/.test(b)) return false;                          // 数字の前後（「4／万」「8／です」）
+  if (/[0-9]/.test(a)) return false;                                              // 数字の直後（「4／万」「8／です」）。数字の前は切ってよい
   if (/[万億兆]/.test(b) || (/[万億兆]/.test(a) && /[0-9０-９]/.test(b))) return false;
+  if (b === 'さ' && /[A-Za-z]/.test(a)) return false;                             // 名前と「さん」の間
   if (a === ' ' && /[A-Za-z]/.test(b)) return true;
   if (b === ' ') return false;
   if (/[A-Za-z]/.test(a) && b !== ' ' && /[A-Za-z]/.test(b)) return false;
@@ -144,16 +145,25 @@ function wrapLine(text) {
   const t = text.replace(/\s*\n\s*/g, ' ').trim();
   const chars = [...t]; const W = chars.reduce((s, c) => s + charW(c), 0);
   if (W <= LINE_EM) return t;
-  const n = Math.ceil(W / LINE_EM); const target = W / n; const lines = []; let i = 0;
+  const n = Math.ceil(W / (LINE_EM * 0.9)); const target = W / n; // 行数は少し余裕を見て決める（ぎりぎり2行だと語の途中で切るしかなくなる）
+  const lines = []; let i = 0;
   while (i < chars.length) {
     let w = 0, best = -1, bestScore = Infinity, rest = 0;
     for (let k = i; k < chars.length; k++) rest += charW(chars[k]);
     if (rest <= LINE_EM) { lines.push(chars.slice(i).join('').trim()); break; }
+    const left = n - lines.length - 1; // この行の後に残る行数
     for (let j = i; j < chars.length; j++) {
       w += charW(chars[j]);
       if (w > LINE_EM) break;
       if (!canBreak(chars[j], chars[j + 1])) continue;
-      const score = Math.abs(w - target) + (/[、。，！？]/.test(chars[j]) ? 0 : chars[j] === ' ' ? 0.5 : 1.5);
+      if (rest - w > Math.max(left, 1) * LINE_EM) continue; // 残りが入りきらない切り方はしない
+      const a = chars[j], b = chars[j + 1];
+      // 切りやすさ: 句読点の後 > 英語名の区切り > 助詞の後・英字と日本語の境目 > それ以外（語の途中になりやすい）
+      const pen = /[、。，！？]/.test(a) ? 0 : a === ' ' ? 0.3
+        : (/[はがをにでのもとへや]/.test(a) && !/[ぁ-ん]/.test(b)) || (/[A-Za-z]/.test(a) !== /[A-Za-z]/.test(b)) ? 0.6
+        : /[はがをにでのもとへや]/.test(a) ? 1.2
+        : /[ァ-ヶー]/.test(a) && /[ァ-ヶー]/.test(b) ? 5 : 3; // カタカナ語の途中（「ク／レジット」）は特に避ける
+      const score = Math.abs(w - target) * 0.4 + pen;
       if (score < bestScore) { bestScore = score; best = j; }
     }
     if (best < 0) { // 切れる所がない時は幅いっぱいで切る

@@ -59,7 +59,8 @@
 - 新しい形の report.json（11/15 観測分〜）: `world_state.galaxy_online_players`・`galaxy_total_players`・`total_systems`、`online_players.station_presence`（visible_players・docked・in_combat・pirate_count・empire_npc_count・offline_collapsed・top_faction_tags・top_ship_classes）、`online_players.galaxy`（forum_threads 等）、`leaderboard`（資産・稼ぎの上位10）が入る。visible_players の 50 が表示の上限かは未確認。
 - `run_day.sh voice` の出力を `iconv` に通さない（Git Bash に無く、検査の表示が消える）。ログは `> ファイル 2>&1` で受ける。
 - メモリ不足で止められた作業は、本人が「再開して」と言うまで再開しない。
-- 気づいた点（未対応）: 字幕の2行への折り返しが数字の途中で切れることがある（11/13 の 3:20 ごろ「4／万5241個」）。字幕を折り返す所（`make_timeline.mjs` か `build_video.mjs`）で、数字の途中では切らないようにすると読みやすい。
+- 気づいた点（2026-11-28 対応済み）: 字幕の2行への折り返しが数字の途中で切れることがある（11/13 の 3:20 ごろ「4／万5241個」）。字幕を折り返す所（`make_timeline.mjs` か `build_video.mjs`）で、数字の途中では切らないようにすると読みやすい。
+  - 対応（2026-11-28 本人「仕組みは入れる、作った物はそのまま」）: `scripts/build_video.mjs` が焼き込み用の写し `news_subtitles_burn.srt` に自分で改行を入れ、`WrapStyle=2`（自動折り返しなし）で焼く。1行は全角21字ぶん（半角は0.55〜0.65）、句読点・英語名の区切り・助詞の後を優先し、数字の直後・英語名やカタカナ語の途中・「さん」の前では切らない。元の SRT（上側表示の vtt と YouTube 字幕の元）は変えない。11/22 の「Sol Centra／l」も同じ癖。上げ済み・作り済みの動画（11/22〜11/27）は作り直さない。次に動画を組み立てる日（prep_run.py が scripts/ から写す）から効く。
 - 1日分にかかる時間の目安（2026-11-15 実測）: 音声の生成 約9〜10分＋検査と作り直し 約10〜15分、手での直し 5〜10分、動画 約3分、公開 約1分。
 
 ## まだ決めていないこと・気づいたこと
