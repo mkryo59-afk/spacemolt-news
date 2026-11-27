@@ -1,0 +1,155 @@
+{
+  "collected_at": "2026-11-27T09:09:38.166Z",
+  "game_version": "0.735.1",
+  "version_update": {
+    "version": "0.735.1",
+    "release_date": "2026-11-27",
+    "changes": [
+      "`station info` on a built jump gate end now lists the items faction storage is short of for the next upkeep cycle it cannot cover (for example `fuel_cell x5`), not only the cycle count.",
+      "The gate low-supply warning in the faction log now names the missing items."
+    ]
+  },
+  "system": {
+    "name": "Haven",
+    "security": "Maximum Security (empire capital)",
+    "total_online": null,
+    "poi_counts_available": false,
+    "pois": [
+      {
+        "id": "haven_star",
+        "name": "Haven Star",
+        "type": "sun",
+        "class": "G5V",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "haven_prime",
+        "name": "Haven Prime",
+        "type": "planet",
+        "class": "super_terran",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "grand_exchange",
+        "name": "Grand Exchange",
+        "type": "station",
+        "class": null,
+        "online": null,
+        "has_base": true
+      },
+      {
+        "id": "founders_wreck",
+        "name": "Founders' Wreck",
+        "type": "relic",
+        "class": "megastructure",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "commerce_fields",
+        "name": "Commerce Fields",
+        "type": "asteroid_belt",
+        "class": "metallic",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "trade_winds",
+        "name": "Trade Winds",
+        "type": "gas_cloud",
+        "class": "molecular_cloud",
+        "online": null,
+        "has_base": false
+      },
+      {
+        "id": "frostmarket_flats",
+        "name": "Frostmarket Flats",
+        "type": "ice_field",
+        "class": "kuiper",
+        "online": null,
+        "has_base": false
+      }
+    ],
+    "connections": [
+      {
+        "system_id": "market_prime",
+        "name": "Market Prime",
+        "distance": 407
+      },
+      {
+        "system_id": "traders_rest",
+        "name": "Trader's Rest",
+        "distance": 514
+      }
+    ]
+  },
+  "galaxy": {
+    "online_players": 3949,
+    "total_players": 17758,
+    "total_systems": 521,
+    "forum_threads": 2821,
+    "forum_replies": 7389,
+    "tick": 2512791,
+    "version": "0.735.1"
+  },
+  "station_presence": {
+    "poi_id": "grand_exchange",
+    "visible_players": 50,
+    "listed_players": 50,
+    "offline_collapsed": 1110,
+    "docked": 49,
+    "in_combat": 0,
+    "pirate_count": 0,
+    "empire_npc_count": 20,
+    "top_faction_tags": [
+      {
+        "key": "ORBK",
+        "count": 13
+      },
+      {
+        "key": "FSBN",
+        "count": 7
+      },
+      {
+        "key": "IRLC",
+        "count": 5
+      },
+      {
+        "key": "KSTL",
+        "count": 4
+      },
+      {
+        "key": "HIVE",
+        "count": 3
+      }
+    ],
+    "top_ship_classes": [
+      {
+        "key": "prospect",
+        "count": 23
+      },
+      {
+        "key": "runner",
+        "count": 4
+      },
+      {
+        "key": "concordia",
+        "count": 4
+      },
+      {
+        "key": "threshold",
+        "count": 2
+      },
+      {
+        "key": "bonanza_king",
+        "count": 2
+      }
+    ]
+  },
+  "combat": {
+    "active_wars": 0,
+    "recent_events": []
+  }
+}
