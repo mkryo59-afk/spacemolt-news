@@ -4,9 +4,13 @@
 #   pwsh -File nightly.ps1                 前日の分
 #   pwsh -File nightly.ps1 -Date 2026-11-15  日付を指定
 #   pwsh -File nightly.ps1 -Test           画面なしの起動と許可の確かめだけ（動画は作らない）
+#   pwsh -File nightly.ps1 -PublishOnly    作り済みで未公開の日を古い順に上げるだけ（動画は作らない）
+#   pwsh -File nightly.ps1 -Date <日> -NoPublish  動画を作るだけで上げない（YouTube の許可が切れている時など。2026-11-29）
+# 1回の実行で上げるのは最大 -MaxPublish 本（既定3。2026-11-28 本人「詰まりが解消されるまで1日3本」。API の枠は全チャンネル共通のため）
 # 連絡: G:\マイドライブ\claude_bridge\result.json（request_id = spacemolt-nightly-<DATE>）と log\spacemolt-nightly-<DATE>.md
 # 記録: このフォルダの logs\
-param([string]$Date, [switch]$Test)
+param([string]$Date, [switch]$Test, [switch]$PublishOnly, [switch]$NoPublish, [int]$MaxPublish = 3)
+$script:pubLeft = $MaxPublish
 $ErrorActionPreference = 'Continue'
 $auto = $PSScriptRoot
 $cd = Split-Path $auto
@@ -50,11 +54,13 @@ function Send-Result($status, $summary) {
 # 動画ができていて未公開の日を、古い日付から順に公開する。返り値は「日付 動画ID」の一覧。失敗したら throw。
 function Publish-Pending {
     $done = @()
+    if ($NoPublish) { Note '上げない指定（-NoPublish）'; return ,$done }
     $runs = Join-Path $repo 'output\claude_runs'
     $days = Get-ChildItem $runs -Directory | Where-Object { $_.Name -match '^\d{4}-\d{2}-\d{2}$' -and $_.Name -le $Date } | Sort-Object Name
     foreach ($d in $days) {
         $fin = Join-Path $d.FullName 'final'
         if (Test-Path (Join-Path $fin 'upload_result.json')) { continue }
+        if ($script:pubLeft -le 0) { Note "この実行で上げる本数（$MaxPublish）に達した。残りは次の実行で: $($d.Name) から"; break }
         $mp4 = "spacemolt_news_$($d.Name).mp4"
         if (-not (Test-Path (Join-Path $fin $mp4))) { Note "未完成の日があるので、それより後は上げない: $($d.Name)"; break }
         Note "公開のアップロード: $($d.Name)"
@@ -67,7 +73,7 @@ function Publish-Pending {
         $vcode = $LASTEXITCODE
         Note "読み戻し: $($chk.Trim())"
         if ($vcode -ne 0) { throw "$($d.Name)（$vid）は上がったが、読み戻しで公開になっていない: $($chk.Trim())" }
-        $done += "$($d.Name) https://youtu.be/$vid"
+        $done += "$($d.Name) https://youtu.be/$vid"; $script:pubLeft--
     }
     return ,$done
 }
@@ -81,6 +87,11 @@ Set-Content -Path $lock -Value $PID
 
 $awakeStarted = $false
 try {
+    if ($PublishOnly) {
+        try { $pub = Publish-Pending } catch { Send-Result 'error' "SpaceMolt 観測ニュース：公開のアップロードで止まりました。$_"; return }
+        Send-Result 'done' ("SpaceMolt 観測ニュース：未公開分を公開しました（最大 $MaxPublish 本）。" + ($pub -join ' / '))
+        return
+    }
     if (-not $Test) {
         $out = Join-Path $repo "output\claude_runs\$Date"
         # 先に、作成済みで未公開の古い日を上げる
@@ -127,7 +138,8 @@ try {
         if ($pub | Where-Object { $_ -like "$Date *" }) {
             Send-Result 'done' ("$($s.summary)`n`n公開しました: " + ($pub -join ' / '))
         } else {
-            Send-Result 'needs_human' ("$($s.summary)`n`n前の日が未完成のため、公開を保留しています。")
+            $why = if ($script:pubLeft -le 0) { "1回に上げる本数（$MaxPublish）に達したので、残りは次の夜に上げます。" } else { "前の日が未完成のため、公開を保留しています。" }
+            Send-Result 'needs_human' ("$($s.summary)`n`n" + ($(if ($pub.Count) { "公開しました: " + ($pub -join ' / ') + "`n" } else { "" })) + $why)
         }
     } else {
         Send-Result 'error' "SpaceMolt 観測ニュース $Date：途中で止まりました（結果のファイルがありません）。記録: $log"

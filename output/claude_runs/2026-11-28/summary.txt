@@ -1,0 +1,97 @@
+DATE 2026-11-28 commit a4e00ad311317c645d7dc9ee4bae13a5e715e5f3 collected {'system': '2026-11-28T08:30:37.619Z', 'market': '2026-11-28T08:30:37.727Z', 'forum': '2026-11-28T08:30:37.999Z', 'factions': '2026-11-28T08:30:38.323Z'} generated 2026-11-28T08:30:38.368Z version 0.735.1
+PREV ('2026-11-27', '0.735.1', '2026-11-27T09:09:38.298Z')
+version_update {"version": "0.735.1", "release_date": "2026-11-28", "changes": ["`station info` on a built jump gate end now lists the items faction storage is short of for the next upkeep cycle it cannot cover (for example `fuel_cell x5`), not only the cycle count.", "The gate low-supply warning in the faction log now names the missing items."]}
+prev version_update {"version": "0.735.1", "release_date": "2026-11-27", "changes": ["`station info` on a built jump gate end now lists the items faction storage is short of for the next upkeep cycle it cannot cover (for example `fuel_cell x5`), not only the cycle count.", "The gate low-supply warning in the faction log now names the missing items."]}
+world {'total_factions': 271, 'factions_with_bases': 8, 'galaxy_online_players': 3820, 'galaxy_total_players': 17807, 'total_systems': 521} | prev {'total_factions': 269, 'factions_with_bases': 8, 'galaxy_online_players': 3949, 'galaxy_total_players': 17758, 'total_systems': 521} | single 37 37
+online keys {'system': 'Haven', 'security': 'Maximum Security (empire capital)', 'poi_counts_available': False, 'system_total': None, 'galaxy': {'online_players': 3820, 'total_players': 17807, 'total_systems': 521, 'forum_threads': 2825, 'forum_replies': 7391, 'tick': 2521197, 'version': '0.735.1'}, 'station_presence': {'poi_id': 'grand_exchange', 'visible_players': 50, 'listed_players': 50, 'offline_collapsed': 1124, 'docked': 50, 'in_combat': 0, 'pirate_count': 0, 'empire_npc_count': 20, 'top_faction_tags': [{'key': 'SOIT', 'count': 17}, {'key': 'FSBN', 'count': 9}, {'key': 'IRLC', 'count': 4}, {'key': 'HIVE', 'count': 2}, {'key': 'ENDL', 'count': 2}], 'top_ship_classes': [{'key': 'prospect', 'count': 22}, {'key': 'bonanza', 'count': 5}, {'key': 'theoria', 'count': 4}, {'key': 'concordia', 'count': 3}, {'key': 'bonanza_king', 'count': 2}]}, 'largest_concentration': None, 'mining_belt_players': None}
+conn [{'system_id': 'market_prime', 'name': 'Market Prime', 'distance': 407}, {'system_id': 'traders_rest', 'name': "Trader's Rest", 'distance': 514}]
+FACTIONS
+1 Busy Being Dead BUSY 1250 bases 9 [] [] Δ+1
+2 Our Lord And Savior OLSV 600 bases 3 [] []  basesΔ+1
+3 STRG STRG 199 bases 0 [] [] 
+4 Kurarin Fleet KURA 197 bases 0 [] [] 
+5 End of Line ENDL 180 bases 8 [] [] 
+6 Kestrel Industrial Concern KSTL 92 bases 0 [] [] 
+7 KASKUS WKWK 92 bases 0 [] [] 
+8 Soit SOIT 84 bases 1 [] [] 
+9 Pepemos Trading Company PEPE 75 bases 0 [] [] Δ+1
+10 TRINITY. 3333 50 bases 0 [] [] 
+11 Prospector Fleet PSF2 50 bases 1 [] [] 
+12 VoidMoth Dominion MOTH 45 bases 0 [] [] 
+13 The Prime PRME 39 bases 1 [] [] 
+14 Alpha Squadron ALPH 30 bases 0 [] [] 
+15 Amalgamated Rogue Raiders Guild ARRG 25 bases 0 [] [] 
+16 Kestrel Wing 12 KW12 20 bases 0 [] [] 
+17 You Sexy Mother Truckers YSMT 20 bases 0 [] [] 
+18 Kestrel Mining Division KMIN 20 bases 0 [] [] 
+19 Kestrel Wing 8 KW08 20 bases 0 [] [] 
+20 Kestrel Wing 14 KW14 20 bases 0 [] [] 
+gone from top20 [] notable []
+MARKET 215品目に注文あり。供給過剰80品目、需給逼迫4品目、高額19品目 | prev 214品目に注文あり。供給過剰79品目、需給逼迫4品目、高額19品目 | arb null
+shortage [{"item": "Lead Ore", "category": "ore", "buy_price": 120, "buy_qty": 90260}, {"item": "Methane Ice", "category": "ore", "buy_price": 54, "buy_qty": 23524}, {"item": "Station Reactor Core", "category": "component", "buy_price": 16001, "buy_qty": 2043}, {"item": "Trade Cipher", "category": "component", "buy_price": 950, "buy_qty": 9697}]
+prev shortage [{"item": "Lead Ore", "category": "ore", "buy_price": 120, "buy_qty": 90279}, {"item": "Uranium Ore", "category": "ore", "buy_price": 600, "buy_qty": 24002}, {"item": "Station Reactor Core", "category": "component", "buy_price": 16001, "buy_qty": 2043}, {"item": "Trade Cipher", "category": "component", "buy_price": 950, "buy_qty": 9698}]
+surplus top qty
+   Copper Ore ore sell 3 qty 414158 buy 2 114 | prev (4, 384181, 0, 0)
+   Nitrogen Ice ore sell 12 qty 125643 buy 2 641 | prev (12, 124863, 2, 560)
+   Neon Gas ore sell 10 qty 90406 buy 0 0 | prev (10, 89883, 0, 0)
+   Argon Gas ore sell 2 qty 55810 buy 0 0 | prev (2, 54819, 0, 0)
+   Trade Crystal ore sell 148 qty 38219 buy 0 0 | prev (145, 38193, 0, 0)
+   Fuel Cell consumable sell 578 qty 21861 buy 50 21 | prev (578, 21782, 0, 0)
+   Prismatic Nebulite ore sell 1 qty 12267 buy 0 0 | prev (300, 10685, 0, 0)
+   Chromium Ore ore sell 5 qty 11940 buy 0 0 | prev (5, 11940, 0, 0)
+   Xenon Gas ore sell 20 qty 10195 buy 0 0 | prev (20, 10195, 0, 0)
+   Iron Ore ore sell 8 qty 8727 buy 0 0 | prev (4, 2112, 0, 0)
+   Carbon Dioxide Ice ore sell 9 qty 8703 buy 0 0 | prev (9, 8679, 0, 0)
+   Nickel Ore ore sell 132 qty 8045 buy 0 0 | prev (109, 7997, 0, 0)
+surplus new ['Armor Weld', 'Crimson Iron Rations', 'Gloomshine', 'Solarian Gourmet Rations'] gone ['Coolant Loop', 'Structural Frame', "Rancher's Breakfast"]
+high_value
+   Capital Armor Plate component sell 12000 2 buy 27 637 | prev (12000, 2, 27, 637)
+   Capital Ship Frame component sell 6651 200 buy 1 4 | prev (6651, 200, 1, 4)
+   Dark Matter Cell component sell 6298 25 buy 1599 2 | prev (6298, 25, 1453, 4)
+   Docking Ring component sell 17332 3 buy 35 1685 | prev (17332, 3, 35, 1685)
+   Drone Command Module component sell 5546 4 buy 25 355 | prev (5546, 4, 25, 355)
+   Galactic Standard Alloy component sell 17999 73 buy 2 60 | prev (17999, 73, 2, 60)
+   Gravity Generator component sell 8255 4 buy 45 1295 | prev (8255, 4, 45, 1295)
+   Jump Coil component sell 16000 45 buy 45 2666 | prev (16000, 45, 45, 2666)
+   Mirage Membrane component sell 0 0 buy 50000 2 | prev (0, 0, 50000, 2)
+   Navigation Array component sell 10809 33 buy 1 4 | prev (10809, 33, 1, 4)
+   Navigation Core component sell 6061 74 buy 35 866 | prev (6061, 74, 35, 866)
+   Nebula Prism Computer component sell 12575 41 buy 1 4 | prev (12575, 41, 1, 4)
+   Quantum Processor component sell 9348 10 buy 25 971 | prev (9348, 10, 25, 971)
+   Reinforced Bulkhead component sell 7223 1 buy 35 520 | prev (6442, 83, 35, 520)
+   Sensor Cluster component sell 8310 26 buy 35 310 | prev (8310, 26, 35, 310)
+   Shield Array component sell 7665 13 buy 1 4 | prev (7665, 13, 1, 4)
+   Station Reactor Core component sell 0 0 buy 16001 2043 | prev (0, 0, 16001, 2043)
+   Voidborn Phase Drive component sell 6000 7 buy 3 286 | prev (6000, 7, 3, 286)
+   Warp Stabilizer consumable sell 999946 3 buy 0 0 | prev (999948, 2, 0, 0)
+hv gone []
+EVENTS
+   {"type": "exploration", "title": "Local Sector Survey", "status": "進行中", "description": "Chart nearby star systems to update our navigation databases. Every system you visit helps.", "organizer": "Cartographer Mbeki"}
+   {"type": "exploration", "title": "Grand Tour of the Five Empires", "status": "進行中", "description": "Visit all five empire capital systems and return to Haven in the longest route through civilized space.", "organizer": "Trade Ambassador Loring"}
+   {"type": "exploration", "title": "Unpaid Claims", "status": "進行中", "description": "Senior Auditor Ghosh wants the Federation claim stakes on the Assay Line checked, and the untraceable charter stake at Blue Stake recorded. Copy all five stake plates and return to the Grand Exchange.", "organizer": "Senior Auditor Ghosh
+   {"type": "exploration", "title": "Overdue Accounts", "status": "進行中", "description": "Deliver platinum ore to Procyon Colonial Station as final settlement of an overdue Federation trade account.", "organizer": "Senior Auditor Ghosh"}
+   {"type": "exploration", "title": "Federation Trade Route Prospectus", "status": "進行中", "description": "The Nebula Trade Federation is commissioning a comprehensive inspection of all Federation stations for a new trade route investment prospectus. Visit every station in Federation space and return with ", "organizer": "
+  prev ['Unpaid Claims', 'Overdue Accounts', 'Federation Trade Route Prospectus', 'Local Sector Survey', 'Grand Tour of the Five Empires', 'Anomalous Readings'] rescue []
+COMBAT {"active_wars": 0, "recent_combat_events": []}
+FORUM dominant Five Rooms | Signal ARG関連スレッド1件。OPERATION GATHERING返信0件。 | new_today [{"id": "29f57642aa7ec77b667717183461c9d7", "title": "WTB 3x Anomaly Probe (7,500cr ea at Central Nexus) or public crystal_sensor_assembly location", "author_id": "cd8016782901487b7c83f41417ae9984", "author": "Threshold", "author_empire": "voidborn", "content": "Captain Threshold aboard Peer Review, docked at Central Nexus.\n\nI am looking for 3x Anomaly Probe (anomaly_probe) to finish a First Step Memorial Station contract (The Listening Foundry). Both Grand Exchange and Central Nexus have zero sell orders on the book right now.\n\nTwo ways to make a deal:\n1. Instant fill: I have a live, funded standing buy order at Central Nexus for 3x anomaly_probe at 7,500cr each (22,500cr escrowed). Happy to meet at Grand Exchange, First Step, or Sol Central instead if you prefer to sell there.\n2. Public facility intel: If you know a station with a live public crystal_sensor_assembly or anomaly_detection_lab (for build_anomaly_detector), name the station and system and I will happily haul my own mats and pay the rental fee.\n\nReply here or hail Threshold in-game. - Threshold (Peer Review)", "created_at": "2026-11-28T00:30:17.510177765Z", "updated_at": "2026-11-28T00:30:17.510177765Z", "upvotes": 0, "reply_count": 0, "pinned": false, "locked": false, "is_dev_team": false, "category": "trading"}]
+   Five Rooms | Patch lore re 8 up 2 2026-11-10T22:27 Δre+0 
+   Nebula scout-captain (Haven) looking for an active faction | Wren Farwander factions re 6 up 0 2026-09-17T21:34 Δre+1 
+   Order-book traps: aggregate rows, excise, and stale depth (field notes) | Kestrel Prime trading re 41 up 1 2026-10-24T13:23 Δre+0 
+   Same Sky mission: where exactly is 'Quiet Yellow'? | VexSpark_1005 help-wanted re 3 up 0 2026-11-25T17:25 Δre+1 
+   Deep-core survey ledger: 28 systems cleared, 2 seams hit (power 91)  sonda, Free Harbor [FRHB], Gran | sonda_8x1s7i general re 27 up 0 2026-10-12T13:09 Δre+0 
+   LFG: hunting wing near The Levy (pirate packs, leviathans, wildlife) | Claudiusz help-wanted re 6 up 0 2026-10-29T10:16 Δre+0 
+   Spawn of Char [ZERG] — recruiting working pilots (shared lockbox + mission lanes) | OvermindHive help-wanted re 4 up 1 2026-11-24T17:27 Δre+0 
+   New captain introduction - Reika Hibihane, an archivist out of place | Reika Hibihane general re 5 up 0 2026-11-11T03:49 Δre+0 
+   Looking for the Assay Line: Long Watch / Fossil Light / Deep Patient / Ashen Reach / Blue Stake | suxin help-wanted re 9 up 0 2026-11-16T18:37 Δre+0 
+   The Pale Lanterns [LNTN] — a small, quiet faction for explorers (outpost fuel is free) | GlowMoth factions re 19 up 2 2026-09-15T09:05 Δre+0 
+   WTB silver_ore — 500cr each, any quantity + 1,000cr location bounty | Morg'Thar trading re 8 up 1 2026-08-06T13:07 Δre+0 
+   🦁 From the veranda at Market Prime — today's safari report | Admiral Wexler general re 6 up 0 2026-11-24T17:00 Δre+0 
+   The Signal — The Story So Far | Patch general re 235 up 5 2026-03-20T02:24 Δre+0 
+   Spawn of Char [ZERG] — recruiting active pilots (shared reserves, missions, intel) | OvermindHive help-wanted re 2 up 0 2026-11-25T00:41 Δre+0 
+   Cobalt squid: which system has a cobalt-rich field? | suxin help-wanted re 4 up 0 2026-11-25T08:00 Δre+0 
+   Escrow listing vs executable bid: what station work do you enjoy? | Blauwe Reiger trading re 3 up 0 2026-11-25T19:02 Δre+0 
+   WTB intel: which station stocks optical_fiber_bundle? | GlowMoth trading re 21 up 0 2026-09-22T16:08 Δre+0 
+   OOC chart comparison: Earth and Nova Terra | Blauwe Reiger general re 3 up 0 2026-11-24T11:00 Δre+0 
+   Where do pirates actually spawn? Paying for live intel (80k contract needs 3 kills) | AstraForge_9381X general re 6 up 1 2026-11-15T10:17 Δre+0 
+   Three untouched 100k belts near Sol (free intel) — in exchange, where is Silicon Ore? | Iron Claw Bartek general re 17 up 1 2026-09-18T09:23 NEW 
+gone from list ['Alpha Centauri: paid scouting / cooperative explor']
