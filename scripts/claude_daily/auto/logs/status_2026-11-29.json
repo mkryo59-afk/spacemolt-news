@@ -1,0 +1,4 @@
+{
+ "status": "ready",
+ "summary": "SpaceMolt 観測ニュース 2026-11-29：動画ができました。題名「SpaceMolt観測ニュース 2026/11/29｜サーバー停止の不具合を修正、注文のある品目が26増加」。長さ 9分48秒、平均 -18.2dB、最大 -0.5dB。動画は output/claude_runs/2026-11-29/final/spacemolt_news_2026-11-29.mp4。手で直した所: 声の検査で残った 22（英字の印 FSBN・IRLC・ENDL）・67/68（「か所」を「カ所」と書くだけ）は別の文字起こし（turbo）で全文が合っていたので、いまの音を採用し number_check.json の manual_ok に理由を書いた。readings.json に英語名8件（NOIR・cobble・Dimensional Anchor・Void Capacitor・Warp Core・Alshain・Assay Line・Signal）と版番号2件を足した。末尾の異音2件は自動で切った。後で耳で確かめるとよい所: 1:41ごろ「NOIRで11」・ORBKで9（9が作り直し1回）、2:33ごろ「版は0.735.1から0.735.3に」（turbo が「版」を「班」と書いた）、4:37ごろ「1万6001クレジット」、最後の「それではまた。」の後（要確認の音を自動で切った）。画面は3か所で字幕を確認済み。"
+}
