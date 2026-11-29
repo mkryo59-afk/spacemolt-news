@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T17:12:10.184Z",
+  "total_seconds": 588.439,
+  "segments": [
+    {
+      "svg": "bg_opening.svg",
+      "start": 0,
+      "sections": [
+        "オープニング"
+      ],
+      "duration": 35.697
+    },
+    {
+      "svg": "bg_system.svg",
+      "start": 35.697,
+      "sections": [
+        "1. 銀河全体とHaven星系",
+        "2. バージョン0.735.3"
+      ],
+      "duration": 169.74
+    },
+    {
+      "svg": "bg_market.svg",
+      "start": 205.437,
+      "sections": [
+        "3. 市場：Grand Exchange Station"
+      ],
+      "duration": 145.652
+    },
+    {
+      "svg": "bg_faction.svg",
+      "start": 351.089,
+      "sections": [
+        "4. 勢力"
+      ],
+      "duration": 58.978
+    },
+    {
+      "svg": "bg_system.svg",
+      "start": 410.067,
+      "sections": [
+        "5. イベント"
+      ],
+      "duration": 50.132
+    },
+    {
+      "svg": "bg_faction.svg",
+      "start": 460.199,
+      "sections": [
+        "6. フォーラム"
+      ],
+      "duration": 66.441
+    },
+    {
+      "svg": "bg_system.svg",
+      "start": 526.64,
+      "sections": [
+        "クロージング"
+      ],
+      "duration": 61.799
+    }
+  ]
+}
