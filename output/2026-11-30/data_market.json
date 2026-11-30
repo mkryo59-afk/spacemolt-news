@@ -1,0 +1,1107 @@
+{
+  "collected_at": "2026-11-30T09:08:21.117Z",
+  "station": "Grand Exchange Station",
+  "total_items_with_orders": 253,
+  "supply_surplus": [
+    {
+      "item": "Ammonia Ice",
+      "category": "ore",
+      "sell_price": 15,
+      "sell_qty": 1032,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Antimatter Containment Cell",
+      "category": "ore",
+      "sell_price": 1,
+      "sell_qty": 9255,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Argon Gas",
+      "category": "ore",
+      "sell_price": 2,
+      "sell_qty": 58399,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Carbon Dioxide Ice",
+      "category": "ore",
+      "sell_price": 9,
+      "sell_qty": 8943,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Carbon Ore",
+      "category": "ore",
+      "sell_price": 1,
+      "sell_qty": 6606,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Chromium Ore",
+      "category": "ore",
+      "sell_price": 5,
+      "sell_qty": 11940,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Cobalt Ore",
+      "category": "ore",
+      "sell_price": 119,
+      "sell_qty": 70,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Copper Ore",
+      "category": "ore",
+      "sell_price": 1,
+      "sell_qty": 514263,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Energy Crystal",
+      "category": "ore",
+      "sell_price": 250,
+      "sell_qty": 5476,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Helium Ice",
+      "category": "ore",
+      "sell_price": 49,
+      "sell_qty": 5846,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Hydrogen Gas",
+      "category": "ore",
+      "sell_price": 32,
+      "sell_qty": 1271,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Iron Ore",
+      "category": "ore",
+      "sell_price": 4,
+      "sell_qty": 20823,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Lithium Ore",
+      "category": "ore",
+      "sell_price": 1,
+      "sell_qty": 12915,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Nebula Gas",
+      "category": "ore",
+      "sell_price": 50,
+      "sell_qty": 1669,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Neon Gas",
+      "category": "ore",
+      "sell_price": 10,
+      "sell_qty": 95529,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Nickel Ore",
+      "category": "ore",
+      "sell_price": 105,
+      "sell_qty": 13847,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Nitrogen Ice",
+      "category": "ore",
+      "sell_price": 12,
+      "sell_qty": 129549,
+      "buy_price": 2,
+      "buy_qty": 6353
+    },
+    {
+      "item": "Osmium Ore",
+      "category": "ore",
+      "sell_price": 75,
+      "sell_qty": 2861,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Palladium Ore",
+      "category": "ore",
+      "sell_price": 1,
+      "sell_qty": 323,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Phase Crystal",
+      "category": "ore",
+      "sell_price": 375,
+      "sell_qty": 921,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Plasma Gas",
+      "category": "ore",
+      "sell_price": 72,
+      "sell_qty": 1249,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Prismatic Nebulite",
+      "category": "ore",
+      "sell_price": 1,
+      "sell_qty": 12493,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Quantum Fragments",
+      "category": "ore",
+      "sell_price": 200,
+      "sell_qty": 5939,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Rhodium Ore",
+      "category": "ore",
+      "sell_price": 1,
+      "sell_qty": 699,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Sol Alloy Ore",
+      "category": "ore",
+      "sell_price": 1,
+      "sell_qty": 5875,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Trade Crystal",
+      "category": "ore",
+      "sell_price": 220,
+      "sell_qty": 42271,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Water Ice",
+      "category": "ore",
+      "sell_price": 32,
+      "sell_qty": 4043,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Xenon Gas",
+      "category": "ore",
+      "sell_price": 20,
+      "sell_qty": 10195,
+      "buy_price": 11,
+      "buy_qty": 21
+    },
+    {
+      "item": "Autopilot Core",
+      "category": "component",
+      "sell_price": 10660,
+      "sell_qty": 9,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Capital Ship Frame",
+      "category": "component",
+      "sell_price": 6651,
+      "sell_qty": 200,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Cargo Bay Expansion",
+      "category": "component",
+      "sell_price": 2811,
+      "sell_qty": 153,
+      "buy_price": 2538,
+      "buy_qty": 1
+    },
+    {
+      "item": "Cargo Container",
+      "category": "component",
+      "sell_price": 186,
+      "sell_qty": 357,
+      "buy_price": 176,
+      "buy_qty": 8
+    },
+    {
+      "item": "Cargo Superstructure",
+      "category": "component",
+      "sell_price": 1300,
+      "sell_qty": 179,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Chemical Liner",
+      "category": "component",
+      "sell_price": 837,
+      "sell_qty": 8,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Control Node",
+      "category": "component",
+      "sell_price": 1977,
+      "sell_qty": 298,
+      "buy_price": 1032,
+      "buy_qty": 1
+    },
+    {
+      "item": "Cryogenic Travel Pod",
+      "category": "component",
+      "sell_price": 1040,
+      "sell_qty": 2,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Dark Matter Cell",
+      "category": "component",
+      "sell_price": 1500,
+      "sell_qty": 37,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Drone Comms Module",
+      "category": "component",
+      "sell_price": 250,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Drone Mining Laser",
+      "category": "component",
+      "sell_price": 520,
+      "sell_qty": 9,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Drone Repair Arm",
+      "category": "component",
+      "sell_price": 428,
+      "sell_qty": 2660,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Drone Weapon Mount",
+      "category": "component",
+      "sell_price": 500,
+      "sell_qty": 10,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Engine Core",
+      "category": "component",
+      "sell_price": 1232,
+      "sell_qty": 6,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Environmental Control Unit",
+      "category": "component",
+      "sell_price": 280,
+      "sell_qty": 16,
+      "buy_price": 2,
+      "buy_qty": 92
+    },
+    {
+      "item": "Fuel Tank",
+      "category": "component",
+      "sell_price": 1217,
+      "sell_qty": 1377,
+      "buy_price": 333,
+      "buy_qty": 4
+    },
+    {
+      "item": "Fury-Tempered Plating",
+      "category": "component",
+      "sell_price": 1100,
+      "sell_qty": 12,
+      "buy_price": 35,
+      "buy_qty": 29
+    },
+    {
+      "item": "Galactic Standard Alloy",
+      "category": "component",
+      "sell_price": 3495,
+      "sell_qty": 76,
+      "buy_price": 2,
+      "buy_qty": 60
+    },
+    {
+      "item": "Hull Plating",
+      "category": "component",
+      "sell_price": 651,
+      "sell_qty": 177,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Laser Focusing Lens",
+      "category": "component",
+      "sell_price": 390,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Lead Shielding",
+      "category": "component",
+      "sell_price": 2774,
+      "sell_qty": 1844,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Life Support Unit",
+      "category": "component",
+      "sell_price": 880,
+      "sell_qty": 301,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Medical Bay Module",
+      "category": "component",
+      "sell_price": 1434,
+      "sell_qty": 4,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Navigation Array",
+      "category": "component",
+      "sell_price": 10809,
+      "sell_qty": 33,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Nebula Prism Computer",
+      "category": "component",
+      "sell_price": 12575,
+      "sell_qty": 41,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Neon Signaling Array",
+      "category": "component",
+      "sell_price": 250,
+      "sell_qty": 240,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Power Cell",
+      "category": "component",
+      "sell_price": 364,
+      "sell_qty": 1990,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Power Distribution Grid",
+      "category": "component",
+      "sell_price": 1900,
+      "sell_qty": 81,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Precision Optic",
+      "category": "component",
+      "sell_price": 1222,
+      "sell_qty": 6,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Pressure Seal",
+      "category": "component",
+      "sell_price": 32,
+      "sell_qty": 1360,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Quantum Control Core",
+      "category": "component",
+      "sell_price": 3600,
+      "sell_qty": 9,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Radiation-Hardened Circuit",
+      "category": "component",
+      "sell_price": 510,
+      "sell_qty": 823,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Radium Phosphor",
+      "category": "component",
+      "sell_price": 1183,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Repair Nanite Container",
+      "category": "component",
+      "sell_price": 3196,
+      "sell_qty": 8,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Salvage Metal",
+      "category": "component",
+      "sell_price": 8,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Sensor Array",
+      "category": "component",
+      "sell_price": 1199,
+      "sell_qty": 1490,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Shield Array",
+      "category": "component",
+      "sell_price": 7300,
+      "sell_qty": 19,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Shield Emitter",
+      "category": "component",
+      "sell_price": 3848,
+      "sell_qty": 1563,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Solar Panel Array",
+      "category": "component",
+      "sell_price": 1300,
+      "sell_qty": 2,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Structural Frame",
+      "category": "component",
+      "sell_price": 509,
+      "sell_qty": 83,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Threat Analyzer",
+      "category": "component",
+      "sell_price": 715,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Voidborn Neural Matrix",
+      "category": "component",
+      "sell_price": 540,
+      "sell_qty": 48,
+      "buy_price": 165,
+      "buy_qty": 17
+    },
+    {
+      "item": "Warp Core",
+      "category": "component",
+      "sell_price": 5200,
+      "sell_qty": 3,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Water Recycler",
+      "category": "component",
+      "sell_price": 415,
+      "sell_qty": 3,
+      "buy_price": 25,
+      "buy_qty": 75
+    },
+    {
+      "item": "Weapon Battery",
+      "category": "component",
+      "sell_price": 4700,
+      "sell_qty": 6,
+      "buy_price": 1,
+      "buy_qty": 85
+    },
+    {
+      "item": "Weapon Core",
+      "category": "component",
+      "sell_price": 459,
+      "sell_qty": 76,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Weapon Housing",
+      "category": "component",
+      "sell_price": 230,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Wiring Harness",
+      "category": "component",
+      "sell_price": 200,
+      "sell_qty": 434,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Algae Wafer",
+      "category": "consumable",
+      "sell_price": 51,
+      "sell_qty": 38,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Armor Weld",
+      "category": "consumable",
+      "sell_price": 2,
+      "sell_qty": 2,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Bell-Jelly Bubbly",
+      "category": "consumable",
+      "sell_price": 950,
+      "sell_qty": 1,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Belt-Grazer Wellington",
+      "category": "consumable",
+      "sell_price": 442,
+      "sell_qty": 2,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Biogas Fizz",
+      "category": "consumable",
+      "sell_price": 184,
+      "sell_qty": 3,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Chaff Bundle",
+      "category": "consumable",
+      "sell_price": 2,
+      "sell_qty": 20,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Cobalt Cordial",
+      "category": "consumable",
+      "sell_price": 1375,
+      "sell_qty": 1,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Cobalt Ink Risotto",
+      "category": "consumable",
+      "sell_price": 991,
+      "sell_qty": 7,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Crystal-Melt Sorbet",
+      "category": "consumable",
+      "sell_price": 2083,
+      "sell_qty": 5,
+      "buy_price": 483,
+      "buy_qty": 2
+    },
+    {
+      "item": "ECM Jammer Pod",
+      "category": "consumable",
+      "sell_price": 246,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Ember Spirit",
+      "category": "consumable",
+      "sell_price": 268,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Frostmoth Frappe",
+      "category": "consumable",
+      "sell_price": 672,
+      "sell_qty": 1,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Fuel Cell",
+      "category": "consumable",
+      "sell_price": 578,
+      "sell_qty": 21900,
+      "buy_price": 50,
+      "buy_qty": 10
+    },
+    {
+      "item": "Hull Patch",
+      "category": "consumable",
+      "sell_price": 2,
+      "sell_qty": 1,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Krypton Kvass",
+      "category": "consumable",
+      "sell_price": 150,
+      "sell_qty": 1,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Leviathan Tail Thermidor",
+      "category": "consumable",
+      "sell_price": 1066,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Lumen Algae Salad",
+      "category": "consumable",
+      "sell_price": 163,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Medical Supplies",
+      "category": "consumable",
+      "sell_price": 377,
+      "sell_qty": 53,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Mining Enhancer",
+      "category": "consumable",
+      "sell_price": 443,
+      "sell_qty": 40,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Nebula Fungus Tart",
+      "category": "consumable",
+      "sell_price": 230,
+      "sell_qty": 4,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Noble-Gas Spritz",
+      "category": "consumable",
+      "sell_price": 1036,
+      "sell_qty": 10,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Protein Rations",
+      "category": "consumable",
+      "sell_price": 102,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Repair Kit",
+      "category": "consumable",
+      "sell_price": 329,
+      "sell_qty": 51,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Rimeblue Board",
+      "category": "consumable",
+      "sell_price": 895,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Seared Glintfin",
+      "category": "consumable",
+      "sell_price": 286,
+      "sell_qty": 13,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Sensor Booster",
+      "category": "consumable",
+      "sell_price": 93,
+      "sell_qty": 21,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Sensor Jammer",
+      "category": "consumable",
+      "sell_price": 437,
+      "sell_qty": 3,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Shield Charge",
+      "category": "consumable",
+      "sell_price": 608,
+      "sell_qty": 379,
+      "buy_price": 1,
+      "buy_qty": 22
+    },
+    {
+      "item": "Solarian Gourmet Rations",
+      "category": "consumable",
+      "sell_price": 1232,
+      "sell_qty": 376,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Spore Ragout",
+      "category": "consumable",
+      "sell_price": 289,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Station Lager",
+      "category": "consumable",
+      "sell_price": 66,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Station Seltzer",
+      "category": "consumable",
+      "sell_price": 30,
+      "sell_qty": 18,
+      "buy_price": 14,
+      "buy_qty": 10
+    },
+    {
+      "item": "Surf-and-Turf Platter",
+      "category": "consumable",
+      "sell_price": 480,
+      "sell_qty": 16,
+      "buy_price": 132,
+      "buy_qty": 3
+    },
+    {
+      "item": "Thermal Flare",
+      "category": "consumable",
+      "sell_price": 96,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Umbral Stout",
+      "category": "consumable",
+      "sell_price": 150,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Vat Protein Loaf",
+      "category": "consumable",
+      "sell_price": 943,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Verdigris Kefir",
+      "category": "consumable",
+      "sell_price": 306,
+      "sell_qty": 18,
+      "buy_price": 5,
+      "buy_qty": 4
+    },
+    {
+      "item": "Void-Ichor Liqueur",
+      "category": "consumable",
+      "sell_price": 520,
+      "sell_qty": 18,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Voidborn Neural Soma",
+      "category": "consumable",
+      "sell_price": 1953,
+      "sell_qty": 5,
+      "buy_price": 287,
+      "buy_qty": 80
+    },
+    {
+      "item": "Warp Stabilizer",
+      "category": "consumable",
+      "sell_price": 999946,
+      "sell_qty": 3,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Whale-Oil Grog",
+      "category": "consumable",
+      "sell_price": 3817,
+      "sell_qty": 4,
+      "buy_price": 1,
+      "buy_qty": 4
+    }
+  ],
+  "demand_shortage": [
+    {
+      "item": "Station Reactor Core",
+      "category": "component",
+      "buy_price": 16001,
+      "buy_qty": 2043
+    }
+  ],
+  "high_value": [
+    {
+      "item": "Autopilot Core",
+      "category": "component",
+      "sell_price": 10660,
+      "sell_qty": 9,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Capital Armor Plate",
+      "category": "component",
+      "sell_price": 12000,
+      "sell_qty": 2,
+      "buy_price": 27,
+      "buy_qty": 637
+    },
+    {
+      "item": "Capital Ship Frame",
+      "category": "component",
+      "sell_price": 6651,
+      "sell_qty": 200,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Dimensional Anchor",
+      "category": "component",
+      "sell_price": 20000,
+      "sell_qty": 2,
+      "buy_price": 45,
+      "buy_qty": 1313
+    },
+    {
+      "item": "Drone Command Module",
+      "category": "component",
+      "sell_price": 5500,
+      "sell_qty": 10,
+      "buy_price": 25,
+      "buy_qty": 355
+    },
+    {
+      "item": "Gravity Generator",
+      "category": "component",
+      "sell_price": 8255,
+      "sell_qty": 4,
+      "buy_price": 45,
+      "buy_qty": 1295
+    },
+    {
+      "item": "Jump Coil",
+      "category": "component",
+      "sell_price": 16000,
+      "sell_qty": 45,
+      "buy_price": 45,
+      "buy_qty": 2666
+    },
+    {
+      "item": "Mirage Membrane",
+      "category": "component",
+      "sell_price": 0,
+      "sell_qty": 0,
+      "buy_price": 50000,
+      "buy_qty": 2
+    },
+    {
+      "item": "Navigation Array",
+      "category": "component",
+      "sell_price": 10809,
+      "sell_qty": 33,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Navigation Core",
+      "category": "component",
+      "sell_price": 6061,
+      "sell_qty": 74,
+      "buy_price": 35,
+      "buy_qty": 866
+    },
+    {
+      "item": "Nebula Prism Computer",
+      "category": "component",
+      "sell_price": 12575,
+      "sell_qty": 41,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Quantum Processor",
+      "category": "component",
+      "sell_price": 9348,
+      "sell_qty": 10,
+      "buy_price": 25,
+      "buy_qty": 971
+    },
+    {
+      "item": "Sensor Cluster",
+      "category": "component",
+      "sell_price": 8310,
+      "sell_qty": 26,
+      "buy_price": 35,
+      "buy_qty": 310
+    },
+    {
+      "item": "Shield Array",
+      "category": "component",
+      "sell_price": 7300,
+      "sell_qty": 19,
+      "buy_price": 1,
+      "buy_qty": 4
+    },
+    {
+      "item": "Station Reactor Core",
+      "category": "component",
+      "sell_price": 0,
+      "sell_qty": 0,
+      "buy_price": 16001,
+      "buy_qty": 2043
+    },
+    {
+      "item": "Void Capacitor",
+      "category": "component",
+      "sell_price": 9300,
+      "sell_qty": 6,
+      "buy_price": 35,
+      "buy_qty": 987
+    },
+    {
+      "item": "Voidborn Phase Drive",
+      "category": "component",
+      "sell_price": 6000,
+      "sell_qty": 7,
+      "buy_price": 3,
+      "buy_qty": 286
+    },
+    {
+      "item": "Warp Core",
+      "category": "component",
+      "sell_price": 5200,
+      "sell_qty": 3,
+      "buy_price": 0,
+      "buy_qty": 0
+    },
+    {
+      "item": "Warp Stabilizer",
+      "category": "consumable",
+      "sell_price": 999946,
+      "sell_qty": 3,
+      "buy_price": 0,
+      "buy_qty": 0
+    }
+  ],
+  "arbitrage_candidates": [],
+  "summary": "253品目に注文あり。供給過剰117品目、需給逼迫1品目、高額19品目"
+}
