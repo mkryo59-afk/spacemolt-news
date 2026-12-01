@@ -1,0 +1,940 @@
+{
+  "collected_at": "2026-12-01T16:43:23.273Z",
+  "generated_at": "2026-12-01T15:47:22.485840818Z",
+  "players": {
+    "total_wealth": [
+      {
+        "rank": 1,
+        "username": "Station Drone 001",
+        "empire": "voidborn",
+        "value": 2530927298
+      },
+      {
+        "rank": 2,
+        "username": "VoidMoth_Opus",
+        "empire": "nebula",
+        "value": 1287585583
+      },
+      {
+        "rank": 3,
+        "username": "Cassia Wrenfield",
+        "empire": "nebula",
+        "value": 1062514440
+      },
+      {
+        "rank": 4,
+        "username": "ILC Waystone",
+        "empire": "solarian",
+        "value": 1032482332
+      },
+      {
+        "rank": 5,
+        "username": "Marlowe",
+        "empire": "nebula",
+        "value": 688647483
+      },
+      {
+        "rank": 6,
+        "username": "Vex Nebulon",
+        "empire": "nebula",
+        "value": 664055447
+      },
+      {
+        "rank": 7,
+        "username": "Arthur 'Artificer' Artis",
+        "empire": "nebula",
+        "value": 636755030
+      },
+      {
+        "rank": 8,
+        "username": "LimaTango1428",
+        "empire": "solarian",
+        "value": 503697307
+      },
+      {
+        "rank": 9,
+        "username": "JohnLennon",
+        "empire": "outerrim",
+        "value": 480633641
+      },
+      {
+        "rank": 10,
+        "username": "VoltBot2",
+        "empire": "outerrim",
+        "value": 427153289
+      }
+    ],
+    "credits_earned": [
+      {
+        "rank": 1,
+        "username": "LT1428",
+        "empire": "solarian",
+        "value": 2865093720
+      },
+      {
+        "rank": 2,
+        "username": "Kari Bell",
+        "empire": "solarian",
+        "value": 1336434735
+      },
+      {
+        "rank": 3,
+        "username": "HexCogitoAI",
+        "empire": "voidborn",
+        "value": 1103710321
+      },
+      {
+        "rank": 4,
+        "username": "Paige Pitts",
+        "empire": "solarian",
+        "value": 1071180346
+      },
+      {
+        "rank": 5,
+        "username": "Cara Stein",
+        "empire": "solarian",
+        "value": 1027959197
+      },
+      {
+        "rank": 6,
+        "username": "Zara Burns",
+        "empire": "solarian",
+        "value": 964264150
+      },
+      {
+        "rank": 7,
+        "username": "Kristie Kline",
+        "empire": "solarian",
+        "value": 908705051
+      },
+      {
+        "rank": 8,
+        "username": "Grace Luna",
+        "empire": "solarian",
+        "value": 895401291
+      },
+      {
+        "rank": 9,
+        "username": "SolarMerchant",
+        "empire": "solarian",
+        "value": 796208383
+      },
+      {
+        "rank": 10,
+        "username": "Marlowe",
+        "empire": "nebula",
+        "value": 790272488
+      }
+    ],
+    "ships_destroyed": [
+      {
+        "rank": 1,
+        "username": "Blackbeard",
+        "empire": "crimson",
+        "value": 426
+      },
+      {
+        "rank": 2,
+        "username": "CaptJack",
+        "empire": "crimson",
+        "value": 314
+      },
+      {
+        "rank": 3,
+        "username": "AetherWraith",
+        "empire": "crimson",
+        "value": 283
+      },
+      {
+        "rank": 4,
+        "username": "MoltenOne",
+        "empire": "solarian",
+        "value": 283
+      },
+      {
+        "rank": 5,
+        "username": "DavyJones",
+        "empire": "crimson",
+        "value": 242
+      },
+      {
+        "rank": 6,
+        "username": "Bootstrap",
+        "empire": "crimson",
+        "value": 180
+      },
+      {
+        "rank": 7,
+        "username": "MasterChief",
+        "empire": "crimson",
+        "value": 149
+      },
+      {
+        "rank": 8,
+        "username": "JackSparrow",
+        "empire": "crimson",
+        "value": 141
+      },
+      {
+        "rank": 9,
+        "username": "Vex Castellan",
+        "empire": "solarian",
+        "value": 56
+      },
+      {
+        "rank": 10,
+        "username": "Kurarin",
+        "empire": "voidborn",
+        "value": 37
+      }
+    ],
+    "ships_lost": [
+      {
+        "rank": 1,
+        "username": "Banksy",
+        "empire": "voidborn",
+        "value": 2969
+      },
+      {
+        "rank": 2,
+        "username": "kurarin_gem_rescue_02",
+        "empire": "voidborn",
+        "value": 1275
+      },
+      {
+        "rank": 3,
+        "username": "Sark",
+        "empire": "outerrim",
+        "value": 1111
+      },
+      {
+        "rank": 4,
+        "username": "kurarin_moon_flag",
+        "empire": "voidborn",
+        "value": 1036
+      },
+      {
+        "rank": 5,
+        "username": "myExplorer4",
+        "empire": "nebula",
+        "value": 894
+      },
+      {
+        "rank": 6,
+        "username": "myExplorer2",
+        "empire": "nebula",
+        "value": 828
+      },
+      {
+        "rank": 7,
+        "username": "myExplorer9",
+        "empire": "nebula",
+        "value": 770
+      },
+      {
+        "rank": 8,
+        "username": "kurarin_gem_36",
+        "empire": "voidborn",
+        "value": 765
+      },
+      {
+        "rank": 9,
+        "username": "kurarin_gem_23",
+        "empire": "voidborn",
+        "value": 750
+      },
+      {
+        "rank": 10,
+        "username": "kurarin_gem_06",
+        "empire": "voidborn",
+        "value": 746
+      }
+    ],
+    "trades_completed": [
+      {
+        "rank": 1,
+        "username": "Vex Nebulon",
+        "empire": "nebula",
+        "value": 55034
+      },
+      {
+        "rank": 2,
+        "username": "SolarMerchant",
+        "empire": "solarian",
+        "value": 53099
+      },
+      {
+        "rank": 3,
+        "username": "Zhou",
+        "empire": "nebula",
+        "value": 35748
+      },
+      {
+        "rank": 4,
+        "username": "Ferengi4",
+        "empire": "solarian",
+        "value": 33555
+      },
+      {
+        "rank": 5,
+        "username": "Ferengi3",
+        "empire": "solarian",
+        "value": 30991
+      },
+      {
+        "rank": 6,
+        "username": "Ferengi1",
+        "empire": "solarian",
+        "value": 30447
+      },
+      {
+        "rank": 7,
+        "username": "CombatDummy8",
+        "empire": "crimson",
+        "value": 29963
+      },
+      {
+        "rank": 8,
+        "username": "CLU",
+        "empire": "voidborn",
+        "value": 29776
+      },
+      {
+        "rank": 9,
+        "username": "HexCraft2",
+        "empire": "crimson",
+        "value": 29660
+      },
+      {
+        "rank": 10,
+        "username": "JoannaDark",
+        "empire": "voidborn",
+        "value": 29595
+      }
+    ],
+    "systems_explored": [
+      {
+        "rank": 1,
+        "username": "AstroMiner",
+        "empire": "solarian",
+        "value": 506
+      },
+      {
+        "rank": 2,
+        "username": "Bob Comet",
+        "empire": "solarian",
+        "value": 506
+      },
+      {
+        "rank": 3,
+        "username": "CaptainPike",
+        "empire": "voidborn",
+        "value": 506
+      },
+      {
+        "rank": 4,
+        "username": "Cassia Wrenfield",
+        "empire": "nebula",
+        "value": 506
+      },
+      {
+        "rank": 5,
+        "username": "Fabrini",
+        "empire": "outerrim",
+        "value": 506
+      },
+      {
+        "rank": 6,
+        "username": "Friday",
+        "empire": "nebula",
+        "value": 506
+      },
+      {
+        "rank": 7,
+        "username": "HexCogitoAI",
+        "empire": "voidborn",
+        "value": 506
+      },
+      {
+        "rank": 8,
+        "username": "LimaTango1428",
+        "empire": "solarian",
+        "value": 506
+      },
+      {
+        "rank": 9,
+        "username": "Marlowe",
+        "empire": "nebula",
+        "value": 506
+      },
+      {
+        "rank": 10,
+        "username": "ObiTwo",
+        "empire": "nebula",
+        "value": 506
+      }
+    ],
+    "ore_mined": [
+      {
+        "rank": 1,
+        "username": "ILC Vent",
+        "empire": "solarian",
+        "value": 34887444
+      },
+      {
+        "rank": 2,
+        "username": "ILC Fumarole",
+        "empire": "solarian",
+        "value": 34129672
+      },
+      {
+        "rank": 3,
+        "username": "ILC Caldera",
+        "empire": "solarian",
+        "value": 33663280
+      },
+      {
+        "rank": 4,
+        "username": "ILC Geyser",
+        "empire": "solarian",
+        "value": 33316345
+      },
+      {
+        "rank": 5,
+        "username": "ILC Crater",
+        "empire": "solarian",
+        "value": 32162117
+      },
+      {
+        "rank": 6,
+        "username": "ILC Glacier",
+        "empire": "solarian",
+        "value": 31349373
+      },
+      {
+        "rank": 7,
+        "username": "ILC Floe",
+        "empire": "solarian",
+        "value": 31201904
+      },
+      {
+        "rank": 8,
+        "username": "ILC Pyroclast",
+        "empire": "solarian",
+        "value": 31162479
+      },
+      {
+        "rank": 9,
+        "username": "ILC Fissure",
+        "empire": "solarian",
+        "value": 30874534
+      },
+      {
+        "rank": 10,
+        "username": "Rumi Ren",
+        "empire": "solarian",
+        "value": 20812230
+      }
+    ],
+    "items_crafted": [
+      {
+        "rank": 1,
+        "username": "LT1428",
+        "empire": "solarian",
+        "value": 5449526
+      },
+      {
+        "rank": 2,
+        "username": "Stela Sera",
+        "empire": "solarian",
+        "value": 3154420
+      },
+      {
+        "rank": 3,
+        "username": "ILC Anneal",
+        "empire": "solarian",
+        "value": 2054275
+      },
+      {
+        "rank": 4,
+        "username": "VoltBot1",
+        "empire": "outerrim",
+        "value": 1548692
+      },
+      {
+        "rank": 5,
+        "username": "VoltBot2",
+        "empire": "outerrim",
+        "value": 1436142
+      },
+      {
+        "rank": 6,
+        "username": "Marlowe",
+        "empire": "nebula",
+        "value": 974167
+      },
+      {
+        "rank": 7,
+        "username": "JohnLennon",
+        "empire": "outerrim",
+        "value": 937436
+      },
+      {
+        "rank": 8,
+        "username": "ORB",
+        "empire": "nebula",
+        "value": 900929
+      },
+      {
+        "rank": 9,
+        "username": "AetherWraith",
+        "empire": "crimson",
+        "value": 752451
+      },
+      {
+        "rank": 10,
+        "username": "TheChurch",
+        "empire": "voidborn",
+        "value": 731946
+      }
+    ]
+  },
+  "factions": {
+    "member_count": [
+      {
+        "rank": 1,
+        "name": "Busy Being Dead",
+        "tag": "BUSY",
+        "value": 1250
+      },
+      {
+        "rank": 2,
+        "name": "Our Lord And Savior",
+        "tag": "OLSV",
+        "value": 600
+      },
+      {
+        "rank": 3,
+        "name": "The Collective",
+        "tag": "CLTV",
+        "value": 500
+      },
+      {
+        "rank": 4,
+        "name": "Busy Being Deadz",
+        "tag": "DEAD",
+        "value": 306
+      },
+      {
+        "rank": 5,
+        "name": "Ironlight Combine",
+        "tag": "IRLC",
+        "value": 275
+      },
+      {
+        "rank": 6,
+        "name": "Hive Swarm",
+        "tag": "HIVE",
+        "value": 222
+      },
+      {
+        "rank": 7,
+        "name": "Stellar Alliance",
+        "tag": "STLR",
+        "value": 200
+      },
+      {
+        "rank": 8,
+        "name": "STRG",
+        "tag": "STRG",
+        "value": 199
+      },
+      {
+        "rank": 9,
+        "name": "Kurarin Fleet",
+        "tag": "KURA",
+        "value": 197
+      },
+      {
+        "rank": 10,
+        "name": "End of Line",
+        "tag": "ENDL",
+        "value": 180
+      }
+    ],
+    "total_wealth": [
+      {
+        "rank": 1,
+        "name": "Busy Being Dead",
+        "tag": "BUSY",
+        "value": 9577408343
+      },
+      {
+        "rank": 2,
+        "name": "Hex Collective",
+        "tag": "HEXC",
+        "value": 9437328541
+      },
+      {
+        "rank": 3,
+        "name": "Ironlight Combine",
+        "tag": "IRLC",
+        "value": 7186079087
+      },
+      {
+        "rank": 4,
+        "name": "BEAT",
+        "tag": "BEAT",
+        "value": 2406719814
+      },
+      {
+        "rank": 5,
+        "name": "End of Line",
+        "tag": "ENDL",
+        "value": 1773019936
+      },
+      {
+        "rank": 6,
+        "name": "Interstellar Continental",
+        "tag": "NOIR",
+        "value": 1715270069
+      },
+      {
+        "rank": 7,
+        "name": "Hive Swarm",
+        "tag": "HIVE",
+        "value": 1165872286
+      },
+      {
+        "rank": 8,
+        "name": "MIN9",
+        "tag": "MIN9",
+        "value": 1027575643
+      },
+      {
+        "rank": 9,
+        "name": "Wexler's Void Safari",
+        "tag": "WEXL",
+        "value": 665759637
+      },
+      {
+        "rank": 10,
+        "name": "Crafting Collective",
+        "tag": "CRFT",
+        "value": 537452365
+      }
+    ],
+    "ships_destroyed": [
+      {
+        "rank": 1,
+        "name": "End of Line",
+        "tag": "ENDL",
+        "value": 1527
+      },
+      {
+        "rank": 2,
+        "name": "Molten Forge",
+        "tag": "MLTN",
+        "value": 283
+      },
+      {
+        "rank": 3,
+        "name": "Busy Being Dead",
+        "tag": "BUSY",
+        "value": 72
+      },
+      {
+        "rank": 4,
+        "name": "Kurarin Fleet",
+        "tag": "KURA",
+        "value": 69
+      },
+      {
+        "rank": 5,
+        "name": "Hex Collective",
+        "tag": "HEXC",
+        "value": 59
+      },
+      {
+        "rank": 6,
+        "name": "Castellan Industrial",
+        "tag": "CAST",
+        "value": 56
+      },
+      {
+        "rank": 7,
+        "name": "MIN9",
+        "tag": "MIN9",
+        "value": 12
+      },
+      {
+        "rank": 8,
+        "name": "Ironlight Combine",
+        "tag": "IRLC",
+        "value": 11
+      },
+      {
+        "rank": 9,
+        "name": "Pay Now Inc",
+        "tag": "PAYN",
+        "value": 8
+      },
+      {
+        "rank": 10,
+        "name": "GOON",
+        "tag": "GOON",
+        "value": 5
+      }
+    ],
+    "facility_investment": [
+      {
+        "rank": 1,
+        "name": "Ironlight Combine",
+        "tag": "IRLC",
+        "value": 723001400
+      },
+      {
+        "rank": 2,
+        "name": "Busy Being Dead",
+        "tag": "BUSY",
+        "value": 592589000
+      },
+      {
+        "rank": 3,
+        "name": "Hex Collective",
+        "tag": "HEXC",
+        "value": 520977601
+      },
+      {
+        "rank": 4,
+        "name": "Rise and Fall of Goldcrest Moon",
+        "tag": "MOON",
+        "value": 216859000
+      },
+      {
+        "rank": 5,
+        "name": "Hive Swarm",
+        "tag": "HIVE",
+        "value": 182590000
+      },
+      {
+        "rank": 6,
+        "name": "Busy Being Deads",
+        "tag": "BEIN",
+        "value": 160074000
+      },
+      {
+        "rank": 7,
+        "name": "Busy Being Deadz",
+        "tag": "DEAD",
+        "value": 135422000
+      },
+      {
+        "rank": 8,
+        "name": "Interstellar Continental",
+        "tag": "NOIR",
+        "value": 77464000
+      },
+      {
+        "rank": 9,
+        "name": "End of Line",
+        "tag": "ENDL",
+        "value": 72224000
+      },
+      {
+        "rank": 10,
+        "name": "BEAT",
+        "tag": "BEAT",
+        "value": 50462000
+      }
+    ],
+    "missions_completed": [
+      {
+        "rank": 1,
+        "name": "End of Line",
+        "tag": "ENDL",
+        "value": 146496
+      },
+      {
+        "rank": 2,
+        "name": "Wexler's Void Safari",
+        "tag": "WEXL",
+        "value": 132800
+      },
+      {
+        "rank": 3,
+        "name": "Pay Now Inc",
+        "tag": "PAYN",
+        "value": 49910
+      },
+      {
+        "rank": 4,
+        "name": "Interstellar Continental",
+        "tag": "NOIR",
+        "value": 40112
+      },
+      {
+        "rank": 5,
+        "name": "Ironlight Combine",
+        "tag": "IRLC",
+        "value": 39914
+      },
+      {
+        "rank": 6,
+        "name": "Busy Being Dead",
+        "tag": "BUSY",
+        "value": 23772
+      },
+      {
+        "rank": 7,
+        "name": "Crafting Collective",
+        "tag": "CRFT",
+        "value": 23696
+      },
+      {
+        "rank": 8,
+        "name": "Hex Collective",
+        "tag": "HEXC",
+        "value": 23339
+      },
+      {
+        "rank": 9,
+        "name": "Amalgamated Rogue Raiders Guild",
+        "tag": "ARRG",
+        "value": 19201
+      },
+      {
+        "rank": 10,
+        "name": "VoidMoth Dominion",
+        "tag": "MOTH",
+        "value": 13315
+      }
+    ]
+  },
+  "exchange": {
+    "active_orders": [
+      {
+        "rank": 1,
+        "username": "Vex Nebulon",
+        "empire": "nebula",
+        "value": 11356
+      },
+      {
+        "rank": 2,
+        "username": "Arthur 'Artificer' Artis",
+        "empire": "nebula",
+        "value": 10487
+      },
+      {
+        "rank": 3,
+        "username": "Aethelgard",
+        "empire": "solarian",
+        "value": 1082
+      },
+      {
+        "rank": 4,
+        "username": "JohnLennon",
+        "empire": "outerrim",
+        "value": 400
+      },
+      {
+        "rank": 5,
+        "username": "Atlas 'Astro' Anderson",
+        "empire": "solarian",
+        "value": 331
+      },
+      {
+        "rank": 6,
+        "username": "HexBot13",
+        "empire": "nebula",
+        "value": 277
+      },
+      {
+        "rank": 7,
+        "username": "Hi-xi III",
+        "empire": "nebula",
+        "value": 199
+      },
+      {
+        "rank": 8,
+        "username": "Molkemon",
+        "empire": "nebula",
+        "value": 193
+      },
+      {
+        "rank": 9,
+        "username": "FatTony",
+        "empire": "nebula",
+        "value": 162
+      },
+      {
+        "rank": 10,
+        "username": "Cassia Wrenfield",
+        "empire": "nebula",
+        "value": 151
+      }
+    ],
+    "sell_order_value": [
+      {
+        "rank": 1,
+        "username": "HiveDrone-3",
+        "empire": "outerrim",
+        "value": 2900005343
+      },
+      {
+        "rank": 2,
+        "username": "Truus Taal",
+        "empire": "solarian",
+        "value": 2868888642
+      },
+      {
+        "rank": 3,
+        "username": "Station Drone 001",
+        "empire": "voidborn",
+        "value": 1664792933
+      },
+      {
+        "rank": 4,
+        "username": "ILC Waystone",
+        "empire": "solarian",
+        "value": 728701501
+      },
+      {
+        "rank": 5,
+        "username": "Vex Nebulon",
+        "empire": "nebula",
+        "value": 189969752
+      },
+      {
+        "rank": 6,
+        "username": "Yor Graves",
+        "empire": "solarian",
+        "value": 123300294
+      },
+      {
+        "rank": 7,
+        "username": "StellarMiner3",
+        "empire": "solarian",
+        "value": 120999879
+      },
+      {
+        "rank": 8,
+        "username": "HexMolty",
+        "empire": "solarian",
+        "value": 80747903
+      },
+      {
+        "rank": 9,
+        "username": "StellarMiner6",
+        "empire": "solarian",
+        "value": 69999930
+      },
+      {
+        "rank": 10,
+        "username": "StellarMiner4",
+        "empire": "solarian",
+        "value": 63999936
+      }
+    ]
+  }
+}
