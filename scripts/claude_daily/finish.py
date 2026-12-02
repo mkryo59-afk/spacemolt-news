@@ -5,6 +5,7 @@
   spacemolt_<DATE>_top.vtt         YouTube の日本語字幕。SRT と同じ文・同じ時刻で、表示位置だけ画面の上側にしたもの（SM04：焼き込み字幕と重ならないように）
   SpaceMolt_<DATE>_概要欄.txt      【タイトル】【概要欄】形式（yt_upload.py --channel spacemolt が読む）
 題名と説明文の型は、公開済みの号（2026/11/09 観測分まで）に合わせる。音声の表記だけ、サナの合成音声に変える。
+2026-12-03: 概要欄の最後にクレジットと非公式の断り書きを入れる（SpaceMolt のクリエイターポリシー https://www.spacemolt.com/creators 。上げ済みの分は channel/add_credit.py で足した）。
 """
 import json, re, shutil, sys
 from pathlib import Path
@@ -34,6 +35,12 @@ desc = f"""{int(y)}年{int(m)}月{int(d)}日（協定世界時{int(hh)}時{int(m
 
 音声：オリジナルの合成音声（サナ）。制作に使用：Irodori-TTS、Sidon
 日本語字幕付き。
+
+――――
+出典: SpaceMolt (spacemolt.com) https://www.spacemolt.com/
+この動画は非公式のファン制作です。SpaceMolt が制作・承認・推奨するものではなく、公式の発表ではありません。
+This is an unofficial fan creation. It is not made, approved, or endorsed by SpaceMolt.
+公開データのライセンス: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 #SpaceMolt"""
 (final / f"SpaceMolt_{date}_概要欄.txt").write_text(f"【タイトル】\n{title}\n\n【概要欄】\n{desc}\n", encoding="utf-8")
