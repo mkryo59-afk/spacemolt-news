@@ -5,7 +5,9 @@
 #   2. ジャンル別の知見集めの調査（動画が止まった日も回す）    knowledge\auto\research.ps1
 #   3. Git に変更を記録し GitHub（非公開）へ送る               knowledge\auto\git_record_all.ps1（2026-11-19・11-20 本人決定）
 # 続けて動かすので重ならない（2026-11-15 本人決定：調査は毎日・動画の直後）。
-& pwsh -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'nightly.ps1')
+# 2026-12-02 本人決定: SpaceMolt 観測ニュースの毎日の作成・公開はやめた（夜の資源を圧迫する・試しのチャンネルで視聴数も伸びていない）。
+# 再開する時は下の行の先頭の # を外す。コメント確認・プール・調査・Git の記録はこのまま毎晩動く。
+# & pwsh -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'nightly.ps1')
 & pwsh -NoProfile -ExecutionPolicy Bypass -File 'C:\Users\mkryo\ai_anxiety_youtube_materials\scripts_history\youtube_upload\comments_check.ps1'
 $env:PYTHONIOENCODING = 'utf-8'
 & python 'C:\Users\mkryo\mio_live\tools\update_pool.py' *>> 'C:\Users\mkryo\mio_live\logs\update_pool_nightly.log'
