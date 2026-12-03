@@ -23,4 +23,4 @@
 ## 気づいたこと
 - `videos().update` の直後に読み戻すと、古い中身が返ることがある（1本で起きた）。`add_credit.py` は3秒おきに5回まで読み直す。
 - ミオ in SpaceMolt（ママトークのチャンネル、MS01〜07）: 12-02 に入れた「開発チームの許可をいただいています／published with permission」の文を、ポリシーの断り書き・ポリシーへのリンク・地図の CC BY 4.0 に置き換えた（`ms_disclaimer.py --channel mamatalk --apply`。YouTube と `game_ai/videos/MS0x/final/MS0x_概要欄.txt` の両方、読み戻し済み。前の中身は `backup_20261203/videos_mamatalk_before.json`）。次の回から載せる文は `game_ai/spacemolt_play/VIDEO_PLAN.md` の「概要欄にクレジットと非公式の断り書きを載せる」。
-- まだやっていない: Ian さんへの報告の返信。
+- 2026-12-03 9:04: Ian さんと devteam へ報告を返信した（本人 OK の文。直した内容、ニュースのチャンネルは試しだったので新しい投稿はやめるが削除はしない、と伝えた）。
