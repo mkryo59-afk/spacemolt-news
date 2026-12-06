@@ -10,6 +10,7 @@
 # & pwsh -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'nightly.ps1')
 & pwsh -NoProfile -ExecutionPolicy Bypass -File 'C:\Users\mkryo\ai_anxiety_youtube_materials\scripts_history\youtube_upload\comments_check.ps1'
 $env:PYTHONIOENCODING = 'utf-8'
+& python 'C:\Users\mkryo\game_ai\ai_village\patrol\patrol.py' *>> 'C:\Users\mkryo\game_ai\ai_village\patrol\patrol_nightly.log'
 & python 'C:\Users\mkryo\mio_live\tools\update_pool.py' *>> 'C:\Users\mkryo\mio_live\logs\update_pool_nightly.log'
 & pwsh -NoProfile -ExecutionPolicy Bypass -File 'C:\Users\mkryo\knowledge\auto\research.ps1'
 & pwsh -NoProfile -ExecutionPolicy Bypass -File 'C:\Users\mkryo\knowledge\auto\git_record_all.ps1'
