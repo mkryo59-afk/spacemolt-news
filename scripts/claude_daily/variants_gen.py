@@ -4,7 +4,9 @@
 """
 import json, sys
 from pathlib import Path
-sys.path.insert(0, r"C:\Users\mkryo\voice_lab\Irodori-TTS")
+sys.path.insert(0, r"C:\Users\mkryo\voice_lab")
+from irodori_ver import use_manifest  # 版は manifest で決める（2026-12-10）
+CAPFLAG = use_manifest(Path(sys.argv[1]) / "voice/irodori_ref")
 import infer
 O, cand, out = Path(sys.argv[1]), json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")), Path(sys.argv[3]); out.mkdir(parents=True, exist_ok=True)
 n = int(sys.argv[4]) if len(sys.argv) > 4 else 4
@@ -14,7 +16,7 @@ for i, texts in cand.items():
         for s in range(7001, 7001 + n):
             w = out / f"{int(i):03d}_{k}_{s}.wav"
             if w.exists(): continue
-            sys.argv = ["infer.py", "--hf-checkpoint", man["checkpoint"], "--text", text, "--seed", str(s), "--output-wav", str(w), "--ref-wavs", *v["refs"], "--caption", v["caption"]]
+            sys.argv = ["infer.py", "--hf-checkpoint", man["checkpoint"], "--text", text, "--seed", str(s), "--output-wav", str(w), "--ref-wavs", *v["refs"], CAPFLAG, v["caption"]]
             try: infer.main()
             except SystemExit as e:
                 if e.code not in (0, None): raise

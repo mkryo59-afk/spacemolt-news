@@ -100,7 +100,7 @@ def assemble(out: Path, parts: Path):
             end = us[k + 1]["start"] if k + 1 < len(us) and us[k + 1]["start"] - u["end"] < 0.3 else u["end"]
             f.write(f"{k + 1}\n{ts(u['start'])} --> {ts(end)}\n{u['display']}\n\n")
     total = round(len(full) / sr0, 3)
-    man = dict(engine="Irodori-TTS v4.1 Small + Sidon + tone_fix + speed 1.1", narrator="サナ（オリジナルの合成音声）", total_seconds=total,
+    man = dict(engine="Irodori-TTS v5 Small + Sidon + tone_fix + speed 1.1", narrator="サナ（オリジナルの合成音声）", total_seconds=total,
                units=[dict(id=f"{u['id'] + 1:03d}", paragraph=u["paragraph"], display=u["display"], reading=u["reading"], start=u["start"], end=u["end"], seconds=u["seconds"]) for u in us])
     (out / "voicepeak_manifest.json").write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")
     print("総尺", total, "秒", "字幕", len(us))
